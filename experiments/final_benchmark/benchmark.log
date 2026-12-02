@@ -1,0 +1,399 @@
+DUPLICATE: experiments/dqn_v1_reproduction/models/best/best_model.zip
+DUPLICATE: trained_models/archive/dqn_v1_9m_20261127_233211/models/best/best_model.zip
+DUPLICATE: trained_models/dqn_v1_reproduction/best_model.zip
+DUPLICATE: archive/dqn_v1_9m_20261127_233211/models/best/best_model.zip
+DUPLICATE: archive/dqn_v2_40m_20261128_095058/models/best_model.zip
+DUPLICATE: archive/dqn_v2_40m_20261128_095058/models/breakthrough_model.zip
+DUPLICATE: models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr1e-05_net64x64_quadedge_adaptive/best/best_model.zip
+DUPLICATE: models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr1e-05_net64x64_quadedge_adaptive_resume_model_70000000/best/best_model.zip
+DUPLICATE: models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_quadedge_adaptive/best/best_model.zip
+DUPLICATE: models/dqn_v3_accuracy_v1_lr2e-05_b256_20261128_103112/best/best_model.zip
+DUPLICATE: models/dqn_v3_finetune_v1_lr2e-05_b256_20261128_102559/best/best_model.zip
+SEPARATE TEST REQUIRED: ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge0_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_quadedge_adaptive/best/best_model.zip
+DUPLICATE: ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr1e-05_net64x64_quadedge_adaptive/best/best_model.zip
+DUPLICATE: ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr2e-05_net64x64_quadedge_adaptive/best/best_model.zip
+DUPLICATE: ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_quadedge_adaptive/best/best_model.zip
+DUPLICATE: ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_quadedge_decaylr/best/best_model.zip
+DUPLICATE: ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_quadedge_fixedlr/best/best_model.zip
+
+UNIQUE MODELS: 13
+TOTAL GAMES: 13000
+
+[1/13] experiments/dqn_v1_9m/models/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1574.90
+200/1000 | Mean score: 1651.20
+300/1000 | Mean score: 1648.00
+400/1000 | Mean score: 1660.12
+500/1000 | Mean score: 1661.48
+600/1000 | Mean score: 1656.70
+700/1000 | Mean score: 1651.69
+800/1000 | Mean score: 1647.74
+900/1000 | Mean score: 1653.92
+1000/1000 | Mean score: 1661.69
+model: best_model
+games: 1000
+mean_score: 1661.69
+median_score: 1870.0
+std_score: 604.9501168691514
+min_score: 200
+max_score: 2730
+mean_waves: 9.061
+mean_survival: 124.9655
+mean_reward: -2070.1348231818843
+wait_pct: 2.7187503751035287
+west_pct: 11.428114159508024
+east_pct: 8.433420957517608
+shoot_pct: 23.18738638530901
+dodge_pct: 54.232328122561825
+
+[2/13] experiments/v1_decaylr/models/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1100.90
+200/1000 | Mean score: 1030.60
+300/1000 | Mean score: 1015.47
+400/1000 | Mean score: 1026.30
+500/1000 | Mean score: 1020.10
+600/1000 | Mean score: 1045.18
+700/1000 | Mean score: 1048.03
+800/1000 | Mean score: 1045.09
+900/1000 | Mean score: 1044.66
+1000/1000 | Mean score: 1036.24
+model: best_model
+games: 1000
+mean_score: 1036.24
+median_score: 800.0
+std_score: 705.300689351712
+min_score: 110
+max_score: 3920
+mean_waves: 5.515
+mean_survival: 59.04716666666667
+mean_reward: -747.778556818197
+wait_pct: 6.689793187931682
+west_pct: 11.22577148776543
+east_pct: 10.792389135239343
+shoot_pct: 19.435818258285043
+dodge_pct: 51.8562279307785
+
+[3/13] experiments/v1_fixedlr/models/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1301.10
+200/1000 | Mean score: 1273.70
+300/1000 | Mean score: 1283.73
+400/1000 | Mean score: 1315.58
+500/1000 | Mean score: 1312.04
+600/1000 | Mean score: 1297.52
+700/1000 | Mean score: 1285.69
+800/1000 | Mean score: 1273.26
+900/1000 | Mean score: 1269.27
+1000/1000 | Mean score: 1282.36
+model: best_model
+games: 1000
+mean_score: 1282.36
+median_score: 1085.0
+std_score: 780.1934570348562
+min_score: 110
+max_score: 3920
+mean_waves: 6.733
+mean_survival: 71.65826666666668
+mean_reward: 28.95429909091181
+wait_pct: 24.630468315356033
+west_pct: 4.22747224325828
+east_pct: 4.104992771245746
+shoot_pct: 40.1747088495954
+dodge_pct: 26.86235782054455
+
+[4/13] experiments/v1_lr1e-05/models/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1005.90
+200/1000 | Mean score: 1048.90
+300/1000 | Mean score: 1046.27
+400/1000 | Mean score: 1071.70
+500/1000 | Mean score: 1082.58
+600/1000 | Mean score: 1078.95
+700/1000 | Mean score: 1067.97
+800/1000 | Mean score: 1062.51
+900/1000 | Mean score: 1063.23
+1000/1000 | Mean score: 1071.72
+model: best_model
+games: 1000
+mean_score: 1071.72
+median_score: 930.0
+std_score: 576.9237745144501
+min_score: 110
+max_score: 3130
+mean_waves: 5.657
+mean_survival: 61.140899999999995
+mean_reward: -341.4008104545418
+wait_pct: 14.327506900727117
+west_pct: 11.381306675782223
+east_pct: 10.99640338954775
+shoot_pct: 21.30499660074789
+dodge_pct: 41.98978643319502
+
+[5/13] experiments/v1_lr2e-05/models/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1096.70
+200/1000 | Mean score: 1125.95
+300/1000 | Mean score: 1121.33
+400/1000 | Mean score: 1108.12
+500/1000 | Mean score: 1119.96
+600/1000 | Mean score: 1117.73
+700/1000 | Mean score: 1116.90
+800/1000 | Mean score: 1116.47
+900/1000 | Mean score: 1103.09
+1000/1000 | Mean score: 1098.97
+model: best_model
+games: 1000
+mean_score: 1098.97
+median_score: 970.0
+std_score: 546.5799475831509
+min_score: 120
+max_score: 2880
+mean_waves: 5.796
+mean_survival: 61.45636666666666
+mean_reward: 10.55638136363799
+wait_pct: 23.583452975579963
+west_pct: 8.711166892933795
+east_pct: 8.517913251190139
+shoot_pct: 31.036979624025935
+dodge_pct: 28.150487256270168
+
+[6/13] trained_models/archive/dqn_v2_40m_20261128_095058/models/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 961.00
+200/1000 | Mean score: 1012.05
+300/1000 | Mean score: 1040.03
+400/1000 | Mean score: 1051.62
+500/1000 | Mean score: 1030.54
+600/1000 | Mean score: 1044.03
+700/1000 | Mean score: 1036.27
+800/1000 | Mean score: 1032.26
+900/1000 | Mean score: 1026.40
+1000/1000 | Mean score: 1028.04
+model: best_model
+games: 1000
+mean_score: 1028.04
+median_score: 860.0
+std_score: 608.6221803385085
+min_score: 110
+max_score: 3150
+mean_waves: 5.467
+mean_survival: 58.303533333333334
+mean_reward: 62.34508090909289
+wait_pct: 25.151305867111542
+west_pct: 13.864339839895353
+east_pct: 13.777323958639442
+shoot_pct: 22.58387999355099
+dodge_pct: 24.623150340802674
+
+[7/13] trained_models/archive/dqn_v2_40m_20261128_095058/models/breakthrough_model.zip
+
+===== breakthrough_model =====
+100/1000 | Mean score: 899.40
+200/1000 | Mean score: 1006.15
+300/1000 | Mean score: 1006.33
+400/1000 | Mean score: 1005.33
+500/1000 | Mean score: 1012.88
+600/1000 | Mean score: 1006.10
+700/1000 | Mean score: 1015.57
+800/1000 | Mean score: 1006.20
+900/1000 | Mean score: 1005.43
+1000/1000 | Mean score: 1006.28
+model: breakthrough_model
+games: 1000
+mean_score: 1006.28
+median_score: 940.0
+std_score: 467.92965454221854
+min_score: 130
+max_score: 2400
+mean_waves: 5.341
+mean_survival: 58.714333333333336
+mean_reward: 69.75550454545632
+wait_pct: 23.57686652322261
+west_pct: 13.767223222041183
+east_pct: 12.599592376648518
+shoot_pct: 26.811851734102405
+dodge_pct: 23.244466143985285
+
+[8/13] trained_models/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr1e-05_net64x64_quadedge_adaptive/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 426.20
+200/1000 | Mean score: 421.35
+300/1000 | Mean score: 431.40
+400/1000 | Mean score: 430.73
+500/1000 | Mean score: 429.96
+600/1000 | Mean score: 431.67
+700/1000 | Mean score: 430.27
+800/1000 | Mean score: 428.93
+900/1000 | Mean score: 427.00
+1000/1000 | Mean score: 427.48
+model: best_model
+games: 1000
+mean_score: 427.48
+median_score: 380.0
+std_score: 148.136591023285
+min_score: 120
+max_score: 1210
+mean_waves: 2.446
+mean_survival: 26.61146666666667
+mean_reward: -46.00700000000016
+wait_pct: 23.41008387361839
+west_pct: 10.750628801619351
+east_pct: 11.369159159460082
+shoot_pct: 27.520843145310792
+dodge_pct: 26.949285019991382
+
+[9/13] models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net128x128_edge012_linear_dodge5_v5_adaptive_20261128_120340/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 338.60
+200/1000 | Mean score: 347.05
+300/1000 | Mean score: 344.80
+400/1000 | Mean score: 344.50
+500/1000 | Mean score: 342.12
+600/1000 | Mean score: 340.97
+700/1000 | Mean score: 340.60
+800/1000 | Mean score: 342.41
+900/1000 | Mean score: 342.59
+1000/1000 | Mean score: 342.40
+model: best_model
+games: 1000
+mean_score: 342.4
+median_score: 330.0
+std_score: 109.28147143958121
+min_score: 0
+max_score: 800
+mean_waves: 1.976
+mean_survival: 20.58036666666667
+mean_reward: 32.56781590909072
+wait_pct: 18.994478556423516
+west_pct: 11.089371585540263
+east_pct: 11.065562485929146
+shoot_pct: 57.878139521323725
+dodge_pct: 0.9724478507833517
+
+[10/13] models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net256x256_edge012_linear_dodge5_v5_adaptive_20261128_120420/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 298.30
+200/1000 | Mean score: 311.15
+300/1000 | Mean score: 316.90
+400/1000 | Mean score: 319.35
+500/1000 | Mean score: 316.44
+600/1000 | Mean score: 319.03
+700/1000 | Mean score: 320.89
+800/1000 | Mean score: 319.65
+900/1000 | Mean score: 321.91
+1000/1000 | Mean score: 322.19
+model: best_model
+games: 1000
+mean_score: 322.19
+median_score: 330.0
+std_score: 100.69808290131446
+min_score: 0
+max_score: 870
+mean_waves: 1.863
+mean_survival: 19.6472
+mean_reward: 27.804487272727012
+wait_pct: 38.37357655713452
+west_pct: 11.763677945627537
+east_pct: 11.718039551013206
+shoot_pct: 36.83306866457646
+dodge_pct: 1.3116372816482755
+
+[11/13] ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.995_lr5e-05_net64x64_quadedge_adaptive/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1323.60
+200/1000 | Mean score: 1305.65
+300/1000 | Mean score: 1320.53
+400/1000 | Mean score: 1336.97
+500/1000 | Mean score: 1334.86
+600/1000 | Mean score: 1346.33
+700/1000 | Mean score: 1340.10
+800/1000 | Mean score: 1361.99
+900/1000 | Mean score: 1360.52
+1000/1000 | Mean score: 1359.66
+model: best_model
+games: 1000
+mean_score: 1359.66
+median_score: 1290.0
+std_score: 678.4297195730741
+min_score: 110
+max_score: 3030
+mean_waves: 7.186
+mean_survival: 78.78739999999999
+mean_reward: -1118.8901281818664
+wait_pct: 6.83988387314046
+west_pct: 8.322650576107348
+east_pct: 8.123041670791691
+shoot_pct: 25.173695286302124
+dodge_pct: 51.54072859365838
+
+[12/13] ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net256x256_quadedge_adaptive/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 532.40
+200/1000 | Mean score: 517.05
+300/1000 | Mean score: 500.67
+400/1000 | Mean score: 502.52
+500/1000 | Mean score: 511.08
+600/1000 | Mean score: 510.20
+700/1000 | Mean score: 514.21
+800/1000 | Mean score: 516.65
+900/1000 | Mean score: 517.26
+1000/1000 | Mean score: 517.84
+model: best_model
+games: 1000
+mean_score: 517.84
+median_score: 490.0
+std_score: 208.02099509424522
+min_score: 190
+max_score: 1880
+mean_waves: 2.981
+mean_survival: 33.9819
+mean_reward: -217.77903590908966
+wait_pct: 24.71688359587506
+west_pct: 11.438834595279644
+east_pct: 11.207633083102083
+shoot_pct: 19.478604786665844
+dodge_pct: 33.15804393907737
+
+[13/13] ../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_boost2_quadedge_adaptive/best/best_model.zip
+
+===== best_model =====
+100/1000 | Mean score: 1135.50
+200/1000 | Mean score: 1160.20
+300/1000 | Mean score: 1174.97
+400/1000 | Mean score: 1171.33
+500/1000 | Mean score: 1186.06
+600/1000 | Mean score: 1199.83
+700/1000 | Mean score: 1220.50
+800/1000 | Mean score: 1211.56
+900/1000 | Mean score: 1204.90
+1000/1000 | Mean score: 1201.78
+model: best_model
+games: 1000
+mean_score: 1201.78
+median_score: 1130.0
+std_score: 595.289703925744
+min_score: 130
+max_score: 3430
+mean_waves: 6.334
+mean_survival: 66.5901
+mean_reward: -205.3661204545396
+wait_pct: 26.900745506213887
+west_pct: 5.6250103243575245
+east_pct: 7.0456919772358555
+shoot_pct: 27.950350978098346
+dodge_pct: 32.47820121409439
+
+ALL BENCHMARKS COMPLETED

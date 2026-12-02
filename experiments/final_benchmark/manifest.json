@@ -1,0 +1,93 @@
+[
+  {
+    "name": "01_262690efa7",
+    "path": "experiments/dqn_v1_9m/models/best/best_model.zip",
+    "timesteps": 6275000,
+    "weights_sha256": "262690efa780b6153cd22ca31cd3c93d7bfbe647bf150676ad9ba20184d3da1e",
+    "archived_path": "experiments/final_benchmark/models/01_262690efa7/best_model.zip"
+  },
+  {
+    "name": "02_e645f66bd3",
+    "path": "experiments/v1_decaylr/models/best/best_model.zip",
+    "timesteps": 11675000,
+    "weights_sha256": "e645f66bd3f1e3d9373b839c05f59836d04d7d0dd7b7a45290d1ebb7e79f6630",
+    "archived_path": "experiments/final_benchmark/models/02_e645f66bd3/best_model.zip"
+  },
+  {
+    "name": "03_38fb322943",
+    "path": "experiments/v1_fixedlr/models/best/best_model.zip",
+    "timesteps": 11475000,
+    "weights_sha256": "38fb32294335e9fda6d87ef5ae8b2f76bc05b821626374406b1f95085c63ff4f",
+    "archived_path": "experiments/final_benchmark/models/03_38fb322943/best_model.zip"
+  },
+  {
+    "name": "04_64d669ec45",
+    "path": "experiments/v1_lr1e-05/models/best/best_model.zip",
+    "timesteps": 12650000,
+    "weights_sha256": "64d669ec459d4272c16c554e82e18428c338f5507564b95dada07e65f681d944",
+    "archived_path": "experiments/final_benchmark/models/04_64d669ec45/best_model.zip"
+  },
+  {
+    "name": "05_994bebc0af",
+    "path": "experiments/v1_lr2e-05/models/best/best_model.zip",
+    "timesteps": 19725000,
+    "weights_sha256": "994bebc0afa56fb77ad690848b3d9c85eadc1a1e64f0942ab3dbf6b2c5bc0a52",
+    "archived_path": "experiments/final_benchmark/models/05_994bebc0af/best_model.zip"
+  },
+  {
+    "name": "06_33c1423bc6",
+    "path": "trained_models/archive/dqn_v2_40m_20261128_095058/models/best_model.zip",
+    "timesteps": 30225000,
+    "weights_sha256": "33c1423bc6a7565b9012235c937f5724bec221c01541825a3fdf67034635de5c",
+    "archived_path": "experiments/final_benchmark/models/06_33c1423bc6/best_model.zip"
+  },
+  {
+    "name": "07_6f9e819c55",
+    "path": "trained_models/archive/dqn_v2_40m_20261128_095058/models/breakthrough_model.zip",
+    "timesteps": 17675000,
+    "weights_sha256": "6f9e819c5559ac8157f44ff120cd85e3502ed7a208ec9aa6ab519ee085584fa4",
+    "archived_path": "experiments/final_benchmark/models/07_6f9e819c55/breakthrough_model.zip"
+  },
+  {
+    "name": "08_f353b7e4b9",
+    "path": "trained_models/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr1e-05_net64x64_quadedge_adaptive/best/best_model.zip",
+    "timesteps": 2025000,
+    "weights_sha256": "f353b7e4b9daf3535eac038d03963104d41868d13270a9b11000669204d92ce2",
+    "archived_path": "experiments/final_benchmark/models/08_f353b7e4b9/best_model.zip"
+  },
+  {
+    "name": "09_8985b1f3cb",
+    "path": "models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net128x128_edge012_linear_dodge5_v5_adaptive_20261128_120340/best/best_model.zip",
+    "timesteps": 975000,
+    "weights_sha256": "8985b1f3cb909f600cd48f9b4f0736f44697f8c7406841a3f918897e46f05f7c",
+    "archived_path": "experiments/final_benchmark/models/09_8985b1f3cb/best_model.zip"
+  },
+  {
+    "name": "10_8d58df9aeb",
+    "path": "models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net256x256_edge012_linear_dodge5_v5_adaptive_20261128_120420/best/best_model.zip",
+    "timesteps": 875000,
+    "weights_sha256": "8d58df9aeb2d171f2c09cc84ff75a467bd398a148619926d0864e24831191151",
+    "archived_path": "experiments/final_benchmark/models/10_8d58df9aeb/best_model.zip"
+  },
+  {
+    "name": "11_d89a42c2a1",
+    "path": "../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.995_lr5e-05_net64x64_quadedge_adaptive/best/best_model.zip",
+    "timesteps": 1125000,
+    "weights_sha256": "d89a42c2a10f197674f904127ace40f57d44fc250c5105d43c9181fe49a7f878",
+    "archived_path": "experiments/final_benchmark/models/11_d89a42c2a1/best_model.zip"
+  },
+  {
+    "name": "12_1f66af363a",
+    "path": "../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net256x256_quadedge_adaptive/best/best_model.zip",
+    "timesteps": 1350000,
+    "weights_sha256": "1f66af363ae7c7b9def129ec818aeb6bac654e0a8c69de33cf681625ecb0d168",
+    "archived_path": "experiments/final_benchmark/models/12_1f66af363a/best_model.zip"
+  },
+  {
+    "name": "13_156945c486",
+    "path": "../dqn-v1-reproduction/models/dqn_progressive_f8_s5_dodge1_seed42_sp0.05_rb1_g0.999_lr5e-05_net64x64_boost2_quadedge_adaptive/best/best_model.zip",
+    "timesteps": 6275000,
+    "weights_sha256": "156945c4865d7860e3ce781faed7f5154f41f52f7ea61ff1c73158794f1369c6",
+    "archived_path": "experiments/final_benchmark/models/13_156945c486/best_model.zip"
+  }
+]

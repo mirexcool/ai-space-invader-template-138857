@@ -1,0 +1,2 @@
+model,games,mean_score,median_score,std_score,min_score,max_score,mean_waves,mean_survival,mean_reward,wait_pct,west_pct,east_pct,shoot_pct,dodge_pct
+best_model,1000,1036.24,800.0,705.300689351712,110,3920,5.515,59.04716666666667,-747.778556818197,6.689793187931682,11.22577148776543,10.792389135239343,19.435818258285043,51.8562279307785
