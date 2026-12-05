@@ -1,0 +1,28 @@
+{
+  "model": "models/evolution/B_seed42_20261205_101237/best_validation.npy",
+  "games": 1000,
+  "seed_start": 2000000,
+  "mean_levels": 14.463,
+  "median_levels": 15.0,
+  "std_levels": 3.6103505369977578,
+  "min_levels": 2,
+  "max_levels": 23,
+  "p10_levels": 10.0,
+  "p25_levels": 13.0,
+  "p75_levels": 17.0,
+  "p90_levels": 19.0,
+  "success_count_14": 689,
+  "success_rate_14_pct": 68.89999999999999,
+  "mean_score": 2581.23,
+  "median_score": 2700.0,
+  "mean_survival_sec": 239.3396666666667,
+  "mean_reward": 419.04230826448344,
+  "action_pct": {
+    "wait": 0.0,
+    "west": 8.806995358061554,
+    "east": 11.448582836944427,
+    "shoot": 23.54827657763931,
+    "dodge": 56.19614522735471
+  },
+  "elapsed_sec": 37.21119770803489
+}
