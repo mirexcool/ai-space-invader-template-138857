@@ -38,7 +38,8 @@ def append_csv(path, row):
 def main():
     parser = argparse.ArgumentParser()
 
-    parser.add_argument("--variant", required=True)
+    parser.add_argument("--variant")
+    parser.add_argument("--resume", type=Path)
     parser.add_argument("--population", type=int, default=100)
     parser.add_argument("--elite", type=int, default=10)
     parser.add_argument("--generations", type=int, default=500)
@@ -57,6 +58,51 @@ def main():
 
     args = parser.parse_args()
 
+    resume_path = args.resume
+    resume_state = None
+    start_generation = 1
+
+    if resume_path:
+        resume_path = resume_path.resolve()
+
+        model_dir = resume_path.parent
+        name = model_dir.name
+        result_dir = Path("results/evolution") / name
+
+        config = json.loads(
+            (result_dir / "config.json").read_text()
+        )
+
+        requested_generations = args.generations
+
+        for key, value in config.items():
+            setattr(args, key, value)
+
+        args.generations = requested_generations
+        args.resume = resume_path
+
+        if args.base_model:
+            args.base_model = Path(args.base_model)
+
+        with np.load(resume_path, allow_pickle=False) as data:
+            resume_population = data["population"].copy()
+            resume_state = json.loads(data["state"].item())
+
+            for name in (
+                "best_validation",
+                "best_median",
+                "best_success14",
+            ):
+                if name in data.files:
+                    np.save(model_dir / f"{name}.npy", data[name])
+
+        start_generation = resume_state["generation"] + 1
+
+        assert args.generations >= start_generation
+
+    elif not args.variant:
+        parser.error("--variant is required for a new run")
+
     assert 0 < args.elite < args.population
     assert args.games > 0
     assert args.generations > 0
@@ -69,38 +115,90 @@ def main():
         np.random.SeedSequence([args.seed, 100])
     )
 
-    name = (
-        f"{args.variant}_seed{args.seed}_"
-        + datetime.now().strftime("%Y%m%d_%H%M%S")
-    )
+    if resume_state is None:
+        name = (
+            f"{args.variant}_seed{args.seed}_"
+            + datetime.now().strftime("%Y%m%d_%H%M%S")
+        )
 
-    model_dir = Path("models/evolution") / name
-    result_dir = Path("results/evolution") / name
+        model_dir = Path("models/evolution") / name
+        result_dir = Path("results/evolution") / name
 
-    model_dir.mkdir(parents=True, exist_ok=False)
-    result_dir.mkdir(parents=True, exist_ok=False)
+        model_dir.mkdir(parents=True, exist_ok=False)
+        result_dir.mkdir(parents=True, exist_ok=False)
 
-    config = vars(args).copy()
+        config = vars(args).copy()
+        config.pop("resume", None)
 
-    if args.base_model:
-        config["base_model"] = str(args.base_model)
+        if args.base_model:
+            config["base_model"] = str(args.base_model)
 
-    (result_dir / "config.json").write_text(
-        json.dumps(config, indent=2)
-    )
+        (result_dir / "config.json").write_text(
+            json.dumps(config, indent=2)
+        )
 
-    base = (
-        from_dqn(args.base_model)
-        if args.base_model else None
-    )
+        base = None
 
-    population = initialize_population(
-        args.population,
-        rng,
-        base=base,
-        probability=args.mutation_prob,
-        sigma=args.sigma,
-    )
+        if args.base_model:
+            if args.base_model.suffix == ".npy":
+                base = np.load(
+                    args.base_model,
+                    allow_pickle=False,
+                ).astype(np.float32)
+
+                assert base.shape == (41925,), base.shape
+            else:
+                base = from_dqn(args.base_model)
+
+        population = initialize_population(
+            args.population,
+            rng,
+            base=base,
+            probability=args.mutation_prob,
+            sigma=args.sigma,
+        )
+
+    else:
+        base = None
+        population = list(resume_population)
+
+        rng.bit_generator.state = resume_state["rng_state"]
+        seed_rng.bit_generator.state = resume_state["seed_rng_state"]
+
+        assert len(population) == args.population
+
+        # Remove CSV rows newer than the checkpoint.
+        for filename in (
+            "population.csv",
+            "generations.csv",
+            "validation.csv",
+        ):
+            path = result_dir / filename
+
+            if not path.exists():
+                continue
+
+            with path.open(newline="") as f:
+                reader = csv.DictReader(f)
+                fields = reader.fieldnames
+                rows = [
+                    row for row in reader
+                    if int(row["generation"]) < start_generation
+                ]
+
+            temporary = path.with_suffix(".tmp")
+
+            with temporary.open("w", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=fields)
+                writer.writeheader()
+                writer.writerows(rows)
+
+            temporary.replace(path)
+
+        print(
+            f"RESUMING FROM GENERATION {start_generation}",
+            flush=True,
+        )
 
     validation_seeds = list(range(
         args.validation_seed,
@@ -113,6 +211,12 @@ def main():
 
     started = time.monotonic()
     total_games = 0
+
+    if resume_state is not None:
+        total_games = resume_state["total_games"]
+        best_validation = resume_state["best_validation"]
+        best_median = resume_state["best_median"]
+        best_success = resume_state["best_success"]
 
     print(f"Experiment: {name}", flush=True)
     print(f"Population: {args.population}", flush=True)
@@ -149,11 +253,11 @@ def main():
 
             print("BASELINE:", baseline, flush=True)
 
-        for generation in range(1, args.generations + 1):
+        for generation in range(start_generation, args.generations + 1):
             generation_start = time.monotonic()
 
             seeds = seed_rng.choice(
-                900000,
+                800000,
                 size=args.games,
                 replace=False,
             ) + 200000
@@ -286,14 +390,53 @@ def main():
                     flush=True,
                 )
 
-            if generation < args.generations:
-                population = next_generation(
-                    population,
-                    results,
-                    args.elite,
-                    rng,
-                    probability=args.mutation_prob,
-                    sigma=args.sigma,
+            population = next_generation(
+                population,
+                results,
+                args.elite,
+                rng,
+                probability=args.mutation_prob,
+                sigma=args.sigma,
+            )
+
+
+            if generation % 5 == 0 or generation == args.generations:
+                checkpoint_path = model_dir / "checkpoint.npz"
+                temporary_path = model_dir / "checkpoint.tmp.npz"
+
+                state = {
+                    "generation": generation,
+                    "total_games": total_games,
+                    "rng_state": rng.bit_generator.state,
+                    "seed_rng_state": seed_rng.bit_generator.state,
+                    "best_validation": float(best_validation),
+                    "best_median": float(best_median),
+                    "best_success": float(best_success),
+                }
+
+                np.savez(
+                    temporary_path,
+                    population=np.stack(population),
+                    state=json.dumps(state),
+                    **{
+                        name: np.load(
+                            model_dir / f"{name}.npy",
+                            allow_pickle=False,
+                        )
+                        for name in (
+                            "best_validation",
+                            "best_median",
+                            "best_success14",
+                        )
+                        if (model_dir / f"{name}.npy").exists()
+                    },
+                )
+
+                temporary_path.replace(checkpoint_path)
+
+                print(
+                    f"CHECKPOINT {generation:04d} saved",
+                    flush=True,
                 )
 
     print(f"Total games: {total_games}")

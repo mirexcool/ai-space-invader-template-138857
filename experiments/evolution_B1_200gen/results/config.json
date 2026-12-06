@@ -1,0 +1,15 @@
+{
+  "variant": "B1",
+  "population": 100,
+  "elite": 10,
+  "generations": 200,
+  "games": 20,
+  "workers": 2,
+  "seed": 43,
+  "mutation_prob": 0.05,
+  "sigma": 0.005,
+  "base_model": "experiments/evolution_B_50gen/models/best_validation.npy",
+  "validation_freq": 5,
+  "validation_games": 100,
+  "validation_seed": 110000
+}

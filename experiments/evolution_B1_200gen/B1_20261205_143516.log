@@ -1,0 +1,290 @@
+Experiment: B1_seed43_20261205_143516
+Population: 100
+Workers: 2
+BASELINE: {'fitness': 2516.116, 'mean_levels': 14.06, 'median_levels': 15.0, 'min_levels': 3, 'max_levels': 20, 'std_levels': 3.807413820429821, 'mean_score': 2511.6, 'success14': 0.67, 'mean_survival': 249.8966666666667}
+GEN 0001 | fitness=2868.41 | mean=15.90 | median=16.00 | max=21 | success14=90.0% | time=263.3s
+VALIDATION 0001 | mean=15.06 | median=16.00 | max=21 | success14=61.0%
+GEN 0002 | fitness=2782.86 | mean=15.55 | median=15.50 | max=20 | success14=85.0% | time=263.5s
+GEN 0003 | fitness=2701.51 | mean=15.00 | median=15.00 | max=19 | success14=85.0% | time=250.9s
+GEN 0004 | fitness=2763.09 | mean=15.60 | median=15.50 | max=20 | success14=80.0% | time=248.9s
+GEN 0005 | fitness=2763.43 | mean=15.60 | median=16.00 | max=19 | success14=75.0% | time=270.6s
+VALIDATION 0005 | mean=13.52 | median=14.50 | max=23 | success14=56.0%
+CHECKPOINT 0005 saved
+GEN 0006 | fitness=2705.82 | mean=14.80 | median=15.50 | max=18 | success14=85.0% | time=274.6s
+GEN 0007 | fitness=2651.49 | mean=14.75 | median=16.00 | max=20 | success14=70.0% | time=277.1s
+GEN 0008 | fitness=2747.47 | mean=15.45 | median=15.00 | max=22 | success14=85.0% | time=284.4s
+GEN 0009 | fitness=2656.76 | mean=15.05 | median=15.00 | max=21 | success14=75.0% | time=252.1s
+GEN 0010 | fitness=2687.03 | mean=14.85 | median=16.50 | max=20 | success14=70.0% | time=225.5s
+VALIDATION 0010 | mean=14.25 | median=15.00 | max=22 | success14=63.0%
+CHECKPOINT 0010 saved
+GEN 0011 | fitness=2773.05 | mean=15.70 | median=16.50 | max=22 | success14=70.0% | time=247.7s
+GEN 0012 | fitness=2566.10 | mean=14.40 | median=15.00 | max=19 | success14=70.0% | time=255.0s
+GEN 0013 | fitness=2677.48 | mean=15.00 | median=16.00 | max=21 | success14=70.0% | time=251.2s
+GEN 0014 | fitness=2712.57 | mean=15.10 | median=16.00 | max=19 | success14=75.0% | time=251.6s
+GEN 0015 | fitness=2647.00 | mean=14.70 | median=16.50 | max=21 | success14=65.0% | time=229.2s
+VALIDATION 0015 | mean=13.65 | median=14.00 | max=23 | success14=53.0%
+CHECKPOINT 0015 saved
+GEN 0016 | fitness=2873.95 | mean=15.95 | median=16.00 | max=21 | success14=90.0% | time=250.5s
+GEN 0017 | fitness=2717.18 | mean=15.15 | median=15.50 | max=20 | success14=80.0% | time=273.1s
+GEN 0018 | fitness=2712.91 | mean=15.35 | median=15.50 | max=21 | success14=75.0% | time=251.5s
+GEN 0019 | fitness=2752.80 | mean=15.25 | median=15.50 | max=21 | success14=85.0% | time=261.7s
+GEN 0020 | fitness=2621.80 | mean=14.95 | median=15.00 | max=20 | success14=70.0% | time=262.8s
+VALIDATION 0020 | mean=14.16 | median=15.00 | max=22 | success14=68.0%
+CHECKPOINT 0020 saved
+GEN 0021 | fitness=2632.68 | mean=15.05 | median=15.00 | max=21 | success14=70.0% | time=272.0s
+GEN 0022 | fitness=2732.20 | mean=15.30 | median=15.50 | max=21 | success14=80.0% | time=258.3s
+GEN 0023 | fitness=2646.39 | mean=14.95 | median=15.00 | max=18 | success14=75.0% | time=246.6s
+GEN 0024 | fitness=2702.32 | mean=15.00 | median=16.00 | max=21 | success14=75.0% | time=246.8s
+GEN 0025 | fitness=2662.26 | mean=15.10 | median=16.00 | max=21 | success14=65.0% | time=230.0s
+VALIDATION 0025 | mean=13.52 | median=14.00 | max=21 | success14=56.0%
+CHECKPOINT 0025 saved
+GEN 0026 | fitness=2702.11 | mean=14.75 | median=16.00 | max=21 | success14=80.0% | time=225.5s
+GEN 0027 | fitness=2640.99 | mean=14.90 | median=15.00 | max=20 | success14=75.0% | time=205.1s
+GEN 0028 | fitness=2672.18 | mean=15.20 | median=16.00 | max=19 | success14=65.0% | time=224.6s
+GEN 0029 | fitness=2773.18 | mean=15.45 | median=16.00 | max=22 | success14=80.0% | time=237.3s
+GEN 0030 | fitness=2800.22 | mean=15.95 | median=16.00 | max=21 | success14=75.0% | time=222.3s
+VALIDATION 0030 | mean=13.88 | median=15.00 | max=21 | success14=60.0%
+CHECKPOINT 0030 saved
+GEN 0031 | fitness=2753.28 | mean=15.50 | median=15.50 | max=21 | success14=80.0% | time=237.4s
+GEN 0032 | fitness=2716.82 | mean=15.15 | median=16.00 | max=22 | success14=75.0% | time=222.8s
+GEN 0033 | fitness=2924.95 | mean=16.45 | median=16.00 | max=21 | success14=90.0% | time=213.9s
+GEN 0034 | fitness=2778.04 | mean=15.25 | median=16.00 | max=19 | success14=85.0% | time=221.6s
+GEN 0035 | fitness=2834.24 | mean=16.05 | median=15.00 | max=22 | success14=90.0% | time=221.1s
+VALIDATION 0035 | mean=14.40 | median=15.00 | max=21 | success14=66.0%
+CHECKPOINT 0035 saved
+GEN 0036 | fitness=2779.49 | mean=15.75 | median=16.00 | max=21 | success14=75.0% | time=216.5s
+GEN 0037 | fitness=2828.17 | mean=15.75 | median=16.00 | max=20 | success14=85.0% | time=229.5s
+GEN 0038 | fitness=2838.74 | mean=15.85 | median=16.00 | max=20 | success14=85.0% | time=235.2s
+GEN 0039 | fitness=3045.45 | mean=17.15 | median=17.50 | max=24 | success14=85.0% | time=228.1s
+GEN 0040 | fitness=2763.22 | mean=15.35 | median=17.50 | max=22 | success14=65.0% | time=222.3s
+VALIDATION 0040 | mean=12.70 | median=13.00 | max=22 | success14=49.0%
+CHECKPOINT 0040 saved
+GEN 0041 | fitness=2742.68 | mean=15.65 | median=16.00 | max=22 | success14=70.0% | time=219.7s
+GEN 0042 | fitness=2786.99 | mean=15.35 | median=16.00 | max=20 | success14=85.0% | time=196.8s
+GEN 0043 | fitness=2716.55 | mean=14.90 | median=16.00 | max=19 | success14=80.0% | time=222.1s
+GEN 0044 | fitness=2833.26 | mean=15.55 | median=16.00 | max=21 | success14=90.0% | time=227.1s
+GEN 0045 | fitness=2838.29 | mean=15.85 | median=16.00 | max=22 | success14=85.0% | time=230.0s
+VALIDATION 0045 | mean=15.35 | median=16.00 | max=22 | success14=73.0%
+CHECKPOINT 0045 saved
+GEN 0046 | fitness=2833.16 | mean=15.80 | median=16.00 | max=20 | success14=85.0% | time=230.1s
+GEN 0047 | fitness=2837.51 | mean=15.85 | median=16.00 | max=21 | success14=85.0% | time=224.7s
+GEN 0048 | fitness=2742.91 | mean=15.65 | median=15.50 | max=22 | success14=75.0% | time=225.5s
+GEN 0049 | fitness=2915.08 | mean=16.35 | median=16.00 | max=20 | success14=90.0% | time=228.5s
+GEN 0050 | fitness=2798.84 | mean=15.95 | median=15.50 | max=21 | success14=80.0% | time=235.1s
+VALIDATION 0050 | mean=13.74 | median=14.00 | max=21 | success14=55.0%
+CHECKPOINT 0050 saved
+GEN 0051 | fitness=2869.24 | mean=16.15 | median=16.50 | max=22 | success14=80.0% | time=227.0s
+GEN 0052 | fitness=2762.76 | mean=15.60 | median=16.00 | max=23 | success14=75.0% | time=252.7s
+GEN 0053 | fitness=2848.14 | mean=15.95 | median=16.00 | max=22 | success14=85.0% | time=245.9s
+GEN 0054 | fitness=2863.16 | mean=15.85 | median=17.00 | max=21 | success14=80.0% | time=233.4s
+GEN 0055 | fitness=2827.02 | mean=15.50 | median=17.00 | max=20 | success14=80.0% | time=245.1s
+VALIDATION 0055 | mean=15.33 | median=16.00 | max=21 | success14=80.0%
+CHECKPOINT 0055 saved
+GEN 0056 | fitness=2947.66 | mean=16.20 | median=17.00 | max=22 | success14=90.0% | time=245.7s
+GEN 0057 | fitness=2898.49 | mean=15.95 | median=16.50 | max=21 | success14=90.0% | time=256.0s
+GEN 0058 | fitness=2888.59 | mean=16.35 | median=17.00 | max=22 | success14=75.0% | time=241.9s
+GEN 0059 | fitness=2827.49 | mean=16.00 | median=16.00 | max=22 | success14=80.0% | time=247.1s
+GEN 0060 | fitness=2964.32 | mean=16.60 | median=17.00 | max=21 | success14=85.0% | time=253.7s
+VALIDATION 0060 | mean=14.01 | median=15.00 | max=21 | success14=67.0%
+CHECKPOINT 0060 saved
+GEN 0061 | fitness=2928.28 | mean=16.00 | median=17.00 | max=20 | success14=90.0% | time=240.3s
+GEN 0062 | fitness=3003.68 | mean=16.50 | median=18.00 | max=21 | success14=85.0% | time=254.3s
+GEN 0063 | fitness=3050.23 | mean=17.20 | median=17.00 | max=21 | success14=90.0% | time=242.1s
+GEN 0064 | fitness=2747.15 | mean=15.45 | median=16.00 | max=21 | success14=75.0% | time=247.8s
+GEN 0065 | fitness=2879.03 | mean=16.00 | median=16.00 | max=19 | success14=90.0% | time=281.1s
+VALIDATION 0065 | mean=12.97 | median=14.00 | max=23 | success14=53.0%
+CHECKPOINT 0065 saved
+GEN 0066 | fitness=2822.60 | mean=15.95 | median=16.00 | max=22 | success14=80.0% | time=250.5s
+GEN 0067 | fitness=2903.47 | mean=16.25 | median=16.50 | max=21 | success14=85.0% | time=255.1s
+GEN 0068 | fitness=2989.59 | mean=16.60 | median=16.50 | max=22 | success14=95.0% | time=247.0s
+GEN 0069 | fitness=2959.11 | mean=16.30 | median=17.50 | max=20 | success14=85.0% | time=264.3s
+GEN 0070 | fitness=2903.64 | mean=16.25 | median=16.50 | max=22 | success14=85.0% | time=253.3s
+VALIDATION 0070 | mean=15.49 | median=16.00 | max=23 | success14=72.0%
+CHECKPOINT 0070 saved
+GEN 0071 | fitness=2863.32 | mean=15.85 | median=17.00 | max=19 | success14=80.0% | time=275.1s
+GEN 0072 | fitness=2884.07 | mean=16.05 | median=17.00 | max=23 | success14=80.0% | time=248.7s
+GEN 0073 | fitness=3015.25 | mean=17.10 | median=16.50 | max=23 | success14=90.0% | time=244.8s
+GEN 0074 | fitness=3141.72 | mean=17.60 | median=18.00 | max=24 | success14=90.0% | time=248.2s
+GEN 0075 | fitness=2847.60 | mean=15.70 | median=16.50 | max=21 | success14=85.0% | time=252.7s
+VALIDATION 0075 | mean=14.48 | median=15.00 | max=20 | success14=64.0%
+CHECKPOINT 0075 saved
+GEN 0076 | fitness=2958.75 | mean=16.55 | median=17.50 | max=22 | success14=80.0% | time=250.8s
+GEN 0077 | fitness=2842.39 | mean=15.65 | median=17.00 | max=20 | success14=80.0% | time=243.0s
+GEN 0078 | fitness=2968.91 | mean=16.65 | median=17.00 | max=22 | success14=85.0% | time=248.4s
+GEN 0079 | fitness=3003.90 | mean=16.50 | median=17.50 | max=21 | success14=90.0% | time=251.2s
+GEN 0080 | fitness=2923.53 | mean=16.70 | median=16.00 | max=22 | success14=85.0% | time=250.2s
+VALIDATION 0080 | mean=14.28 | median=16.00 | max=22 | success14=62.0%
+CHECKPOINT 0080 saved
+GEN 0081 | fitness=2938.62 | mean=16.60 | median=17.00 | max=23 | success14=80.0% | time=256.1s
+GEN 0082 | fitness=3035.11 | mean=17.05 | median=17.00 | max=20 | success14=90.0% | time=254.0s
+GEN 0083 | fitness=2806.61 | mean=15.55 | median=16.00 | max=19 | success14=85.0% | time=253.2s
+GEN 0084 | fitness=3271.76 | mean=18.15 | median=19.00 | max=22 | success14=95.0% | time=251.9s
+GEN 0085 | fitness=2919.62 | mean=16.40 | median=16.00 | max=23 | success14=90.0% | time=252.0s
+VALIDATION 0085 | mean=14.58 | median=16.00 | max=23 | success14=66.0%
+CHECKPOINT 0085 saved
+GEN 0086 | fitness=2823.18 | mean=15.95 | median=16.00 | max=20 | success14=80.0% | time=254.8s
+GEN 0087 | fitness=2907.55 | mean=16.05 | median=17.00 | max=20 | success14=85.0% | time=282.7s
+GEN 0088 | fitness=2923.24 | mean=16.45 | median=17.00 | max=20 | success14=80.0% | time=254.6s
+GEN 0089 | fitness=2852.52 | mean=16.00 | median=16.50 | max=21 | success14=80.0% | time=265.1s
+GEN 0090 | fitness=2862.93 | mean=16.10 | median=17.00 | max=20 | success14=75.0% | time=275.2s
+VALIDATION 0090 | mean=14.86 | median=16.00 | max=21 | success14=71.0%
+CHECKPOINT 0090 saved
+GEN 0091 | fitness=3064.14 | mean=16.85 | median=17.00 | max=21 | success14=100.0% | time=272.5s
+GEN 0092 | fitness=2827.63 | mean=15.50 | median=16.00 | max=18 | success14=90.0% | time=267.4s
+GEN 0093 | fitness=2943.07 | mean=16.15 | median=17.50 | max=20 | success14=85.0% | time=268.0s
+GEN 0094 | fitness=2792.76 | mean=15.40 | median=16.00 | max=21 | success14=85.0% | time=275.6s
+GEN 0095 | fitness=2906.43 | mean=15.80 | median=17.00 | max=20 | success14=90.0% | time=258.5s
+VALIDATION 0095 | mean=14.60 | median=16.00 | max=21 | success14=72.0%
+CHECKPOINT 0095 saved
+GEN 0096 | fitness=3008.28 | mean=16.55 | median=17.50 | max=21 | success14=90.0% | time=239.8s
+GEN 0097 | fitness=3009.41 | mean=17.30 | median=16.00 | max=24 | success14=90.0% | time=288.4s
+GEN 0098 | fitness=2802.45 | mean=15.50 | median=16.00 | max=20 | success14=85.0% | time=268.9s
+GEN 0099 | fitness=2938.15 | mean=16.10 | median=18.00 | max=20 | success14=80.0% | time=276.0s
+GEN 0100 | fitness=2793.15 | mean=15.65 | median=16.00 | max=22 | success14=80.0% | time=256.6s
+VALIDATION 0100 | mean=14.66 | median=16.00 | max=22 | success14=63.0%
+CHECKPOINT 0100 saved
+GEN 0101 | fitness=2938.91 | mean=16.35 | median=16.50 | max=21 | success14=90.0% | time=252.1s
+GEN 0102 | fitness=2838.44 | mean=15.85 | median=17.00 | max=20 | success14=75.0% | time=250.5s
+GEN 0103 | fitness=2832.26 | mean=16.05 | median=16.50 | max=21 | success14=75.0% | time=248.5s
+GEN 0104 | fitness=2888.22 | mean=15.85 | median=17.00 | max=21 | success14=85.0% | time=248.6s
+GEN 0105 | fitness=2751.18 | mean=15.25 | median=16.00 | max=20 | success14=80.0% | time=251.3s
+VALIDATION 0105 | mean=12.94 | median=14.00 | max=22 | success14=57.0%
+CHECKPOINT 0105 saved
+GEN 0106 | fitness=3029.48 | mean=16.75 | median=17.00 | max=21 | success14=95.0% | time=255.0s
+GEN 0107 | fitness=2974.78 | mean=16.70 | median=17.50 | max=21 | success14=80.0% | time=258.2s
+GEN 0108 | fitness=2909.57 | mean=16.55 | median=15.50 | max=25 | success14=90.0% | time=273.1s
+GEN 0109 | fitness=2933.35 | mean=16.30 | median=17.00 | max=22 | success14=85.0% | time=268.1s
+GEN 0110 | fitness=2887.47 | mean=15.85 | median=17.00 | max=20 | success14=85.0% | time=277.6s
+VALIDATION 0110 | mean=15.94 | median=16.50 | max=23 | success14=80.0%
+CHECKPOINT 0110 saved
+GEN 0111 | fitness=2944.80 | mean=16.15 | median=16.00 | max=19 | success14=100.0% | time=275.2s
+GEN 0112 | fitness=2919.00 | mean=16.15 | median=17.00 | max=23 | success14=85.0% | time=245.4s
+GEN 0113 | fitness=2934.70 | mean=16.55 | median=17.50 | max=22 | success14=75.0% | time=247.3s
+GEN 0114 | fitness=2852.57 | mean=15.50 | median=16.50 | max=19 | success14=90.0% | time=260.6s
+GEN 0115 | fitness=2888.02 | mean=16.10 | median=17.00 | max=23 | success14=80.0% | time=249.2s
+VALIDATION 0115 | mean=14.88 | median=16.00 | max=22 | success14=67.0%
+CHECKPOINT 0115 saved
+GEN 0116 | fitness=2903.62 | mean=16.00 | median=17.00 | max=23 | success14=85.0% | time=240.2s
+GEN 0117 | fitness=2863.55 | mean=16.10 | median=16.50 | max=19 | success14=80.0% | time=226.0s
+GEN 0118 | fitness=2948.20 | mean=16.20 | median=17.00 | max=19 | success14=90.0% | time=239.4s
+GEN 0119 | fitness=3086.13 | mean=17.05 | median=18.00 | max=20 | success14=90.0% | time=255.3s
+GEN 0120 | fitness=2944.03 | mean=16.40 | median=17.50 | max=21 | success14=80.0% | time=276.3s
+VALIDATION 0120 | mean=15.48 | median=16.00 | max=25 | success14=80.0%
+CHECKPOINT 0120 saved
+GEN 0121 | fitness=3140.29 | mean=17.35 | median=18.00 | max=22 | success14=95.0% | time=265.1s
+GEN 0122 | fitness=3090.33 | mean=17.35 | median=17.00 | max=23 | success14=95.0% | time=296.5s
+GEN 0123 | fitness=3002.22 | mean=16.50 | median=18.00 | max=20 | success14=85.0% | time=280.7s
+GEN 0124 | fitness=2943.01 | mean=16.40 | median=17.50 | max=20 | success14=80.0% | time=271.9s
+GEN 0125 | fitness=3095.20 | mean=17.15 | median=18.00 | max=22 | success14=90.0% | time=290.4s
+VALIDATION 0125 | mean=16.21 | median=17.00 | max=23 | success14=84.0%
+CHECKPOINT 0125 saved
+GEN 0126 | fitness=3108.53 | mean=17.05 | median=19.00 | max=21 | success14=85.0% | time=315.6s
+GEN 0127 | fitness=2992.61 | mean=16.65 | median=17.00 | max=20 | success14=90.0% | time=317.3s
+GEN 0128 | fitness=3230.16 | mean=18.00 | median=19.00 | max=21 | success14=90.0% | time=311.7s
+GEN 0129 | fitness=3121.24 | mean=17.40 | median=18.00 | max=22 | success14=90.0% | time=310.0s
+GEN 0130 | fitness=2983.83 | mean=16.55 | median=18.50 | max=23 | success14=75.0% | time=267.5s
+VALIDATION 0130 | mean=15.07 | median=16.00 | max=22 | success14=72.0%
+CHECKPOINT 0130 saved
+GEN 0131 | fitness=3109.74 | mean=17.05 | median=18.00 | max=21 | success14=95.0% | time=279.0s
+GEN 0132 | fitness=2994.51 | mean=16.65 | median=17.00 | max=20 | success14=90.0% | time=281.5s
+GEN 0133 | fitness=2932.89 | mean=16.05 | median=18.00 | max=20 | success14=80.0% | time=261.5s
+GEN 0134 | fitness=2993.88 | mean=16.65 | median=17.00 | max=22 | success14=90.0% | time=278.7s
+GEN 0135 | fitness=3171.26 | mean=17.65 | median=18.00 | max=23 | success14=95.0% | time=281.3s
+VALIDATION 0135 | mean=16.10 | median=17.00 | max=23 | success14=80.0%
+CHECKPOINT 0135 saved
+GEN 0136 | fitness=3013.38 | mean=16.60 | median=17.50 | max=22 | success14=90.0% | time=267.1s
+GEN 0137 | fitness=3094.74 | mean=17.15 | median=18.00 | max=23 | success14=90.0% | time=270.4s
+GEN 0138 | fitness=3034.40 | mean=16.80 | median=18.00 | max=20 | success14=85.0% | time=239.0s
+GEN 0139 | fitness=3014.64 | mean=16.60 | median=18.00 | max=20 | success14=85.0% | time=245.3s
+GEN 0140 | fitness=3032.99 | mean=16.80 | median=18.00 | max=22 | success14=85.0% | time=258.8s
+VALIDATION 0140 | mean=16.32 | median=17.00 | max=23 | success14=86.0%
+CHECKPOINT 0140 saved
+GEN 0141 | fitness=3049.99 | mean=16.95 | median=17.50 | max=21 | success14=90.0% | time=251.5s
+GEN 0142 | fitness=2999.11 | mean=16.70 | median=17.00 | max=23 | success14=90.0% | time=255.0s
+GEN 0143 | fitness=3226.05 | mean=17.95 | median=18.00 | max=23 | success14=100.0% | time=262.5s
+GEN 0144 | fitness=3079.12 | mean=17.00 | median=18.50 | max=22 | success14=85.0% | time=253.7s
+GEN 0145 | fitness=3064.00 | mean=16.85 | median=18.00 | max=23 | success14=90.0% | time=240.8s
+VALIDATION 0145 | mean=16.79 | median=17.00 | max=23 | success14=85.0%
+CHECKPOINT 0145 saved
+GEN 0146 | fitness=3024.41 | mean=16.95 | median=18.00 | max=24 | success14=80.0% | time=248.5s
+GEN 0147 | fitness=3063.95 | mean=17.10 | median=17.00 | max=22 | success14=95.0% | time=245.3s
+GEN 0148 | fitness=3281.22 | mean=18.25 | median=19.00 | max=21 | success14=95.0% | time=273.1s
+GEN 0149 | fitness=3210.57 | mean=18.05 | median=18.00 | max=21 | success14=95.0% | time=254.6s
+GEN 0150 | fitness=3154.23 | mean=17.50 | median=18.00 | max=21 | success14=95.0% | time=272.4s
+VALIDATION 0150 | mean=15.74 | median=17.00 | max=21 | success14=77.0%
+CHECKPOINT 0150 saved
+GEN 0151 | fitness=3079.34 | mean=17.25 | median=18.00 | max=23 | success14=85.0% | time=255.8s
+GEN 0152 | fitness=3204.55 | mean=17.75 | median=19.00 | max=22 | success14=90.0% | time=264.4s
+GEN 0153 | fitness=3194.83 | mean=17.65 | median=19.00 | max=22 | success14=90.0% | time=256.1s
+GEN 0154 | fitness=3195.18 | mean=17.65 | median=18.50 | max=22 | success14=95.0% | time=266.2s
+GEN 0155 | fitness=3230.07 | mean=18.00 | median=18.50 | max=22 | success14=95.0% | time=249.5s
+VALIDATION 0155 | mean=16.62 | median=17.00 | max=23 | success14=82.0%
+CHECKPOINT 0155 saved
+GEN 0156 | fitness=3205.18 | mean=18.00 | median=17.50 | max=24 | success14=100.0% | time=269.4s
+GEN 0157 | fitness=3245.24 | mean=18.15 | median=19.00 | max=22 | success14=90.0% | time=267.6s
+GEN 0158 | fitness=3103.85 | mean=17.25 | median=18.00 | max=22 | success14=90.0% | time=273.0s
+GEN 0159 | fitness=3114.99 | mean=17.35 | median=18.00 | max=22 | success14=90.0% | time=256.0s
+GEN 0160 | fitness=2991.76 | mean=16.40 | median=18.50 | max=20 | success14=80.0% | time=273.6s
+VALIDATION 0160 | mean=15.40 | median=16.00 | max=22 | success14=73.0%
+CHECKPOINT 0160 saved
+GEN 0161 | fitness=3068.75 | mean=17.15 | median=18.00 | max=22 | success14=85.0% | time=253.0s
+GEN 0162 | fitness=3179.34 | mean=17.75 | median=19.00 | max=24 | success14=85.0% | time=244.5s
+GEN 0163 | fitness=3310.68 | mean=18.55 | median=18.50 | max=22 | success14=100.0% | time=249.3s
+GEN 0164 | fitness=3320.49 | mean=18.40 | median=19.00 | max=22 | success14=100.0% | time=263.4s
+GEN 0165 | fitness=3109.01 | mean=17.30 | median=18.00 | max=22 | success14=90.0% | time=256.1s
+VALIDATION 0165 | mean=15.89 | median=16.50 | max=21 | success14=83.0%
+CHECKPOINT 0165 saved
+GEN 0166 | fitness=3119.55 | mean=17.40 | median=18.00 | max=22 | success14=90.0% | time=255.4s
+GEN 0167 | fitness=3144.34 | mean=17.65 | median=18.00 | max=25 | success14=90.0% | time=240.4s
+GEN 0168 | fitness=3190.63 | mean=17.85 | median=18.00 | max=22 | success14=95.0% | time=235.2s
+GEN 0169 | fitness=3225.01 | mean=17.95 | median=18.00 | max=22 | success14=100.0% | time=236.0s
+GEN 0170 | fitness=3245.62 | mean=18.15 | median=19.00 | max=25 | success14=90.0% | time=255.3s
+VALIDATION 0170 | mean=17.01 | median=18.00 | max=23 | success14=88.0%
+CHECKPOINT 0170 saved
+GEN 0171 | fitness=3156.36 | mean=17.75 | median=18.00 | max=22 | success14=90.0% | time=232.4s
+GEN 0172 | fitness=3265.07 | mean=18.35 | median=18.00 | max=22 | success14=100.0% | time=236.3s
+GEN 0173 | fitness=3282.01 | mean=18.50 | median=18.00 | max=22 | success14=100.0% | time=235.5s
+GEN 0174 | fitness=3175.57 | mean=17.70 | median=18.00 | max=21 | success14=95.0% | time=246.7s
+GEN 0175 | fitness=3145.12 | mean=17.40 | median=18.00 | max=24 | success14=95.0% | time=254.5s
+VALIDATION 0175 | mean=15.96 | median=16.00 | max=24 | success14=80.0%
+CHECKPOINT 0175 saved
+GEN 0176 | fitness=3115.42 | mean=17.35 | median=18.00 | max=21 | success14=90.0% | time=259.1s
+GEN 0177 | fitness=3311.90 | mean=18.30 | median=19.50 | max=22 | success14=95.0% | time=228.6s
+GEN 0178 | fitness=3345.61 | mean=18.65 | median=19.50 | max=23 | success14=95.0% | time=241.0s
+GEN 0179 | fitness=3350.74 | mean=18.70 | median=19.00 | max=24 | success14=100.0% | time=235.8s
+GEN 0180 | fitness=3266.04 | mean=18.35 | median=18.00 | max=24 | success14=100.0% | time=254.9s
+VALIDATION 0180 | mean=17.38 | median=18.00 | max=24 | success14=87.0%
+CHECKPOINT 0180 saved
+GEN 0181 | fitness=3230.62 | mean=18.00 | median=19.00 | max=22 | success14=90.0% | time=242.6s
+GEN 0182 | fitness=3200.14 | mean=17.95 | median=19.00 | max=22 | success14=85.0% | time=237.6s
+GEN 0183 | fitness=3275.95 | mean=18.20 | median=19.00 | max=23 | success14=95.0% | time=263.4s
+GEN 0184 | fitness=3220.45 | mean=17.90 | median=18.00 | max=21 | success14=100.0% | time=238.5s
+GEN 0185 | fitness=3326.88 | mean=18.70 | median=18.50 | max=22 | success14=100.0% | time=249.4s
+VALIDATION 0185 | mean=16.11 | median=17.00 | max=21 | success14=78.0%
+CHECKPOINT 0185 saved
+GEN 0186 | fitness=3188.76 | mean=17.60 | median=19.00 | max=23 | success14=90.0% | time=248.7s
+GEN 0187 | fitness=3255.76 | mean=18.25 | median=19.00 | max=21 | success14=90.0% | time=269.7s
+GEN 0188 | fitness=3169.72 | mean=17.40 | median=19.00 | max=22 | success14=90.0% | time=246.7s
+GEN 0189 | fitness=3280.73 | mean=18.50 | median=19.00 | max=24 | success14=90.0% | time=260.8s
+GEN 0190 | fitness=3219.90 | mean=18.15 | median=19.00 | max=23 | success14=85.0% | time=267.6s
+VALIDATION 0190 | mean=18.02 | median=19.00 | max=24 | success14=88.0%
+CHECKPOINT 0190 saved
+GEN 0191 | fitness=3361.66 | mean=19.05 | median=19.00 | max=24 | success14=95.0% | time=266.7s
+GEN 0192 | fitness=3341.28 | mean=18.60 | median=19.00 | max=24 | success14=100.0% | time=271.5s
+GEN 0193 | fitness=3452.36 | mean=19.20 | median=20.00 | max=22 | success14=100.0% | time=259.2s
+GEN 0194 | fitness=3326.79 | mean=18.70 | median=19.00 | max=23 | success14=95.0% | time=258.4s
+GEN 0195 | fitness=3180.85 | mean=17.75 | median=18.00 | max=26 | success14=95.0% | time=255.0s
+VALIDATION 0195 | mean=16.48 | median=17.00 | max=24 | success14=78.0%
+CHECKPOINT 0195 saved
+GEN 0196 | fitness=3351.68 | mean=18.70 | median=19.00 | max=24 | success14=100.0% | time=268.6s
+GEN 0197 | fitness=3442.97 | mean=19.10 | median=20.00 | max=23 | success14=100.0% | time=269.5s
+GEN 0198 | fitness=3300.30 | mean=18.45 | median=19.00 | max=22 | success14=95.0% | time=258.4s
+GEN 0199 | fitness=3390.90 | mean=19.10 | median=19.00 | max=23 | success14=100.0% | time=279.5s
+GEN 0200 | fitness=3299.91 | mean=18.45 | median=19.00 | max=25 | success14=95.0% | time=250.5s
+VALIDATION 0200 | mean=17.63 | median=19.00 | max=23 | success14=86.0%
+CHECKPOINT 0200 saved
+Total games: 404200
+Elapsed: 51945.3s
+Best validation fitness: 3222.05
+Best validation median: 19.00
+Best validation success14: 88.0%
