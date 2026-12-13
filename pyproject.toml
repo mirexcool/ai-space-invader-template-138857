@@ -33,7 +33,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["server", "agents", "training"]
+packages = ["server", "agents", "training", "training_evolution"]
 
 [tool.setuptools.package-data]
 server = ["viewer/*"]

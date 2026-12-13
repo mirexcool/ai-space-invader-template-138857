@@ -79,7 +79,7 @@ if __name__ == "__main__":
 
     parser.add_argument(
         "--uri",
-        default="ws://localhost:8780/ws"
+        default="ws://localhost:8765/ws"
     )
 
     parser.add_argument(
