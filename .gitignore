@@ -230,3 +230,5 @@ __pycache__/
 results/
 models/
 agent_analysis*.jsonl
+
+.Rhistory
