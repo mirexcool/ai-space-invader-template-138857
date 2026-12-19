@@ -1,3 +1,5 @@
+"""Train a neural policy using population-based evolutionary optimization."""
+
 import argparse
 import csv
 import json
@@ -17,17 +19,17 @@ from training_evolution.population import (
 
 
 def evaluate_task(task):
+    """Evaluate a genome and its seeds in a worker process."""
     genome, seeds = task
     return evaluate(genome, seeds)
 
 
 def append_csv(path, row):
+    """Append a result row to a CSV and write its header when needed."""
     exists = path.exists()
 
     with path.open("a", newline="") as f:
-        writer = csv.DictWriter(
-            f, fieldnames=list(row.keys())
-        )
+        writer = csv.DictWriter(f, fieldnames=list(row.keys()))
 
         if not exists:
             writer.writeheader()
@@ -36,6 +38,7 @@ def append_csv(path, row):
 
 
 def main():
+    """Run or resume evolutionary training, validation and checkpointing."""
     parser = argparse.ArgumentParser()
 
     parser.add_argument("--variant")
@@ -69,9 +72,7 @@ def main():
         name = model_dir.name
         result_dir = Path("results/evolution") / name
 
-        config = json.loads(
-            (result_dir / "config.json").read_text()
-        )
+        config = json.loads((result_dir / "config.json").read_text())
 
         requested_generations = args.generations
 
@@ -111,15 +112,10 @@ def main():
 
     rng = np.random.default_rng(args.seed)
 
-    seed_rng = np.random.default_rng(
-        np.random.SeedSequence([args.seed, 100])
-    )
+    seed_rng = np.random.default_rng(np.random.SeedSequence([args.seed, 100]))
 
     if resume_state is None:
-        name = (
-            f"{args.variant}_seed{args.seed}_"
-            + datetime.now().strftime("%Y%m%d_%H%M%S")
-        )
+        name = f"{args.variant}_seed{args.seed}_" + datetime.now().strftime("%Y%m%d_%H%M%S")
 
         model_dir = Path("models/evolution") / name
         result_dir = Path("results/evolution") / name
@@ -133,9 +129,7 @@ def main():
         if args.base_model:
             config["base_model"] = str(args.base_model)
 
-        (result_dir / "config.json").write_text(
-            json.dumps(config, indent=2)
-        )
+        (result_dir / "config.json").write_text(json.dumps(config, indent=2))
 
         base = None
 
@@ -181,10 +175,7 @@ def main():
             with path.open(newline="") as f:
                 reader = csv.DictReader(f)
                 fields = reader.fieldnames
-                rows = [
-                    row for row in reader
-                    if int(row["generation"]) < start_generation
-                ]
+                rows = [row for row in reader if int(row["generation"]) < start_generation]
 
             temporary = path.with_suffix(".tmp")
 
@@ -200,10 +191,12 @@ def main():
             flush=True,
         )
 
-    validation_seeds = list(range(
-        args.validation_seed,
-        args.validation_seed + args.validation_games,
-    ))
+    validation_seeds = list(
+        range(
+            args.validation_seed,
+            args.validation_seed + args.validation_games,
+        )
+    )
 
     best_validation = -np.inf
     best_median = -np.inf
@@ -222,15 +215,9 @@ def main():
     print(f"Population: {args.population}", flush=True)
     print(f"Workers: {args.workers}", flush=True)
 
-    with ProcessPoolExecutor(
-        max_workers=args.workers
-    ) as executor:
-
+    with ProcessPoolExecutor(max_workers=args.workers) as executor:
         if base is not None:
-            baseline = executor.submit(
-                evaluate_task,
-                (base, validation_seeds)
-            ).result()
+            baseline = executor.submit(evaluate_task, (base, validation_seeds)).result()
 
             total_games += args.validation_games
 
@@ -256,20 +243,18 @@ def main():
         for generation in range(start_generation, args.generations + 1):
             generation_start = time.monotonic()
 
-            seeds = seed_rng.choice(
-                800000,
-                size=args.games,
-                replace=False,
-            ) + 200000
-
-            tasks = [
-                (genome, seeds)
-                for genome in population
-            ]
-
-            results = list(
-                executor.map(evaluate_task, tasks)
+            seeds = (
+                seed_rng.choice(
+                    800000,
+                    size=args.games,
+                    replace=False,
+                )
+                + 200000
             )
+
+            tasks = [(genome, seeds) for genome in population]
+
+            results = list(executor.map(evaluate_task, tasks))
 
             total_games += args.population * args.games
 
@@ -296,25 +281,13 @@ def main():
             row = {
                 "generation": generation,
                 **metrics,
-                "population_mean_fitness": float(
-                    np.mean([
-                        r["fitness"] for r in results
-                    ])
-                ),
-                "population_mean_levels": float(
-                    np.mean([
-                        r["mean_levels"] for r in results
-                    ])
-                ),
-                "generation_seconds": (
-                    time.monotonic() - generation_start
-                ),
+                "population_mean_fitness": float(np.mean([r["fitness"] for r in results])),
+                "population_mean_levels": float(np.mean([r["mean_levels"] for r in results])),
+                "generation_seconds": (time.monotonic() - generation_start),
                 "total_games": total_games,
             }
 
-            append_csv(
-                result_dir / "generations.csv", row
-            )
+            append_csv(result_dir / "generations.csv", row)
 
             np.save(
                 model_dir / "latest_winner.npy",
@@ -332,11 +305,7 @@ def main():
                 flush=True,
             )
 
-            if (
-                generation == 1
-                or generation % args.validation_freq == 0
-                or generation == args.generations
-            ):
+            if generation == 1 or generation % args.validation_freq == 0 or generation == args.generations:
                 validation = executor.submit(
                     evaluate_task,
                     (winner, validation_seeds),
@@ -398,7 +367,6 @@ def main():
                 probability=args.mutation_prob,
                 sigma=args.sigma,
             )
-
 
             if generation % 5 == 0 or generation == args.generations:
                 checkpoint_path = model_dir / "checkpoint.npz"

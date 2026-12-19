@@ -1,3 +1,5 @@
+"""Construct temporal policy inputs from sampled observation history."""
+
 from collections import deque
 
 import gymnasium as gym
@@ -6,8 +8,10 @@ from gymnasium import spaces
 
 
 class TemporalFrameStack(gym.Wrapper):
+    """Stack observations at a fixed stride to capture recent movement."""
 
     def __init__(self, env, frames=8, stride=5):
+        """Configure the number of frames, stride and observation buffer."""
         super().__init__(env)
 
         self.frames = frames
@@ -26,15 +30,12 @@ class TemporalFrameStack(gym.Wrapper):
         )
 
     def _stack(self):
-        indices = range(
-            0, self.history_size, self.stride
-        )
+        indices = range(0, self.history_size, self.stride)
 
-        return np.concatenate(
-            [self.history[i] for i in indices]
-        ).astype(np.float32)
+        return np.concatenate([self.history[i] for i in indices]).astype(np.float32)
 
     def reset(self, **kwargs):
+        """Reset the environment and fill the observation history."""
         obs, info = self.env.reset(**kwargs)
 
         self.history.clear()
@@ -45,9 +46,8 @@ class TemporalFrameStack(gym.Wrapper):
         return self._stack(), info
 
     def step(self, action):
-        obs, reward, terminated, truncated, info = (
-            self.env.step(action)
-        )
+        """Advance the environment and update the stacked observation."""
+        obs, reward, terminated, truncated, info = self.env.step(action)
 
         self.history.append(obs.copy())
 

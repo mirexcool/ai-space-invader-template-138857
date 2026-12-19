@@ -1,3 +1,5 @@
+"""Provide the common WebSocket interface for Space Invaders agents."""
+
 __author__ = "Mário Antunes"
 __version__ = "1.0.0"
 __email__ = "mario.antunes@ua.pt"
@@ -11,13 +13,18 @@ import websockets
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - AGENT - %(levelname)s - %(message)s")
 
+
 class BaseAgent:
+    """Connect an agent to the game and dispatch incoming game states."""
+
     def __init__(self, server_uri: str = "ws://localhost:8765/ws") -> None:
+        """Store the server URI and initialize the agent state."""
         self.server_uri = server_uri
         self.current_state: Optional[Dict[str, Any]] = None
         self.player_id: Optional[int] = None
 
     async def run(self) -> None:
+        """Connect to the server, receive states and send selected actions."""
         try:
             async with websockets.connect(self.server_uri) as websocket:
                 await websocket.send(json.dumps({"client": "agent"}))
@@ -41,4 +48,5 @@ class BaseAgent:
             logging.error(f"Connection error: {e}")
 
     async def deliberate(self) -> Optional[Dict[str, Any]]:
+        """Return an action for the current state or wait."""
         raise NotImplementedError("Subclasses must implement deliberate()")

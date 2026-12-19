@@ -25,13 +25,20 @@ MAX_SIMULTANEOUS_DIVERS = 4
 # P6 Laser dodge: reacts to approaching lasers with lateral evasion.
 # P7 Adaptive hunter: late homing, oscillation, acceleration and evasion.
 ATTACK_PATTERNS = (
-    "classic_homing", "late_homing", "zigzag", "sine_wave",
-    "feint", "accelerating_dive", "laser_dodge", "adaptive_hunter",
+    "classic_homing",
+    "late_homing",
+    "zigzag",
+    "sine_wave",
+    "feint",
+    "accelerating_dive",
+    "laser_dodge",
+    "adaptive_hunter",
 )
 
 # Unlock waves for progressive mode; classic and hardcore override these.
 PATTERN_UNLOCK_WAVES = (1, 3, 5, 7, 10, 13, 16, 20)
 DIFFICULTY_MODES = ("classic", "progressive", "hardcore")
+
 
 class Laser:
     def __init__(self, x: float, y: float, speed: float = 8.0):
@@ -44,12 +51,7 @@ class Laser:
         self.y += self.speed * dt
 
     def to_dict(self) -> dict[str, Any]:
-        return {
-            "x": self.x,
-            "y": self.y,
-            "speed": self.speed,
-            "active": self.active
-        }
+        return {"x": self.x, "y": self.y, "speed": self.speed, "active": self.active}
 
 
 class Alien:
@@ -57,17 +59,17 @@ class Alien:
         self.index = index
         self.base_x = base_x
         self.base_y = base_y
-        
+
         # Desynchronized horizontal figure-8 amplitudes, frequency and phase
         self.amp_x = 0.8 + 0.1 * (index % 3)
         self.amp_y = 0.5 + 0.05 * (index % 2)
         self.freq = 1.0 + 0.15 * (index % 4)
         self.phase = (2.0 * math.pi / 10.0) * index
-        
+
         # Dynamic float positions
         self.x = base_x
         self.y = base_y
-        
+
         # Diving state variables
         self.is_diving = False
         self.target_x = 0.0
@@ -75,16 +77,27 @@ class Alien:
         self.pattern = "classic_homing"
         self.dive_start_y = base_y
         self.dive_elapsed = 0.0
-        
+
         self.active = True
 
-    def update(self, dt: float, time_elapsed: float, base_shift_x: float = 0.0, player_x: float | None = None, difficulty_scale: float = 1.0, lasers=(), width: int = 11):
+    def update(
+        self,
+        dt: float,
+        time_elapsed: float,
+        base_shift_x: float = 0.0,
+        player_x: float | None = None,
+        difficulty_scale: float = 1.0,
+        lasers=(),
+        width: int = 11,
+    ):
         if not self.active:
             return
 
         if not self.is_diving:
             # Figure-8 parametric motion + global shift
-            self.x = (self.base_x + base_shift_x) + self.amp_x * math.sin(self.freq * difficulty_scale * time_elapsed + self.phase)
+            self.x = (self.base_x + base_shift_x) + self.amp_x * math.sin(
+                self.freq * difficulty_scale * time_elapsed + self.phase
+            )
             self.y = self.base_y + self.amp_y * math.sin(2.0 * self.freq * difficulty_scale * time_elapsed + self.phase)
         else:
             self.dive_elapsed += dt
@@ -113,13 +126,22 @@ class Alien:
             elif pattern in ("sine_wave", "adaptive_hunter"):
                 vx += side * speed * 0.35 * math.sin(2 * math.pi * 1.5 * self.dive_elapsed) * envelope
             elif pattern == "feint" and 0.35 <= progress < 0.55:
-                vx -= (side if abs(self.target_x - self.x) < 0.1 else math.copysign(1.0, self.target_x - self.x)) * speed * 0.45 * envelope
+                vx -= (
+                    (side if abs(self.target_x - self.x) < 0.1 else math.copysign(1.0, self.target_x - self.x))
+                    * speed
+                    * 0.45
+                    * envelope
+                )
 
             if pattern in ("laser_dodge", "adaptive_hunter") and self.y > 2.5:
                 # React only to an active laser below the alien and approaching it.
-                threats = [l for l in lasers if l.active and 0 <= self.y - l.y <= 2.0 and abs(l.x - self.x) < 0.8]
+                threats = [
+                    laser
+                    for laser in lasers
+                    if laser.active and 0 <= self.y - laser.y <= 2.0 and abs(laser.x - self.x) < 0.8
+                ]
                 if threats:
-                    threat = min(threats, key=lambda l: self.y - l.y)
+                    threat = min(threats, key=lambda laser: self.y - laser.y)
                     dodge = side if abs(self.x - threat.x) < 0.05 else math.copysign(1.0, self.x - threat.x)
                     if self.x + dodge * speed * dt < 0 or self.x + dodge * speed * dt > width - 1:
                         dodge = -dodge
@@ -144,16 +166,13 @@ class Alien:
         self.is_diving = False
 
     def to_dict(self) -> dict[str, Any]:
-        return {
-            "index": self.index,
-            "x": self.x,
-            "y": self.y,
-            "is_diving": self.is_diving,
-            "active": self.active
-        }
+        return {"index": self.index, "x": self.x, "y": self.y, "is_diving": self.is_diving, "active": self.active}
+
 
 class SpaceInvaders:
-    def __init__(self, width: int = 11, height: int = 11, fps: int = 30, seed: int | None = None, difficulty: str = "classic"):
+    def __init__(
+        self, width: int = 11, height: int = 11, fps: int = 30, seed: int | None = None, difficulty: str = "classic"
+    ):
         """Creates a game.
 
         Args:
@@ -179,8 +198,7 @@ class SpaceInvaders:
             return ATTACK_PATTERNS[:1]
         if self.difficulty == "hardcore":
             return ATTACK_PATTERNS
-        return tuple(p for p, wave in zip(ATTACK_PATTERNS, PATTERN_UNLOCK_WAVES)
-                     if self.wave >= wave)
+        return tuple(p for p, wave in zip(ATTACK_PATTERNS, PATTERN_UNLOCK_WAVES) if self.wave >= wave)
 
     def reset_game(self):
         self.rng = np.random.default_rng(self.seed)
@@ -191,27 +209,27 @@ class SpaceInvaders:
         self.score = 0
         self.checkpoint_score = 0
         self.game_over = False
-        
+
         self.aliens: list[Alien] = []
         self.lasers: list[Laser] = []
-        
+
         self.time_elapsed = 0.0
         self.dive_cooldown = BASE_DIVE_COOLDOWN
         self.time_since_last_dive = 0.0
-        
+
         self.shoot_cooldown = 0.5
         self.time_since_last_shoot = self.shoot_cooldown
-        
+
         self._init_aliens()
 
     def _init_aliens(self):
         self.aliens = []
-        
+
         # 5 aliens per row; a third row joins from wave 3 on.
         # Columns centered nicely: 2.0, 3.5, 5.0, 6.5, 8.0
         columns = [2.0, 3.5, 5.0, 6.5, 8.0]
         rows = [8.0, 9.0] if self.wave < 3 else [7.0, 8.0, 9.0]
-        
+
         index = 0
         for y_base in rows:
             for x_base in columns:
@@ -254,11 +272,11 @@ class SpaceInvaders:
         self.score = self.checkpoint_score
         self.player_x = float(self.width // 2)
         self.lasers = []
-        
+
         # Reset any diving alien
         for alien in self.aliens:
             alien.reset_dive()
-            
+
         if self.lives <= 0:
             self.game_over = True
 
@@ -282,10 +300,18 @@ class SpaceInvaders:
         # Difficulty scale follows the current dive speed
         current_dive_speed = self.dive_speed()
         difficulty_scale = current_dive_speed / BASE_DIVE_SPEED
-        
+
         sweep_offset = 1.5 * math.sin(1.2 * difficulty_scale * self.time_elapsed)
         for alien in self.aliens:
-            alien.update(dt, self.time_elapsed, base_shift_x=sweep_offset, player_x=self.player_x, difficulty_scale=difficulty_scale, lasers=self.lasers, width=self.width)
+            alien.update(
+                dt,
+                self.time_elapsed,
+                base_shift_x=sweep_offset,
+                player_x=self.player_x,
+                difficulty_scale=difficulty_scale,
+                lasers=self.lasers,
+                width=self.width,
+            )
 
         # 3. Schedule Alien Dives
         if self.time_since_last_dive >= self.dive_cooldown_now():
@@ -305,13 +331,13 @@ class SpaceInvaders:
             if active_aliens:
                 laser_coords = np.array([[las.x, las.y] for las in self.lasers])
                 alien_coords = np.array([[a.x, a.y] for a in active_aliens])
-                
+
                 diff = laser_coords[:, np.newaxis, :] - alien_coords[np.newaxis, :, :]
                 dists = np.sqrt(np.sum(diff**2, axis=-1))
-                
+
                 collisions = dists < 0.8
                 laser_hit_idx, alien_hit_idx = np.where(collisions)
-                
+
                 hit_lasers = set()
                 hit_aliens = set()
                 for l_idx, a_idx in zip(laser_hit_idx, alien_hit_idx):
@@ -330,12 +356,12 @@ class SpaceInvaders:
         if diving_aliens:
             alien_coords = np.array([[a.x, a.y] for a in diving_aliens])
             player_coord = np.array([self.player_x, self.player_y])
-            
-            dists = np.sqrt(np.sum((alien_coords - player_coord)**2, axis=-1))
+
+            dists = np.sqrt(np.sum((alien_coords - player_coord) ** 2, axis=-1))
             if np.any(dists < 0.8):
                 self._die()
                 return
-                
+
             for alien in diving_aliens:
                 if alien.y <= 0.0:
                     alien.reset_dive()
@@ -374,8 +400,9 @@ class SpaceInvaders:
             "game_over": self.game_over,
             "lasers": [las.to_dict() for las in self.lasers],
             "aliens": [a.to_dict() for a in self.aliens if a.active],
-            "valid_actions": valid_actions
+            "valid_actions": valid_actions,
         }
+
     def get_viewer_state(self) -> dict[str, Any]:
         """Return the game state with visual attack pattern metadata.
 
@@ -384,14 +411,7 @@ class SpaceInvaders:
         state = self.get_state()
 
         state["aliens"] = [
-            {
-                **alien.to_dict(),
-                "pattern": (
-                    alien.pattern
-                    if alien.is_diving
-                    else "formation"
-                )
-            }
+            {**alien.to_dict(), "pattern": (alien.pattern if alien.is_diving else "formation")}
             for alien in self.aliens
             if alien.active
         ]

@@ -1,3 +1,5 @@
+"""Evaluate the random baseline in headless simulation."""
+
 import argparse
 import csv
 import time
@@ -8,8 +10,7 @@ import numpy as np
 from training.environment import SpaceInvadersEnv
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--difficulty", default="classic",
-                    choices=["classic", "progressive", "hardcore"])
+parser.add_argument("--difficulty", default="classic", choices=["classic", "progressive", "hardcore"])
 parser.add_argument("--games", type=int, default=1000)
 parser.add_argument("--dodge", action="store_true")
 parser.add_argument("--seed-start", type=int, default=0)

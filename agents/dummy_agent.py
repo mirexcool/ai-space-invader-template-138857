@@ -1,3 +1,5 @@
+"""Implement the seeded random baseline agent."""
+
 __author__ = "Mário Antunes"
 __version__ = "1.0.0"
 __email__ = "mario.antunes@ua.pt"
@@ -11,16 +13,21 @@ from typing import Optional, Dict, Any
 import numpy as np
 from agents.base_agent import BaseAgent
 
+
 class DummyAgent(BaseAgent):
+    """Sample available game actions or wait uniformly at random."""
+
     def __init__(self, *args: Any, seed: Optional[int] = None, **kwargs: Any) -> None:
+        """Initialize the baseline agent and its seeded random generator."""
         super().__init__(*args, **kwargs)
         # seed=None draws from system entropy
         self.rng = np.random.default_rng(seed)
 
     async def deliberate(self) -> Optional[Dict[str, Any]]:
+        """Sample one available action, including the option to wait."""
         if not self.current_state or self.current_state.get("game_over"):
             return None
-        
+
         valid_actions = self.current_state.get("valid_actions", [])
         if valid_actions:
             # Randomly choose one of the valid actions or choose to do nothing (None)
@@ -39,10 +46,11 @@ class DummyAgent(BaseAgent):
             action = {"action": "move", "direction": "EAST"}
         elif choice == "shoot":
             action = {"action": "shoot"}
-        
+
         if action:
             logging.info(f"Deliberated action (fallback): {action}")
         return action
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Dummy random agent")

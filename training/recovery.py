@@ -1,9 +1,12 @@
+"""Provide checkpoint recovery utilities for DQN training."""
+
 from pathlib import Path
 
 from stable_baselines3 import DQN
 
 
 def restore_checkpoint(model_dir, env, device):
+    """Restore a saved training checkpoint for the supplied environment and device."""
     recovery_dir = Path(model_dir) / "recovery"
 
     checkpoints = sorted(
@@ -19,9 +22,7 @@ def restore_checkpoint(model_dir, env, device):
                 device=device,
             )
 
-            model.load_replay_buffer(
-                checkpoint / "replay_buffer.pkl"
-            )
+            model.load_replay_buffer(checkpoint / "replay_buffer.pkl")
 
             print(
                 f"[ROLLBACK] Restored {checkpoint.name}",

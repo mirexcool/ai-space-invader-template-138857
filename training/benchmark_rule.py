@@ -1,3 +1,5 @@
+"""Evaluate the scripted baseline in headless simulation."""
+
 import asyncio
 import time
 import os
@@ -11,6 +13,7 @@ from agents.rule_based_agent import RuleBasedAgent
 
 
 async def main():
+    """Run the rule-based benchmark and collect its game metrics."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--games", type=int, default=100)
     parser.add_argument("--difficulty", default="classic")
@@ -22,22 +25,15 @@ async def main():
     total_steps = 0
     start = time.perf_counter()
 
-    for seed in range(args.seed_start,
-                      args.seed_start + args.games):
-
-        game = SpaceInvaders(
-            seed=seed,
-            difficulty=args.difficulty
-        )
+    for seed in range(args.seed_start, args.seed_start + args.games):
+        game = SpaceInvaders(seed=seed, difficulty=args.difficulty)
 
         agent = RuleBasedAgent.__new__(RuleBasedAgent)
 
         # Prevent overwriting existing analysis logs.
         from unittest.mock import patch
-        with patch("builtins.open",
-                   side_effect=lambda *a, **kw: os.fdopen(
-                       os.open(os.devnull, os.O_WRONLY), "w"
-                   )):
+
+        with patch("builtins.open", side_effect=lambda *a, **kw: os.fdopen(os.open(os.devnull, os.O_WRONLY), "w")):
             agent.__init__()
 
         agent.log = lambda *a, **kw: None
@@ -72,7 +68,7 @@ async def main():
             "waves_cleared": game.wave - 1,
             "lives_lost": initial_lives - game.lives,
             "steps": step + 1,
-            "survived": not game.game_over
+            "survived": not game.game_over,
         }
 
         results.append(result)

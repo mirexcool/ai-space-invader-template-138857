@@ -1,3 +1,5 @@
+"""Implement the adaptive learning-rate and exploration controller for DQN."""
+
 import csv
 from pathlib import Path
 
@@ -9,14 +11,19 @@ from stable_baselines3.common.callbacks import BaseCallback
 
 
 class MutableSchedule:
+    """Provide a learning-rate schedule whose value can change during training."""
+
     def __init__(self, value):
+        """Set the initial value of the mutable schedule."""
         self.value = float(value)
 
     def __call__(self, progress_remaining):
+        """Return the current scheduled learning rate."""
         return self.value
 
 
 class AdaptiveLRCallback(BaseCallback):
+    """Adapt the DQN learning rate and exploration in response to training behaviour."""
 
     def __init__(
         self,
@@ -26,6 +33,7 @@ class AdaptiveLRCallback(BaseCallback):
         base_lr=0.00005,
         warmup=3_000_000,
     ):
+        """Configure the adaptive controller and its training state."""
         super().__init__(verbose=1)
 
         self.eval_callback = eval_callback
@@ -61,14 +69,16 @@ class AdaptiveLRCallback(BaseCallback):
 
         if not self.csv_path.exists():
             with self.csv_path.open("w", newline="") as f:
-                csv.writer(f).writerow([
-                    "step",
-                    "scheduled_lr",
-                    "actual_lr",
-                    "epsilon",
-                    "mode",
-                    "loss",
-                ])
+                csv.writer(f).writerow(
+                    [
+                        "step",
+                        "scheduled_lr",
+                        "actual_lr",
+                        "epsilon",
+                        "mode",
+                        "loss",
+                    ]
+                )
 
         print("[ADAPTIVE] Controller attached", flush=True)
 
@@ -77,9 +87,7 @@ class AdaptiveLRCallback(BaseCallback):
         path.mkdir(parents=True, exist_ok=True)
 
         self.model.save(str(path / "model"))
-        self.model.save_replay_buffer(
-            str(path / "replay_buffer.pkl")
-        )
+        self.model.save_replay_buffer(str(path / "replay_buffer.pkl"))
 
         print(f"[BACKUP] step={step:,}", flush=True)
 
@@ -97,8 +105,7 @@ class AdaptiveLRCallback(BaseCallback):
             self.eps.value = 0.05
 
         print(
-            f"[ADAPTIVE] {mode.upper()} "
-            f"step={step:,} lr={self.lr.value:.7f}",
+            f"[ADAPTIVE] {mode.upper()} step={step:,} lr={self.lr.value:.7f}",
             flush=True,
         )
 
@@ -126,10 +133,7 @@ class AdaptiveLRCallback(BaseCallback):
             elif elapsed < 250_000:
                 p = (elapsed - 100_000) / 150_000
 
-                self.lr.value = (
-                    self.boost_lr
-                    + p * (self.base_lr - self.boost_lr)
-                )
+                self.lr.value = self.boost_lr + p * (self.base_lr - self.boost_lr)
 
                 self.eps.value = 0.15 - 0.10 * p
 
@@ -147,10 +151,7 @@ class AdaptiveLRCallback(BaseCallback):
         previous = np.mean(self.history[-10:-5])
         current = np.mean(self.history[-5:])
 
-        trend = (
-            (current - previous)
-            / max(abs(previous), 10.0)
-        )
+        trend = (current - previous) / max(abs(previous), 10.0)
 
         if trend > 0.10:
             factor = 1.20
@@ -165,16 +166,17 @@ class AdaptiveLRCallback(BaseCallback):
 
         old = self.lr.value
 
-        self.lr.value = float(np.clip(
-            old * factor,
-            self.min_lr,
-            self.max_lr,
-        ))
+        self.lr.value = float(
+            np.clip(
+                old * factor,
+                self.min_lr,
+                self.max_lr,
+            )
+        )
 
         if old != self.lr.value:
             print(
-                f"[LR TREND] {trend:+.2%} "
-                f"{old:.7f} -> {self.lr.value:.7f}",
+                f"[LR TREND] {trend:+.2%} {old:.7f} -> {self.lr.value:.7f}",
                 flush=True,
             )
 
@@ -187,20 +189,11 @@ class AdaptiveLRCallback(BaseCallback):
 
         changes = np.diff(values)
 
-        significant = changes[
-            np.abs(changes) >= 0.02 * scale
-        ]
+        significant = changes[np.abs(changes) >= 0.02 * scale]
 
-        reversals = np.sum(
-            significant[1:] * significant[:-1] < 0
-        )
+        reversals = np.sum(significant[1:] * significant[:-1] < 0)
 
-        return (
-            np.ptp(values) / scale > 0.20
-            and reversals >= 4
-            and abs(values[-1] - values[0])
-                / scale < 0.05
-        )
+        return np.ptp(values) / scale > 0.20 and reversals >= 4 and abs(values[-1] - values[0]) / scale < 0.05
 
     def _check_finite(self):
         with torch.no_grad():
@@ -215,19 +208,19 @@ class AdaptiveLRCallback(BaseCallback):
 
         actual_lr = optimizer.param_groups[0]["lr"]
 
-        loss = self.logger.name_to_value.get(
-            "train/loss", float("nan")
-        )
+        loss = self.logger.name_to_value.get("train/loss", float("nan"))
 
         with self.csv_path.open("a", newline="") as f:
-            csv.writer(f).writerow([
-                step,
-                self.lr.value,
-                actual_lr,
-                self.model.exploration_rate,
-                self.mode,
-                loss,
-            ])
+            csv.writer(f).writerow(
+                [
+                    step,
+                    self.lr.value,
+                    actual_lr,
+                    self.model.exploration_rate,
+                    self.mode,
+                    loss,
+                ]
+            )
 
     def _on_step(self):
         step = self.num_timesteps
@@ -256,28 +249,15 @@ class AdaptiveLRCallback(BaseCallback):
                 raise TrainingSafetyError("Invalid evaluation reward")
 
             if step >= self.warmup and len(results) >= 10:
+                threshold = max(2.0, abs(self.best_reward or 0) * 0.05)
 
-                threshold = max(
-                    2.0,
-                    abs(self.best_reward or 0) * 0.05
-                )
-
-                if (
-                    self.best_reward is None
-                    or reward >= self.best_reward + threshold
-                ):
+                if self.best_reward is None or reward >= self.best_reward + threshold:
                     self.best_reward = reward
                     self.last_improvement = step
 
-                plateau = (
-                    step - self.last_improvement
-                    >= self.patience
-                )
+                plateau = step - self.last_improvement >= self.patience
 
-                if (
-                    self.mode == "normal"
-                    and step >= self.cooldown_until
-                ):
+                if self.mode == "normal" and step >= self.cooldown_until:
                     if self._oscillating():
                         self._start_mode("stabilize", step)
 
@@ -288,10 +268,7 @@ class AdaptiveLRCallback(BaseCallback):
                         self._adapt_trend()
 
             print(
-                f"[ADAPTIVE] step={step:,} "
-                f"mode={self.mode} "
-                f"reward={reward:.2f} "
-                f"lr={self.lr.value:.7f}",
+                f"[ADAPTIVE] step={step:,} mode={self.mode} reward={reward:.2f} lr={self.lr.value:.7f}",
                 flush=True,
             )
 
@@ -305,8 +282,6 @@ class AdaptiveLRCallback(BaseCallback):
 
             self._log(step)
 
-        self.logger.record(
-            "adaptive/current_lr", self.lr.value
-        )
+        self.logger.record("adaptive/current_lr", self.lr.value)
 
         return True

@@ -1,3 +1,5 @@
+"""Define the episode-based fitness objective used by neuroevolution."""
+
 import numpy as np
 
 from training_evolution.environment import SpaceInvadersEnv
@@ -6,6 +8,7 @@ from training_evolution.network import Network
 
 
 def evaluate(genome, seeds):
+    """Evaluate a genome across seeds and calculate its wave-based fitness."""
     network = Network(genome)
 
     env = TemporalFrameStack(
@@ -30,9 +33,7 @@ def evaluate(genome, seeds):
             while True:
                 action = network.predict(obs)
 
-                obs, reward, terminated, truncated, info = (
-                    env.step(action)
-                )
+                obs, reward, terminated, truncated, info = env.step(action)
 
                 if terminated or truncated:
                     break
@@ -51,12 +52,7 @@ def evaluate(genome, seeds):
     mean_score = float(np.mean(scores))
     success14 = float(np.mean(levels >= 14))
 
-    fitness = (
-        100.0 * mean_levels
-        + 50.0 * median_levels
-        + 0.01 * mean_score
-        + 500.0 * success14
-    )
+    fitness = 100.0 * mean_levels + 50.0 * median_levels + 0.01 * mean_score + 500.0 * success14
 
     return {
         "fitness": fitness,

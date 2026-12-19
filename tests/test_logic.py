@@ -37,7 +37,7 @@ class TestSpaceInvadersLogic(unittest.TestCase):
     def test_shoot_cooldown(self):
         self.game.shoot_laser()
         self.assertEqual(len(self.game.lasers), 1)
-        
+
         # Try shooting immediately again (should fail due to cooldown)
         self.game.shoot_laser()
         self.assertEqual(len(self.game.lasers), 1)
@@ -49,7 +49,7 @@ class TestSpaceInvadersLogic(unittest.TestCase):
 
     def test_laser_alien_collision(self):
         self.game.lasers = [Laser(x=5.0, y=7.5)]
-        
+
         # Deactivate all aliens except index 0 and 2
         # Index 0 is kept active and static to prevent wave clearing (active_count drops to 0)
         # while being far enough to not interfere with the collision.
@@ -60,13 +60,13 @@ class TestSpaceInvadersLogic(unittest.TestCase):
                 alien.active = True
                 alien.amp_x = 0.0
                 alien.amp_y = 0.0
-            
+
         # Position alien 2 exactly at (5.0, 8.3)
         self.game.aliens[2].base_x = 5.0
         self.game.aliens[2].base_y = 8.3
-        
-        self.game.update(0.1) # Updates positions, laser flies up to (5.0, 8.3)
-        
+
+        self.game.update(0.1)  # Updates positions, laser flies up to (5.0, 8.3)
+
         self.assertFalse(self.game.aliens[2].active)
         self.assertEqual(self.game.score, 10)
         self.assertEqual(len(self.game.lasers), 0)
@@ -75,52 +75,52 @@ class TestSpaceInvadersLogic(unittest.TestCase):
         # Advance score and checkpoint
         self.game.score = 50
         self.game.checkpoint_score = 50
-        
+
         # Trigger an alien dive and position it close to player center (5.0, 0.0)
         alien = self.game.aliens[0]
         alien.active = True
         alien.start_dive(self.game.player_x, speed=5.0)
         alien.x = 5.0
         alien.y = 0.5
-        
+
         # Trigger update (should register collision and death)
         self.game.update(0.1)
-        
+
         self.assertEqual(self.game.lives, 2)
-        self.assertEqual(self.game.score, 50) # Reset to checkpoint score
-        self.assertEqual(self.game.player_x, 5.0) # Reset player center
+        self.assertEqual(self.game.score, 50)  # Reset to checkpoint score
+        self.assertEqual(self.game.player_x, 5.0)  # Reset player center
         self.assertFalse(alien.is_diving)
 
     def test_diving_miss_penalty(self):
         # Increase score, checkpoint stays 0
         self.game.score = 30
         self.game.checkpoint_score = 0
-        
+
         alien = self.game.aliens[0]
         alien.active = True
         alien.start_dive(self.game.player_x, speed=5.0)
         alien.x = 2.0
         alien.y = 0.05
-        
+
         # Update alien y position so it drops <= 0.0
-        alien.update(0.05, 0.0) # Will move y down since dive speed is 5.0 and dy is negative
-        
-        self.game.update(0.01) # Triggers miss penalty check
-        
-        self.assertEqual(self.game.score, 20) # Deduced by 10 points
-        self.assertFalse(alien.is_diving) # Teleports/resets dive
+        alien.update(0.05, 0.0)  # Will move y down since dive speed is 5.0 and dy is negative
+
+        self.game.update(0.01)  # Triggers miss penalty check
+
+        self.assertEqual(self.game.score, 20)  # Deduced by 10 points
+        self.assertFalse(alien.is_diving)  # Teleports/resets dive
 
     def test_wave_cleared(self):
         # Setup all aliens as inactive
         for alien in self.game.aliens:
             alien.active = False
-            
+
         # Update frame (triggers wave cleared checks)
         self.game.update(0.1)
-        
-        self.assertEqual(self.game.score, 100) # Gets +100 bonus
-        self.assertEqual(self.game.checkpoint_score, 100) # Checkpoint updated
-        
+
+        self.assertEqual(self.game.score, 100)  # Gets +100 bonus
+        self.assertEqual(self.game.checkpoint_score, 100)  # Checkpoint updated
+
         # Squad respawned
         self.assertEqual(len([a for a in self.game.aliens if a.active]), 10)
 
@@ -165,7 +165,7 @@ class TestSpaceInvadersLogic(unittest.TestCase):
         self.game.score = 200
         # When update runs, it computes difficulty_scale and sweep_offset
         self.game.update(0.1)
-        
+
         # Let's test that the alien update was called with difficulty_scale=1.25
         # Since update is called on aliens, they move according to the difficulty_scale.
         # Let's check difficulty_scale directly in update loop or state if needed.
@@ -179,13 +179,13 @@ class TestSpaceInvadersLogic(unittest.TestCase):
         # For difficulty_scale = 1.0:
         alien.update(dt=0.1, time_elapsed=1.0, base_shift_x=0.0, player_x=5.0, difficulty_scale=1.0)
         x_1 = alien.x
-        
+
         # Reset and run with difficulty_scale = 2.0:
         alien.x = 5.0
         alien.y = 5.0
         alien.update(dt=0.1, time_elapsed=1.0, base_shift_x=0.0, player_x=5.0, difficulty_scale=2.0)
         x_2 = alien.x
-        
+
         # The movements should be different because of frequency scaling
         self.assertNotEqual(x_1, x_2)
 
@@ -196,19 +196,19 @@ class TestSpaceInvadersLogic(unittest.TestCase):
         alien.x = 2.0
         alien.y = 10.0
         alien.start_dive(player_x=8.0, speed=10.0)
-        
+
         # Under predictive interception:
         # time_to_ground = max(0.1, y / dive_speed) = max(0.1, 10.0 / 10.0) = 1.0
         # vx = (target_x - x) / time_to_ground = (8.0 - 2.0) / 1.0 = 6.0
         # Cap is 1.5 * dive_speed = 15.0, so 6.0 is not capped.
         # self.x += vx * dt -> self.x += 6.0 * 0.1 = 0.6 => self.x becomes 2.6
         # self.y += vy * dt -> self.y += -10.0 * 0.1 = -1.0 => self.y becomes 9.0
-        
+
         alien.update(dt=0.1, time_elapsed=1.0, base_shift_x=0.0, player_x=8.0, difficulty_scale=1.0)
-        
+
         self.assertAlmostEqual(alien.x, 2.6)
         self.assertAlmostEqual(alien.y, 9.0)
-        
+
         # Test the speed capping logic:
         # Let's place target_x very far to force vx to exceed max_vx (1.5 * 10.0 = 15.0)
         # e.g., target_x = 100.0. (100.0 - 2.6) / (9.0 / 10.0) = 97.4 / 0.9 = 108.2
@@ -268,4 +268,3 @@ class TestSpaceInvadersLogic(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

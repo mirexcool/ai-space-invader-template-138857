@@ -1,3 +1,5 @@
+"""Evaluate trained DQN checkpoints in the headless game environment."""
+
 import argparse
 import csv
 from pathlib import Path
@@ -11,6 +13,7 @@ from training.frame_stack import TemporalFrameStack
 
 
 def main():
+    """Run the configured DQN benchmark and save its episode statistics."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--games", type=int, default=1000)
     parser.add_argument("--seed-start", type=int, default=1000000)
@@ -25,29 +28,16 @@ def main():
     output = args.output
     output.mkdir(parents=True, exist_ok=True)
 
-    models = sorted(
-        (root / "checkpoints").glob("*.zip"),
-        key=lambda p: int(p.name.split("_")[1])
-    )
+    models = sorted((root / "checkpoints").glob("*.zip"), key=lambda p: int(p.name.split("_")[1]))
 
-    models += [
-        root / "best/best_model.zip",
-        root / "final.zip"
-    ]
+    models += [root / "best/best_model.zip", root / "final.zip"]
 
     if args.model is not None:
         if not args.model.is_file():
             raise FileNotFoundError(args.model)
         models = [args.model]
 
-    env = TemporalFrameStack(
-        SpaceInvadersEnv(
-            difficulty="progressive",
-            use_dodge=True
-        ),
-        frames=8,
-        stride=5
-    )
+    env = TemporalFrameStack(SpaceInvadersEnv(difficulty="progressive", use_dodge=True), frames=8, stride=5)
 
     summary = []
 
@@ -65,9 +55,7 @@ def main():
             actions = np.zeros(5, dtype=int)
 
             while True:
-                action, _ = model.predict(
-                    obs, deterministic=True
-                )
+                action, _ = model.predict(obs, deterministic=True)
                 action = int(action.item())
                 actions[action] += 1
 
@@ -77,34 +65,29 @@ def main():
                 if terminated or truncated:
                     break
 
-            rows.append({
-                "seed": seed,
-                "score": info["score"],
-                "waves_cleared": info["wave"] - 1,
-                "lives_lost": 3 - info["lives"],
-                "steps": info["steps"],
-                "survival_sec": info["steps"] / 30,
-                "reward": reward_total,
-                "wait": actions[0],
-                "west": actions[1],
-                "east": actions[2],
-                "shoot": actions[3],
-                "dodge": actions[4],
-                "survived": int(truncated)
-            })
+            rows.append(
+                {
+                    "seed": seed,
+                    "score": info["score"],
+                    "waves_cleared": info["wave"] - 1,
+                    "lives_lost": 3 - info["lives"],
+                    "steps": info["steps"],
+                    "survival_sec": info["steps"] / 30,
+                    "reward": reward_total,
+                    "wait": actions[0],
+                    "west": actions[1],
+                    "east": actions[2],
+                    "shoot": actions[3],
+                    "dodge": actions[4],
+                    "survived": int(truncated),
+                }
+            )
 
             if (i + 1) % 100 == 0:
-                print(
-                    f"{i+1}/{args.games} | "
-                    f"Mean score: "
-                    f"{np.mean([r['score'] for r in rows]):.2f}",
-                    flush=True
-                )
+                print(f"{i + 1}/{args.games} | Mean score: {np.mean([r['score'] for r in rows]):.2f}", flush=True)
 
         with open(output / f"{path.stem}.csv", "w") as f:
-            writer = csv.DictWriter(
-                f, fieldnames=rows[0].keys()
-            )
+            writer = csv.DictWriter(f, fieldnames=rows[0].keys())
             writer.writeheader()
             writer.writerows(rows)
 
@@ -118,23 +101,15 @@ def main():
             "std_score": scores.std(),
             "min_score": scores.min(),
             "max_score": scores.max(),
-            "mean_waves": np.mean(
-                [r["waves_cleared"] for r in rows]
-            ),
-            "mean_survival": np.mean(
-                [r["survival_sec"] for r in rows]
-            ),
-            "mean_reward": np.mean(
-                [r["reward"] for r in rows]
-            )
+            "mean_waves": np.mean([r["waves_cleared"] for r in rows]),
+            "mean_survival": np.mean([r["survival_sec"] for r in rows]),
+            "mean_reward": np.mean([r["reward"] for r in rows]),
         }
 
         total_steps = sum(r["steps"] for r in rows)
 
         for action in ["wait", "west", "east", "shoot", "dodge"]:
-            result[f"{action}_pct"] = (
-                100 * sum(r[action] for r in rows) / total_steps
-            )
+            result[f"{action}_pct"] = 100 * sum(r[action] for r in rows) / total_steps
 
         summary.append(result)
 
@@ -142,9 +117,7 @@ def main():
             print(f"{key}: {value}")
 
         with open(output / "summary.csv", "w") as f:
-            writer = csv.DictWriter(
-                f, fieldnames=summary[0].keys()
-            )
+            writer = csv.DictWriter(f, fieldnames=summary[0].keys())
             writer.writeheader()
             writer.writerows(summary)
 

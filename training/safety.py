@@ -1,3 +1,5 @@
+"""Provide safety checks and errors for DQN training."""
+
 import math
 import os
 import torch
@@ -6,12 +8,16 @@ from stable_baselines3.common.callbacks import BaseCallback
 
 
 class TrainingSafetyError(RuntimeError):
+    """Signal that a training safety check has failed."""
+
     pass
 
 
 class SafetyCallback(BaseCallback):
+    """Perform periodic safety checks during model training."""
 
     def __init__(self, check_freq=1000):
+        """Set the interval between training safety checks."""
         super().__init__()
         self.check_freq = check_freq
 
@@ -32,9 +38,7 @@ class SafetyCallback(BaseCallback):
         with torch.no_grad():
             for name, param in self.model.policy.named_parameters():
                 if not torch.isfinite(param).all().item():
-                    raise TrainingSafetyError(
-                        f"Invalid parameter: {name}"
-                    )
+                    raise TrainingSafetyError(f"Invalid parameter: {name}")
 
             optimizer = self.model.policy.optimizer
 
@@ -42,15 +46,11 @@ class SafetyCallback(BaseCallback):
                 for key, value in state.items():
                     if torch.is_tensor(value):
                         if not torch.isfinite(value).all().item():
-                            raise TrainingSafetyError(
-                                f"Invalid optimizer state: {key}"
-                            )
+                            raise TrainingSafetyError(f"Invalid optimizer state: {key}")
 
             loss = self.logger.name_to_value.get("train/loss")
 
             if loss is not None and not math.isfinite(float(loss)):
-                raise TrainingSafetyError(
-                    f"Invalid loss: {loss}"
-                )
+                raise TrainingSafetyError(f"Invalid loss: {loss}")
 
         return True

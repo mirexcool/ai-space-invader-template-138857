@@ -14,10 +14,7 @@ from aigf import interface
 from . import logic
 
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s - SPACE_INVADERS - %(levelname)s - %(message)s"
-)
+logging.basicConfig(level=logging.INFO, format="%(asctime)s - SPACE_INVADERS - %(levelname)s - %(message)s")
 
 logging.getLogger("websockets").setLevel(logging.WARNING)
 log = logging.getLogger("space_invaders")
@@ -30,25 +27,11 @@ DEFAULT_FPS = 30
 
 
 class SpaceInvadersGameServer(interface.GameInterface):
+    def __init__(self, seed: int | None = None, fps: int = DEFAULT_FPS, difficulty: str = "classic") -> None:
 
-    def __init__(
-        self,
-        seed: int | None = None,
-        fps: int = DEFAULT_FPS,
-        difficulty: str = "classic"
-    ) -> None:
+        super().__init__(is_real_time=True, fps=fps, static_dirs=[str(VIEWER_DIR)])
 
-        super().__init__(
-            is_real_time=True,
-            fps=fps,
-            static_dirs=[str(VIEWER_DIR)]
-        )
-
-        self.game = logic.SpaceInvaders(
-            fps=fps,
-            seed=seed,
-            difficulty=difficulty
-        )
+        self.game = logic.SpaceInvaders(fps=fps, seed=seed, difficulty=difficulty)
 
         self.player_id: int | None = None
 
@@ -62,10 +45,7 @@ class SpaceInvadersGameServer(interface.GameInterface):
             self.player_id = player_id
             self.state = interface.GameState.RUNNING
         else:
-            log.warning(
-                f"Extra player {player_id} connected. "
-                "Only one player supported."
-            )
+            log.warning(f"Extra player {player_id} connected. Only one player supported.")
 
     async def on_player_disconnect(self, player_id: int) -> None:
 
@@ -81,9 +61,7 @@ class SpaceInvadersGameServer(interface.GameInterface):
         if self.player_id is not None:
             self.state = interface.GameState.RUNNING
         else:
-            log.warning(
-                "Cannot start simulation: no agent connected."
-            )
+            log.warning("Cannot start simulation: no agent connected.")
 
     async def on_reset_sim(self) -> None:
 
@@ -92,73 +70,45 @@ class SpaceInvadersGameServer(interface.GameInterface):
 
         log.info("Game reset.")
 
-    async def process_action(
-        self,
-        player_id: int,
-        action: dict[str, Any]
-    ) -> None:
+    async def process_action(self, player_id: int, action: dict[str, Any]) -> None:
 
-        log.debug(
-            f"Processing action from {player_id}: {action}"
-        )
+        log.debug(f"Processing action from {player_id}: {action}")
 
-        if (
-            self.state != interface.GameState.RUNNING
-            or player_id != self.player_id
-        ):
+        if self.state != interface.GameState.RUNNING or player_id != self.player_id:
             return
 
         act_type = action.get("action")
 
         if act_type == "move":
-
             direction = action.get("direction")
 
             if isinstance(direction, str):
                 self.game.move_player(direction)
 
         elif act_type == "shoot":
-
             self.game.shoot_laser()
 
     async def tick(self, dt: float) -> None:
 
-        if (
-            self.state != interface.GameState.RUNNING
-            or self.player_id is None
-        ):
+        if self.state != interface.GameState.RUNNING or self.player_id is None:
             return
 
         try:
-
             self.game.update(dt)
 
             if self.game.game_over:
-
-                log.info(
-                    f"Game Over! "
-                    f"Score: {self.game.score}, "
-                    f"Wave: {self.game.wave}"
-                )
+                log.info(f"Game Over! Score: {self.game.score}, Wave: {self.game.wave}")
 
                 self.state = interface.GameState.LOBBY
 
         except Exception:
-
-            log.exception(
-                "Game update failed: "
-                "wave=%s, score=%s, dt=%s",
-                self.game.wave,
-                self.game.score,
-                dt
-            )
+            log.exception("Game update failed: wave=%s, score=%s, dt=%s", self.game.wave, self.game.score, dt)
 
             raise
 
     def get_state(self) -> dict[str, Any]:
 
         try:
-
             # Include attack patterns for alien icons.
             state = self.game.get_viewer_state()
 
@@ -167,64 +117,32 @@ class SpaceInvadersGameServer(interface.GameInterface):
             return state
 
         except Exception:
-
             log.exception("Failed to build game state")
 
             raise
 
     def get_setup_payload(self) -> dict[str, Any]:
 
-        return {
-            "width": self.game.width,
-            "height": self.game.height
-        }
+        return {"width": self.game.width, "height": self.game.height}
 
 
-def parse_args(
-    argv: Sequence[str] | None = None
-) -> argparse.Namespace:
+def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
 
-    parser = argparse.ArgumentParser(
-        description="Space Invaders Game Server"
-    )
+    parser = argparse.ArgumentParser(description="Space Invaders Game Server")
 
-    parser.add_argument(
-        "--host",
-        "-H",
-        type=str,
-        default=DEFAULT_HOST,
-        help="Host address"
-    )
+    parser.add_argument("--host", "-H", type=str, default=DEFAULT_HOST, help="Host address")
 
-    parser.add_argument(
-        "--port",
-        "-p",
-        type=int,
-        default=DEFAULT_PORT,
-        help="Port to run on"
-    )
+    parser.add_argument("--port", "-p", type=int, default=DEFAULT_PORT, help="Port to run on")
 
-    parser.add_argument(
-        "--seed",
-        "-s",
-        type=int,
-        default=None,
-        help="Random seed"
-    )
+    parser.add_argument("--seed", "-s", type=int, default=None, help="Random seed")
 
-    parser.add_argument(
-        "--fps",
-        "-f",
-        type=int,
-        default=DEFAULT_FPS,
-        help="Simulation frames per second"
-    )
+    parser.add_argument("--fps", "-f", type=int, default=DEFAULT_FPS, help="Simulation frames per second")
 
     parser.add_argument(
         "--difficulty",
         choices=["classic", "progressive", "hardcore"],
         default="classic",
-        help="Alien attack difficulty mode"
+        help="Alien attack difficulty mode",
     )
 
     return parser.parse_args(argv)
@@ -242,16 +160,11 @@ def main(argv: Sequence[str] | None = None) -> None:
         log.info(f"Using seed {args.seed}.")
 
     run_app(
-        SpaceInvadersGameServer(
-            seed=args.seed,
-            fps=args.fps,
-            difficulty=args.difficulty
-        ),
+        SpaceInvadersGameServer(seed=args.seed, fps=args.fps, difficulty=args.difficulty),
         host=args.host,
-        port=args.port
+        port=args.port,
     )
 
 
 if __name__ == "__main__":
-
     main()

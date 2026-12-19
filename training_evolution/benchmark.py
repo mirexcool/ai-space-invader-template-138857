@@ -1,3 +1,5 @@
+"""Benchmark a fixed evolutionary policy over reproducible seeded games."""
+
 import argparse
 import json
 import time
@@ -13,6 +15,7 @@ from training_evolution.frame_stack import TemporalFrameStack
 
 
 def play(task):
+    """Run one seeded episode and collect its scores, lives, duration and actions."""
     genome, seed = task
     network = Network(genome)
 
@@ -61,6 +64,7 @@ def play(task):
 
 
 def main():
+    """Evaluate the selected genome and save per-game results and aggregate statistics."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
@@ -71,11 +75,7 @@ def main():
 
     args.output.mkdir(parents=True, exist_ok=True)
 
-    genome = (
-        from_dqn(args.model)
-        if args.model.suffix == ".zip"
-        else np.load(args.model)
-    )
+    genome = from_dqn(args.model) if args.model.suffix == ".zip" else np.load(args.model)
 
     tasks = [
         (genome, seed)
@@ -114,10 +114,7 @@ def main():
     scores = np.array([r["score"] for r in rows])
 
     action_names = ["wait", "west", "east", "shoot", "dodge"]
-    action_counts = {
-        name: sum(r[name] for r in rows)
-        for name in action_names
-    }
+    action_counts = {name: sum(r[name] for r in rows) for name in action_names}
     total_actions = sum(action_counts.values())
 
     summary = {
@@ -138,22 +135,13 @@ def main():
         "mean_score": float(scores.mean()),
         "mean_lives_lost": float(np.mean([r["lives_lost"] for r in rows])),
         "median_score": float(np.median(scores)),
-        "mean_survival_sec": float(np.mean([
-            r["survival_sec"] for r in rows
-        ])),
-        "mean_reward": float(np.mean([
-            r["reward"] for r in rows
-        ])),
-        "action_pct": {
-            name: count / total_actions * 100
-            for name, count in action_counts.items()
-        },
+        "mean_survival_sec": float(np.mean([r["survival_sec"] for r in rows])),
+        "mean_reward": float(np.mean([r["reward"] for r in rows])),
+        "action_pct": {name: count / total_actions * 100 for name, count in action_counts.items()},
         "elapsed_sec": time.monotonic() - started,
     }
 
-    (args.output / "summary.json").write_text(
-        json.dumps(summary, indent=2)
-    )
+    (args.output / "summary.json").write_text(json.dumps(summary, indent=2))
 
     print(json.dumps(summary, indent=2))
 

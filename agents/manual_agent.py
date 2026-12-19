@@ -1,3 +1,5 @@
+"""Provide terminal-based manual control for the game."""
+
 __author__ = "Mário Antunes"
 __version__ = "1.0.0"
 __email__ = "mario.antunes@ua.pt"
@@ -15,6 +17,7 @@ tty = None
 try:
     import termios
     import tty
+
     has_termios = True
 except ImportError:
     pass
@@ -26,14 +29,16 @@ except ImportError:
     print("Please install it: pip install websockets")
     sys.exit(1)
 
+
 async def receive_loop(websocket):
+    """Receive game messages from the WebSocket server."""
     try:
         async for message in websocket:
             data = json.loads(message)
             if data.get("type") == "setup":
                 print(f"\n[Handshake Complete] Assigned Space Invaders Player ID: {data.get('player_id')}")
                 print("Controls: A to move LEFT, D to move RIGHT, SPACEBAR to shoot, Q to quit.")
-                print("="*60)
+                print("=" * 60)
             elif data.get("type") in ("state", "update"):
                 score = data.get("score", 0)
                 lives = data.get("lives", 0)
@@ -47,20 +52,22 @@ async def receive_loop(websocket):
                 sys.stdout.write("\033[H\033[2J")
                 sys.stdout.flush()
 
-                print("="*18 + " SPACE INVADERS TERMINAL HUD " + "="*18)
+                print("=" * 18 + " SPACE INVADERS TERMINAL HUD " + "=" * 18)
                 print(f"HIGH SCORE: {high_score:<10} | SCORE: {score:<10} | LIVES: {lives:<5}")
                 print("-" * 65)
                 print(f"Spaceship X Position : {player_x:<8.1f}")
                 print(f"Active Aliens        : {len(aliens):<5} / 10 | Lasers on Screen: {len(lasers)}")
                 if game_over:
-                    print("="*18 + " 💥 GAME OVER! 💥 " + "="*18)
+                    print("=" * 18 + " 💥 GAME OVER! 💥 " + "=" * 18)
                 else:
-                    print("="*65)
+                    print("=" * 65)
                 print("\n[ACTIVE INPUT] Focus this terminal. Press A/D to move, SPACE to shoot. Press Q to quit.")
     except websockets.exceptions.ConnectionClosed:
         print("\nDisconnected from Space Invaders Server.")
 
+
 async def send_loop(websocket):
+    """Read user commands and send the corresponding game actions."""
     fd = sys.stdin.fileno() if (has_termios and termios is not None) else None
     old_settings = None
     if fd is not None and termios is not None and tty is not None:
@@ -100,18 +107,18 @@ async def send_loop(websocket):
             termios.tcsetattr(fd, termios.TCSADRAIN, old_settings)
         print("\nExiting Manual Agent...")
 
+
 async def main():
+    """Start the manual agent and coordinate its communication loops."""
     url = "ws://localhost:8765/ws"
     print(f"Connecting to Space Invaders Server on {url}...")
     try:
         async with websockets.connect(url) as websocket:
             await websocket.send(json.dumps({"client": "agent", "name": "Terminal Space Invaders"}))
-            await asyncio.gather(
-                receive_loop(websocket),
-                send_loop(websocket)
-            )
+            await asyncio.gather(receive_loop(websocket), send_loop(websocket))
     except Exception as e:
         print(f"Connection error: {e}")
+
 
 if __name__ == "__main__":
     try:

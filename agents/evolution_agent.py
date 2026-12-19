@@ -1,3 +1,5 @@
+"""Deploy the selected neuroevolution policy through the game WebSocket."""
+
 import argparse
 import asyncio
 from collections import deque
@@ -11,14 +13,13 @@ from training_evolution.network import Network, N_PARAMS
 
 
 class EvolutionAgent(BaseAgent):
+    """Use evolved network parameters and temporal observations to control the player."""
 
     def __init__(self, server_uri, model_path):
+        """Load the evolved genome and initialize the temporal observation buffer."""
         super().__init__(server_uri)
 
-        genome = np.load(
-            model_path,
-            allow_pickle=False
-        ).astype(np.float32)
+        genome = np.load(model_path, allow_pickle=False).astype(np.float32)
 
         assert genome.shape == (N_PARAMS,), genome.shape
 
@@ -33,7 +34,7 @@ class EvolutionAgent(BaseAgent):
             0: None,
             1: {"action": "move", "direction": "WEST"},
             2: {"action": "move", "direction": "EAST"},
-            3: {"action": "shoot"}
+            3: {"action": "shoot"},
         }
 
         print(f"Loaded model: {model_path}")
@@ -41,6 +42,7 @@ class EvolutionAgent(BaseAgent):
         print("Architecture: 584 -> 64 -> 64 -> 5")
 
     async def deliberate(self):
+        """Predict an action from the stacked state and resolve the Dodge action."""
         state = self.current_state
 
         if state.get("game_over"):
@@ -55,12 +57,7 @@ class EvolutionAgent(BaseAgent):
         else:
             self.history.append(obs.copy())
 
-        stacked = np.concatenate([
-            self.history[i]
-            for i in range(
-                0, self.history_size, self.stride
-            )
-        ]).astype(np.float32)
+        stacked = np.concatenate([self.history[i] for i in range(0, self.history_size, self.stride)]).astype(np.float32)
 
         action = self.model.predict(stacked)
 
@@ -68,10 +65,7 @@ class EvolutionAgent(BaseAgent):
             direction = choose_dodge_direction(state)
 
             if direction is not None:
-                return {
-                    "action": "move",
-                    "direction": direction
-                }
+                return {"action": "move", "direction": direction}
 
             return None
 
@@ -81,21 +75,10 @@ class EvolutionAgent(BaseAgent):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
 
-    parser.add_argument(
-        "--uri",
-        default="ws://localhost:8765/ws"
-    )
+    parser.add_argument("--uri", default="ws://localhost:8765/ws")
 
-    parser.add_argument(
-        "--model",
-        default=(
-            "experiments/evolution_B1_200gen/"
-            "models/best_validation.npy"
-        )
-    )
+    parser.add_argument("--model", default=("experiments/evolution_B1_200gen/models/best_validation.npy"))
 
     args = parser.parse_args()
 
-    asyncio.run(
-        EvolutionAgent(args.uri, args.model).run()
-    )
+    asyncio.run(EvolutionAgent(args.uri, args.model).run())

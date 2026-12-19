@@ -1,3 +1,5 @@
+"""Implement the scripted interception and shooting baseline."""
+
 import asyncio
 import math
 import json
@@ -6,8 +8,10 @@ from agents.base_agent import BaseAgent
 
 
 class RuleBasedAgent(BaseAgent):
+    """Track diving aliens and select actions using hand-designed rules."""
 
     def __init__(self, server_uri="ws://localhost:8765/ws"):
+        """Initialize target tracking, historical observations and decision logging."""
         super().__init__(server_uri)
 
         self.previous_positions = {}
@@ -16,44 +20,27 @@ class RuleBasedAgent(BaseAgent):
         self.shot_id = 0
         self.target_id = None
 
-        self.log_file = open(
-            "agent_analysis_v5.jsonl",
-            "w",
-            buffering=1
-        )
+        self.log_file = open("agent_analysis_v5.jsonl", "w", buffering=1)
 
     def log(self, event, **data):
-        record = {
-            "timestamp": time.time(),
-            "tick": self.tick,
-            "event": event,
-            **data
-        }
+        """Write a structured decision or game event to the analysis log."""
+        record = {"timestamp": time.time(), "tick": self.tick, "event": event, **data}
 
         self.log_file.write(json.dumps(record) + "\n")
 
     def move(self, px, target_x, reason):
-
+        """Choose a movement toward the target position and record its reason."""
         if abs(target_x - px) <= 0.5:
             return None
 
         direction = "EAST" if target_x > px else "WEST"
 
-        self.log(
-            "MOVE",
-            player_x=px,
-            target_x=target_x,
-            direction=direction,
-            reason=reason
-        )
+        self.log("MOVE", player_x=px, target_x=target_x, direction=direction, reason=reason)
 
-        return {
-            "action": "move",
-            "direction": direction
-        }
+        return {"action": "move", "direction": direction}
 
     async def deliberate(self):
-
+        """Track approaching aliens and choose a shooting or interception action."""
         state = self.current_state
 
         if not state:
@@ -75,60 +62,29 @@ class RuleBasedAgent(BaseAgent):
         self.log("STATE", state=state)
 
         if self.previous_state:
-
             old = self.previous_state
 
             if lives < old["lives"]:
+                self.log("LIFE_LOST", wave=wave, score=score, lives=lives, last_shot_id=self.shot_id)
 
-                self.log(
-                    "LIFE_LOST",
-                    wave=wave,
-                    score=score,
-                    lives=lives,
-                    last_shot_id=self.shot_id
-                )
-
-                print(
-                    f"LIFE LOST | Wave={wave} "
-                    f"| Score={score} | Lives={lives}",
-                    flush=True
-                )
+                print(f"LIFE LOST | Wave={wave} | Score={score} | Lives={lives}", flush=True)
 
                 self.previous_positions.clear()
                 self.target_id = None
 
             if score != old["score"]:
-                self.log(
-                    "SCORE_CHANGE",
-                    old_score=old["score"],
-                    new_score=score,
-                    delta=score - old["score"]
-                )
+                self.log("SCORE_CHANGE", old_score=old["score"], new_score=score, delta=score - old["score"])
 
             if wave != old["wave"]:
-                self.log(
-                    "WAVE_CHANGE",
-                    old_wave=old["wave"],
-                    new_wave=wave
-                )
+                self.log("WAVE_CHANGE", old_wave=old["wave"], new_wave=wave)
 
                 self.previous_positions.clear()
                 self.target_id = None
 
-        self.previous_state = {
-            "wave": wave,
-            "score": score,
-            "lives": lives
-        }
+        self.previous_state = {"wave": wave, "score": score, "lives": lives}
 
         if state.get("game_over"):
-
-            self.log(
-                "GAME_OVER",
-                score=score,
-                wave=wave,
-                shots=self.shot_id
-            )
+            self.log("GAME_OVER", score=score, wave=wave, shots=self.shot_id)
 
             self.previous_positions.clear()
             self.target_id = None
@@ -140,7 +96,6 @@ class RuleBasedAgent(BaseAgent):
 
         # Parse all active enemies
         for a in state.get("aliens", []):
-
             if not a["active"]:
                 continue
 
@@ -172,9 +127,7 @@ class RuleBasedAgent(BaseAgent):
 
             speed = math.hypot(vx, vy)
 
-            angle = math.degrees(
-                math.atan2(abs(vx), abs(vy))
-            )
+            angle = math.degrees(math.atan2(abs(vx), abs(vy)))
 
             ticks_to_player = dy / abs(vy)
 
@@ -186,10 +139,7 @@ class RuleBasedAgent(BaseAgent):
             collision_x = x + vx * ticks_to_player
 
             # Interception position
-            intercept_x = max(
-                0,
-                min(width - 1, predicted_x)
-            )
+            intercept_x = max(0, min(width - 1, predicted_x))
 
             target = {
                 "index": idx,
@@ -207,48 +157,28 @@ class RuleBasedAgent(BaseAgent):
                 "predicted_x": predicted_x,
                 "predicted_y": predicted_y,
                 "collision_x": collision_x,
-                "intercept_x": intercept_x
+                "intercept_x": intercept_x,
             }
 
             targets.append(target)
 
-            self.log(
-                "TARGET_EVALUATION",
-                **target
-            )
+            self.log("TARGET_EVALUATION", **target)
 
         self.previous_positions = current_positions
 
         # No attacking enemies: return to center
         if not targets:
-
             self.target_id = None
 
-            return self.move(
-                px,
-                center_x,
-                "RETURN_TO_CENTER"
-            )
+            return self.move(px, center_x, "RETURN_TO_CENTER")
 
         # Keep tracking the same enemy if possible
-        target = next(
-            (
-                t for t in targets
-                if t["index"] == self.target_id
-            ),
-            None
-        )
+        target = next((t for t in targets if t["index"] == self.target_id), None)
 
-        nearest = min(
-            targets,
-            key=lambda t: t["ticks"]
-        )
+        nearest = min(targets, key=lambda t: t["ticks"])
 
         # Switch target if another enemy is more urgent
-        if (
-            target is None
-            or nearest["ticks"] + 2 < target["ticks"]
-        ):
+        if target is None or nearest["ticks"] + 2 < target["ticks"]:
             target = nearest
 
         self.target_id = target["index"]
@@ -260,10 +190,7 @@ class RuleBasedAgent(BaseAgent):
 
         intercept_x = target["intercept_x"]
 
-        max_dy = min(
-            3.0,
-            1.5 + 0.15 * (wave - 1)
-        )
+        max_dy = min(3.0, 1.5 + 0.15 * (wave - 1))
 
         # Adaptive close-range shooting
         if angle <= 10:
@@ -288,17 +215,9 @@ class RuleBasedAgent(BaseAgent):
 
         valid_actions = state.get("valid_actions")
 
-        shoot_allowed = (
-            valid_actions is None
-            or {"action": "shoot"} in valid_actions
-        )
+        shoot_allowed = valid_actions is None or {"action": "shoot"} in valid_actions
 
-        can_shoot = (
-            not lasers
-            and shoot_allowed
-            and 0 < dy <= adjusted_dy
-            and dx <= adjusted_dx
-        )
+        can_shoot = not lasers and shoot_allowed and 0 < dy <= adjusted_dy and dx <= adjusted_dx
 
         self.log(
             "DECISION",
@@ -307,21 +226,14 @@ class RuleBasedAgent(BaseAgent):
             adjusted_dy=adjusted_dy,
             shoot_allowed=shoot_allowed,
             can_shoot=can_shoot,
-            laser_active=bool(lasers)
+            laser_active=bool(lasers),
         )
 
         # Priority 1: shoot
         if can_shoot:
-
             self.shot_id += 1
 
-            self.log(
-                "SHOOT",
-                shot_id=self.shot_id,
-                target=target,
-                adjusted_dx=adjusted_dx,
-                adjusted_dy=adjusted_dy
-            )
+            self.log("SHOOT", shot_id=self.shot_id, target=target, adjusted_dx=adjusted_dx, adjusted_dy=adjusted_dy)
 
             print(
                 f"SHOOT #{self.shot_id} "
@@ -336,7 +248,7 @@ class RuleBasedAgent(BaseAgent):
                 f"| dx={dx:.3f} "
                 f"| dy={dy:.3f} "
                 f"| Ticks={ticks:.2f}",
-                flush=True
+                flush=True,
             )
 
             return {"action": "shoot"}
@@ -347,19 +259,10 @@ class RuleBasedAgent(BaseAgent):
 
         # Priority 2: intercept approaching enemy
         if ticks > 2:
-
-            action = self.move(
-                px,
-                intercept_x,
-                "INTERCEPT_ENEMY"
-            )
+            action = self.move(px, intercept_x, "INTERCEPT_ENEMY")
 
             if action:
-
-                if (
-                    valid_actions is None
-                    or action in valid_actions
-                ):
+                if valid_actions is None or action in valid_actions:
                     return action
 
         return None
@@ -369,10 +272,7 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--uri",
-        default="ws://localhost:8765/ws"
-    )
+    parser.add_argument("--uri", default="ws://localhost:8765/ws")
     args = parser.parse_args()
 
     asyncio.run(RuleBasedAgent(server_uri=args.uri).run())

@@ -1,3 +1,5 @@
+"""Maintain rotating checkpoints during long DQN training runs."""
+
 import shutil
 from pathlib import Path
 
@@ -5,8 +7,10 @@ from stable_baselines3.common.callbacks import BaseCallback
 
 
 class RotatingCheckpointCallback(BaseCallback):
+    """Periodically save checkpoints while retaining a bounded history."""
 
     def __init__(self, save_path, save_freq=1_000_000, keep=2):
+        """Configure the checkpoint directory, frequency and retention."""
         super().__init__()
         self.save_path = Path(save_path)
         self.save_freq = save_freq
@@ -41,20 +45,15 @@ class RotatingCheckpointCallback(BaseCallback):
 
         self.model.save(str(temporary / "model.zip"))
 
-        self.model.save_replay_buffer(
-            str(temporary / "replay_buffer.pkl")
-        )
+        self.model.save_replay_buffer(str(temporary / "replay_buffer.pkl"))
 
         temporary.rename(target)
 
         print(f"[CHECKPOINT] Saved step={step:,}", flush=True)
 
-        checkpoints = sorted(
-            p for p in self.save_path.glob("step_*")
-            if p.is_dir()
-        )
+        checkpoints = sorted(p for p in self.save_path.glob("step_*") if p.is_dir())
 
-        for old in checkpoints[:-self.keep]:
+        for old in checkpoints[: -self.keep]:
             shutil.rmtree(old)
             print(f"[CHECKPOINT] Removed {old.name}", flush=True)
 
