@@ -1,0 +1,7439 @@
+agent,seed,wave_entered,lives_remaining
+Random,5000000,1,3
+Random,5000000,2,3
+Random,5000001,1,3
+Random,5000002,1,3
+Random,5000003,1,3
+Random,5000003,2,1
+Random,5000004,1,3
+Random,5000004,2,1
+Random,5000005,1,3
+Random,5000005,2,3
+Random,5000005,3,1
+Random,5000006,1,3
+Random,5000006,2,3
+Random,5000006,3,3
+Random,5000007,1,3
+Random,5000007,2,3
+Random,5000007,3,1
+Random,5000008,1,3
+Random,5000008,2,3
+Random,5000008,3,1
+Random,5000009,1,3
+Random,5000009,2,2
+Random,5000010,1,3
+Random,5000011,1,3
+Random,5000012,1,3
+Random,5000012,2,1
+Random,5000013,1,3
+Random,5000013,2,2
+Random,5000014,1,3
+Random,5000014,2,2
+Random,5000014,3,2
+Random,5000015,1,3
+Random,5000015,2,2
+Random,5000016,1,3
+Random,5000016,2,2
+Random,5000017,1,3
+Random,5000018,1,3
+Random,5000018,2,2
+Random,5000019,1,3
+Random,5000019,2,2
+Random,5000020,1,3
+Random,5000020,2,2
+Random,5000020,3,2
+Random,5000021,1,3
+Random,5000021,2,2
+Random,5000022,1,3
+Random,5000022,2,3
+Random,5000023,1,3
+Random,5000023,2,3
+Random,5000023,3,2
+Random,5000024,1,3
+Random,5000024,2,1
+Random,5000025,1,3
+Random,5000025,2,3
+Random,5000025,3,2
+Random,5000026,1,3
+Random,5000026,2,2
+Random,5000027,1,3
+Random,5000027,2,2
+Random,5000028,1,3
+Random,5000028,2,2
+Random,5000028,3,1
+Random,5000029,1,3
+Random,5000029,2,2
+Random,5000029,3,1
+Random,5000030,1,3
+Random,5000030,2,2
+Random,5000031,1,3
+Random,5000031,2,3
+Random,5000031,3,2
+Random,5000032,1,3
+Random,5000033,1,3
+Random,5000033,2,3
+Random,5000034,1,3
+Random,5000034,2,2
+Random,5000035,1,3
+Random,5000035,2,3
+Random,5000036,1,3
+Random,5000036,2,2
+Random,5000037,1,3
+Random,5000038,1,3
+Random,5000038,2,1
+Random,5000039,1,3
+Random,5000040,1,3
+Random,5000040,2,1
+Random,5000041,1,3
+Random,5000041,2,1
+Random,5000042,1,3
+Random,5000043,1,3
+Random,5000043,2,2
+Random,5000044,1,3
+Random,5000044,2,1
+Random,5000045,1,3
+Random,5000045,2,1
+Random,5000046,1,3
+Random,5000046,2,1
+Random,5000047,1,3
+Random,5000047,2,1
+Random,5000048,1,3
+Random,5000048,2,3
+Random,5000049,1,3
+Random,5000049,2,2
+Random,5000050,1,3
+Random,5000050,2,3
+Random,5000050,3,1
+Random,5000051,1,3
+Random,5000051,2,3
+Random,5000052,1,3
+Random,5000052,2,1
+Random,5000053,1,3
+Random,5000053,2,3
+Random,5000053,3,1
+Random,5000054,1,3
+Random,5000054,2,2
+Random,5000054,3,1
+Random,5000055,1,3
+Random,5000055,2,1
+Random,5000056,1,3
+Random,5000056,2,2
+Random,5000057,1,3
+Random,5000057,2,1
+Random,5000057,3,1
+Random,5000058,1,3
+Random,5000058,2,1
+Random,5000059,1,3
+Random,5000059,2,3
+Random,5000059,3,1
+Random,5000060,1,3
+Random,5000060,2,1
+Random,5000061,1,3
+Random,5000061,2,3
+Random,5000062,1,3
+Random,5000062,2,2
+Random,5000063,1,3
+Random,5000063,2,2
+Random,5000064,1,3
+Random,5000064,2,3
+Random,5000065,1,3
+Random,5000065,2,2
+Random,5000066,1,3
+Random,5000066,2,2
+Random,5000066,3,1
+Random,5000067,1,3
+Random,5000067,2,2
+Random,5000067,3,1
+Random,5000068,1,3
+Random,5000069,1,3
+Random,5000069,2,2
+Random,5000070,1,3
+Random,5000070,2,2
+Random,5000071,1,3
+Random,5000071,2,2
+Random,5000072,1,3
+Random,5000073,1,3
+Random,5000073,2,1
+Random,5000074,1,3
+Random,5000074,2,1
+Random,5000075,1,3
+Random,5000075,2,1
+Random,5000076,1,3
+Random,5000076,2,1
+Random,5000076,3,1
+Random,5000077,1,3
+Random,5000077,2,1
+Random,5000078,1,3
+Random,5000079,1,3
+Random,5000079,2,2
+Random,5000080,1,3
+Random,5000080,2,3
+Random,5000081,1,3
+Random,5000081,2,2
+Random,5000082,1,3
+Random,5000082,2,2
+Random,5000083,1,3
+Random,5000083,2,2
+Random,5000084,1,3
+Random,5000084,2,1
+Random,5000085,1,3
+Random,5000085,2,1
+Random,5000086,1,3
+Random,5000086,2,3
+Random,5000086,3,1
+Random,5000087,1,3
+Random,5000087,2,2
+Random,5000087,3,1
+Random,5000088,1,3
+Random,5000088,2,2
+Random,5000089,1,3
+Random,5000089,2,3
+Random,5000090,1,3
+Random,5000090,2,2
+Random,5000091,1,3
+Random,5000092,1,3
+Random,5000092,2,2
+Random,5000092,3,1
+Random,5000093,1,3
+Random,5000093,2,1
+Random,5000094,1,3
+Random,5000094,2,1
+Random,5000095,1,3
+Random,5000095,2,3
+Random,5000096,1,3
+Random,5000096,2,1
+Random,5000097,1,3
+Random,5000098,1,3
+Random,5000098,2,2
+Random,5000099,1,3
+Random,5000099,2,1
+Random,5000100,1,3
+Random,5000100,2,2
+Random,5000101,1,3
+Random,5000101,2,3
+Random,5000102,1,3
+Random,5000102,2,1
+Random,5000103,1,3
+Random,5000103,2,1
+Random,5000104,1,3
+Random,5000104,2,3
+Random,5000105,1,3
+Random,5000105,2,3
+Random,5000106,1,3
+Random,5000106,2,3
+Random,5000107,1,3
+Random,5000107,2,2
+Random,5000108,1,3
+Random,5000109,1,3
+Random,5000109,2,3
+Random,5000109,3,1
+Random,5000110,1,3
+Random,5000110,2,1
+Random,5000111,1,3
+Random,5000111,2,3
+Random,5000112,1,3
+Random,5000112,2,2
+Random,5000112,3,1
+Random,5000113,1,3
+Random,5000113,2,3
+Random,5000113,3,1
+Random,5000114,1,3
+Random,5000114,2,2
+Random,5000115,1,3
+Random,5000116,1,3
+Random,5000116,2,1
+Random,5000117,1,3
+Random,5000117,2,3
+Random,5000118,1,3
+Random,5000118,2,2
+Random,5000119,1,3
+Random,5000119,2,3
+Random,5000119,3,2
+Random,5000120,1,3
+Random,5000120,2,1
+Random,5000120,3,1
+Random,5000121,1,3
+Random,5000121,2,3
+Random,5000121,3,1
+Random,5000122,1,3
+Random,5000122,2,2
+Random,5000123,1,3
+Random,5000123,2,2
+Random,5000123,3,2
+Random,5000124,1,3
+Random,5000124,2,2
+Random,5000124,3,1
+Random,5000125,1,3
+Random,5000125,2,1
+Random,5000126,1,3
+Random,5000126,2,2
+Random,5000127,1,3
+Random,5000127,2,2
+Random,5000128,1,3
+Random,5000128,2,1
+Random,5000129,1,3
+Random,5000129,2,2
+Random,5000130,1,3
+Random,5000130,2,1
+Random,5000131,1,3
+Random,5000131,2,3
+Random,5000131,3,2
+Random,5000132,1,3
+Random,5000133,1,3
+Random,5000133,2,1
+Random,5000134,1,3
+Random,5000135,1,3
+Random,5000135,2,2
+Random,5000136,1,3
+Random,5000137,1,3
+Random,5000137,2,2
+Random,5000138,1,3
+Random,5000138,2,3
+Random,5000139,1,3
+Random,5000139,2,1
+Random,5000140,1,3
+Random,5000140,2,3
+Random,5000141,1,3
+Random,5000141,2,3
+Random,5000142,1,3
+Random,5000142,2,3
+Random,5000142,3,1
+Random,5000143,1,3
+Random,5000143,2,3
+Random,5000144,1,3
+Random,5000144,2,2
+Random,5000145,1,3
+Random,5000145,2,2
+Random,5000146,1,3
+Random,5000147,1,3
+Random,5000147,2,1
+Random,5000148,1,3
+Random,5000148,2,2
+Random,5000149,1,3
+Random,5000149,2,1
+Random,5000150,1,3
+Random,5000150,2,2
+Random,5000151,1,3
+Random,5000151,2,1
+Random,5000152,1,3
+Random,5000152,2,2
+Random,5000152,3,1
+Random,5000153,1,3
+Random,5000153,2,1
+Random,5000154,1,3
+Random,5000154,2,3
+Random,5000154,3,1
+Random,5000155,1,3
+Random,5000155,2,2
+Random,5000156,1,3
+Random,5000156,2,3
+Random,5000156,3,1
+Random,5000157,1,3
+Random,5000157,2,2
+Random,5000158,1,3
+Random,5000158,2,3
+Random,5000158,3,1
+Random,5000159,1,3
+Random,5000159,2,1
+Random,5000160,1,3
+Random,5000160,2,2
+Random,5000161,1,3
+Random,5000161,2,3
+Random,5000162,1,3
+Random,5000162,2,2
+Random,5000162,3,1
+Random,5000163,1,3
+Random,5000163,2,3
+Random,5000163,3,2
+Random,5000164,1,3
+Random,5000165,1,3
+Random,5000166,1,3
+Random,5000166,2,3
+Random,5000167,1,3
+Random,5000167,2,3
+Random,5000167,3,1
+Random,5000168,1,3
+Random,5000168,2,1
+Random,5000168,3,1
+Random,5000169,1,3
+Random,5000169,2,2
+Random,5000170,1,3
+Random,5000170,2,3
+Random,5000171,1,3
+Random,5000171,2,3
+Random,5000172,1,3
+Random,5000172,2,2
+Random,5000173,1,3
+Random,5000173,2,3
+Random,5000174,1,3
+Random,5000174,2,2
+Random,5000175,1,3
+Random,5000175,2,2
+Random,5000176,1,3
+Random,5000176,2,3
+Random,5000176,3,1
+Random,5000177,1,3
+Random,5000177,2,2
+Random,5000177,3,2
+Random,5000178,1,3
+Random,5000178,2,1
+Random,5000179,1,3
+Random,5000179,2,3
+Random,5000180,1,3
+Random,5000180,2,1
+Random,5000181,1,3
+Random,5000181,2,1
+Random,5000182,1,3
+Random,5000182,2,2
+Random,5000183,1,3
+Random,5000183,2,2
+Random,5000184,1,3
+Random,5000184,2,2
+Random,5000185,1,3
+Random,5000185,2,2
+Random,5000185,3,1
+Random,5000186,1,3
+Random,5000186,2,2
+Random,5000187,1,3
+Random,5000188,1,3
+Random,5000188,2,1
+Random,5000189,1,3
+Random,5000189,2,3
+Random,5000190,1,3
+Random,5000190,2,3
+Random,5000191,1,3
+Random,5000191,2,3
+Random,5000191,3,1
+Random,5000192,1,3
+Random,5000192,2,1
+Random,5000193,1,3
+Random,5000193,2,3
+Random,5000193,3,1
+Random,5000194,1,3
+Random,5000194,2,1
+Random,5000195,1,3
+Random,5000196,1,3
+Random,5000196,2,1
+Random,5000197,1,3
+Random,5000197,2,3
+Random,5000198,1,3
+Random,5000199,1,3
+Random,5000199,2,2
+Rule-based,5000000,1,3
+Rule-based,5000000,2,3
+Rule-based,5000000,3,3
+Rule-based,5000000,4,3
+Rule-based,5000000,5,3
+Rule-based,5000000,6,1
+Rule-based,5000001,1,3
+Rule-based,5000001,2,3
+Rule-based,5000001,3,3
+Rule-based,5000001,4,3
+Rule-based,5000001,5,3
+Rule-based,5000001,6,2
+Rule-based,5000001,7,1
+Rule-based,5000002,1,3
+Rule-based,5000002,2,3
+Rule-based,5000002,3,3
+Rule-based,5000002,4,3
+Rule-based,5000002,5,3
+Rule-based,5000003,1,3
+Rule-based,5000003,2,3
+Rule-based,5000003,3,3
+Rule-based,5000003,4,3
+Rule-based,5000003,5,3
+Rule-based,5000003,6,3
+Rule-based,5000003,7,2
+Rule-based,5000003,8,2
+Rule-based,5000003,9,2
+Rule-based,5000004,1,3
+Rule-based,5000004,2,3
+Rule-based,5000004,3,3
+Rule-based,5000004,4,3
+Rule-based,5000004,5,3
+Rule-based,5000004,6,3
+Rule-based,5000004,7,1
+Rule-based,5000005,1,3
+Rule-based,5000005,2,3
+Rule-based,5000005,3,3
+Rule-based,5000005,4,3
+Rule-based,5000005,5,3
+Rule-based,5000005,6,1
+Rule-based,5000006,1,3
+Rule-based,5000006,2,3
+Rule-based,5000006,3,3
+Rule-based,5000006,4,3
+Rule-based,5000006,5,3
+Rule-based,5000006,6,2
+Rule-based,5000006,7,1
+Rule-based,5000007,1,3
+Rule-based,5000007,2,3
+Rule-based,5000007,3,3
+Rule-based,5000007,4,3
+Rule-based,5000007,5,3
+Rule-based,5000007,6,2
+Rule-based,5000007,7,1
+Rule-based,5000007,8,1
+Rule-based,5000007,9,1
+Rule-based,5000008,1,3
+Rule-based,5000008,2,3
+Rule-based,5000008,3,3
+Rule-based,5000008,4,3
+Rule-based,5000008,5,3
+Rule-based,5000009,1,3
+Rule-based,5000009,2,3
+Rule-based,5000009,3,3
+Rule-based,5000009,4,3
+Rule-based,5000009,5,3
+Rule-based,5000010,1,3
+Rule-based,5000010,2,3
+Rule-based,5000010,3,3
+Rule-based,5000010,4,3
+Rule-based,5000010,5,3
+Rule-based,5000010,6,1
+Rule-based,5000011,1,3
+Rule-based,5000011,2,3
+Rule-based,5000011,3,3
+Rule-based,5000011,4,3
+Rule-based,5000011,5,3
+Rule-based,5000011,6,1
+Rule-based,5000012,1,3
+Rule-based,5000012,2,3
+Rule-based,5000012,3,3
+Rule-based,5000012,4,3
+Rule-based,5000012,5,3
+Rule-based,5000012,6,1
+Rule-based,5000012,7,1
+Rule-based,5000012,8,1
+Rule-based,5000012,9,1
+Rule-based,5000013,1,3
+Rule-based,5000013,2,3
+Rule-based,5000013,3,3
+Rule-based,5000013,4,3
+Rule-based,5000013,5,3
+Rule-based,5000013,6,2
+Rule-based,5000014,1,3
+Rule-based,5000014,2,3
+Rule-based,5000014,3,3
+Rule-based,5000014,4,3
+Rule-based,5000014,5,3
+Rule-based,5000014,6,3
+Rule-based,5000014,7,3
+Rule-based,5000014,8,3
+Rule-based,5000015,1,3
+Rule-based,5000015,2,3
+Rule-based,5000015,3,3
+Rule-based,5000015,4,3
+Rule-based,5000015,5,3
+Rule-based,5000015,6,2
+Rule-based,5000015,7,1
+Rule-based,5000016,1,3
+Rule-based,5000016,2,3
+Rule-based,5000016,3,3
+Rule-based,5000016,4,3
+Rule-based,5000016,5,3
+Rule-based,5000016,6,3
+Rule-based,5000016,7,2
+Rule-based,5000017,1,3
+Rule-based,5000017,2,3
+Rule-based,5000017,3,3
+Rule-based,5000017,4,3
+Rule-based,5000017,5,3
+Rule-based,5000017,6,2
+Rule-based,5000018,1,3
+Rule-based,5000018,2,3
+Rule-based,5000018,3,3
+Rule-based,5000018,4,3
+Rule-based,5000018,5,3
+Rule-based,5000018,6,3
+Rule-based,5000018,7,1
+Rule-based,5000018,8,1
+Rule-based,5000018,9,1
+Rule-based,5000018,10,1
+Rule-based,5000019,1,3
+Rule-based,5000019,2,3
+Rule-based,5000019,3,3
+Rule-based,5000019,4,3
+Rule-based,5000019,5,3
+Rule-based,5000019,6,2
+Rule-based,5000019,7,1
+Rule-based,5000020,1,3
+Rule-based,5000020,2,3
+Rule-based,5000020,3,3
+Rule-based,5000020,4,3
+Rule-based,5000020,5,3
+Rule-based,5000020,6,2
+Rule-based,5000021,1,3
+Rule-based,5000021,2,3
+Rule-based,5000021,3,3
+Rule-based,5000021,4,3
+Rule-based,5000021,5,3
+Rule-based,5000021,6,3
+Rule-based,5000022,1,3
+Rule-based,5000022,2,3
+Rule-based,5000022,3,3
+Rule-based,5000022,4,3
+Rule-based,5000022,5,3
+Rule-based,5000022,6,3
+Rule-based,5000022,7,2
+Rule-based,5000022,8,1
+Rule-based,5000023,1,3
+Rule-based,5000023,2,3
+Rule-based,5000023,3,3
+Rule-based,5000023,4,3
+Rule-based,5000023,5,3
+Rule-based,5000023,6,2
+Rule-based,5000023,7,1
+Rule-based,5000023,8,1
+Rule-based,5000024,1,3
+Rule-based,5000024,2,3
+Rule-based,5000024,3,3
+Rule-based,5000024,4,3
+Rule-based,5000024,5,3
+Rule-based,5000024,6,1
+Rule-based,5000025,1,3
+Rule-based,5000025,2,3
+Rule-based,5000025,3,3
+Rule-based,5000025,4,3
+Rule-based,5000025,5,3
+Rule-based,5000025,6,1
+Rule-based,5000026,1,3
+Rule-based,5000026,2,3
+Rule-based,5000026,3,3
+Rule-based,5000026,4,3
+Rule-based,5000026,5,3
+Rule-based,5000026,6,3
+Rule-based,5000026,7,3
+Rule-based,5000026,8,2
+Rule-based,5000026,9,2
+Rule-based,5000027,1,3
+Rule-based,5000027,2,3
+Rule-based,5000027,3,3
+Rule-based,5000027,4,3
+Rule-based,5000027,5,3
+Rule-based,5000027,6,2
+Rule-based,5000027,7,1
+Rule-based,5000027,8,1
+Rule-based,5000028,1,3
+Rule-based,5000028,2,3
+Rule-based,5000028,3,3
+Rule-based,5000028,4,3
+Rule-based,5000028,5,3
+Rule-based,5000028,6,3
+Rule-based,5000028,7,2
+Rule-based,5000028,8,2
+Rule-based,5000028,9,1
+Rule-based,5000029,1,3
+Rule-based,5000029,2,3
+Rule-based,5000029,3,3
+Rule-based,5000029,4,3
+Rule-based,5000029,5,3
+Rule-based,5000029,6,2
+Rule-based,5000030,1,3
+Rule-based,5000030,2,3
+Rule-based,5000030,3,3
+Rule-based,5000030,4,3
+Rule-based,5000030,5,3
+Rule-based,5000030,6,1
+Rule-based,5000031,1,3
+Rule-based,5000031,2,3
+Rule-based,5000031,3,3
+Rule-based,5000031,4,3
+Rule-based,5000031,5,3
+Rule-based,5000031,6,3
+Rule-based,5000031,7,2
+Rule-based,5000031,8,2
+Rule-based,5000031,9,1
+Rule-based,5000031,10,1
+Rule-based,5000032,1,3
+Rule-based,5000032,2,3
+Rule-based,5000032,3,3
+Rule-based,5000032,4,3
+Rule-based,5000032,5,3
+Rule-based,5000032,6,1
+Rule-based,5000033,1,3
+Rule-based,5000033,2,3
+Rule-based,5000033,3,3
+Rule-based,5000033,4,3
+Rule-based,5000033,5,3
+Rule-based,5000033,6,2
+Rule-based,5000033,7,1
+Rule-based,5000034,1,3
+Rule-based,5000034,2,3
+Rule-based,5000034,3,3
+Rule-based,5000034,4,3
+Rule-based,5000034,5,3
+Rule-based,5000034,6,3
+Rule-based,5000034,7,3
+Rule-based,5000034,8,1
+Rule-based,5000034,9,1
+Rule-based,5000035,1,3
+Rule-based,5000035,2,3
+Rule-based,5000035,3,3
+Rule-based,5000035,4,3
+Rule-based,5000035,5,3
+Rule-based,5000035,6,1
+Rule-based,5000036,1,3
+Rule-based,5000036,2,3
+Rule-based,5000036,3,3
+Rule-based,5000036,4,3
+Rule-based,5000036,5,3
+Rule-based,5000036,6,2
+Rule-based,5000037,1,3
+Rule-based,5000037,2,3
+Rule-based,5000037,3,3
+Rule-based,5000037,4,3
+Rule-based,5000037,5,3
+Rule-based,5000037,6,1
+Rule-based,5000038,1,3
+Rule-based,5000038,2,3
+Rule-based,5000038,3,3
+Rule-based,5000038,4,3
+Rule-based,5000038,5,3
+Rule-based,5000038,6,2
+Rule-based,5000038,7,1
+Rule-based,5000039,1,3
+Rule-based,5000039,2,3
+Rule-based,5000039,3,3
+Rule-based,5000039,4,3
+Rule-based,5000039,5,3
+Rule-based,5000039,6,1
+Rule-based,5000040,1,3
+Rule-based,5000040,2,3
+Rule-based,5000040,3,3
+Rule-based,5000040,4,3
+Rule-based,5000040,5,3
+Rule-based,5000040,6,1
+Rule-based,5000041,1,3
+Rule-based,5000041,2,3
+Rule-based,5000041,3,3
+Rule-based,5000041,4,3
+Rule-based,5000041,5,3
+Rule-based,5000041,6,3
+Rule-based,5000041,7,3
+Rule-based,5000041,8,3
+Rule-based,5000041,9,2
+Rule-based,5000041,10,1
+Rule-based,5000042,1,3
+Rule-based,5000042,2,3
+Rule-based,5000042,3,3
+Rule-based,5000042,4,3
+Rule-based,5000042,5,3
+Rule-based,5000042,6,1
+Rule-based,5000042,7,1
+Rule-based,5000043,1,3
+Rule-based,5000043,2,3
+Rule-based,5000043,3,3
+Rule-based,5000043,4,3
+Rule-based,5000043,5,3
+Rule-based,5000043,6,3
+Rule-based,5000043,7,2
+Rule-based,5000044,1,3
+Rule-based,5000044,2,3
+Rule-based,5000044,3,3
+Rule-based,5000044,4,3
+Rule-based,5000044,5,3
+Rule-based,5000044,6,2
+Rule-based,5000045,1,3
+Rule-based,5000045,2,3
+Rule-based,5000045,3,3
+Rule-based,5000045,4,3
+Rule-based,5000045,5,3
+Rule-based,5000045,6,2
+Rule-based,5000046,1,3
+Rule-based,5000046,2,3
+Rule-based,5000046,3,3
+Rule-based,5000046,4,3
+Rule-based,5000046,5,3
+Rule-based,5000046,6,2
+Rule-based,5000046,7,2
+Rule-based,5000047,1,3
+Rule-based,5000047,2,3
+Rule-based,5000047,3,3
+Rule-based,5000047,4,3
+Rule-based,5000047,5,3
+Rule-based,5000047,6,2
+Rule-based,5000047,7,1
+Rule-based,5000047,8,1
+Rule-based,5000048,1,3
+Rule-based,5000048,2,3
+Rule-based,5000048,3,3
+Rule-based,5000048,4,3
+Rule-based,5000048,5,3
+Rule-based,5000048,6,3
+Rule-based,5000049,1,3
+Rule-based,5000049,2,3
+Rule-based,5000049,3,3
+Rule-based,5000049,4,3
+Rule-based,5000049,5,3
+Rule-based,5000049,6,3
+Rule-based,5000049,7,2
+Rule-based,5000049,8,1
+Rule-based,5000050,1,3
+Rule-based,5000050,2,3
+Rule-based,5000050,3,3
+Rule-based,5000050,4,3
+Rule-based,5000050,5,3
+Rule-based,5000050,6,3
+Rule-based,5000050,7,3
+Rule-based,5000050,8,3
+Rule-based,5000050,9,1
+Rule-based,5000051,1,3
+Rule-based,5000051,2,3
+Rule-based,5000051,3,3
+Rule-based,5000051,4,3
+Rule-based,5000051,5,3
+Rule-based,5000051,6,2
+Rule-based,5000052,1,3
+Rule-based,5000052,2,3
+Rule-based,5000052,3,3
+Rule-based,5000052,4,3
+Rule-based,5000052,5,3
+Rule-based,5000052,6,3
+Rule-based,5000052,7,2
+Rule-based,5000053,1,3
+Rule-based,5000053,2,3
+Rule-based,5000053,3,3
+Rule-based,5000053,4,3
+Rule-based,5000053,5,3
+Rule-based,5000053,6,1
+Rule-based,5000054,1,3
+Rule-based,5000054,2,3
+Rule-based,5000054,3,3
+Rule-based,5000054,4,3
+Rule-based,5000054,5,3
+Rule-based,5000054,6,2
+Rule-based,5000054,7,1
+Rule-based,5000055,1,3
+Rule-based,5000055,2,3
+Rule-based,5000055,3,3
+Rule-based,5000055,4,3
+Rule-based,5000055,5,3
+Rule-based,5000055,6,1
+Rule-based,5000055,7,1
+Rule-based,5000055,8,1
+Rule-based,5000056,1,3
+Rule-based,5000056,2,3
+Rule-based,5000056,3,3
+Rule-based,5000056,4,3
+Rule-based,5000056,5,3
+Rule-based,5000056,6,2
+Rule-based,5000056,7,1
+Rule-based,5000056,8,1
+Rule-based,5000056,9,1
+Rule-based,5000057,1,3
+Rule-based,5000057,2,3
+Rule-based,5000057,3,3
+Rule-based,5000057,4,3
+Rule-based,5000057,5,3
+Rule-based,5000058,1,3
+Rule-based,5000058,2,3
+Rule-based,5000058,3,3
+Rule-based,5000058,4,3
+Rule-based,5000058,5,3
+Rule-based,5000058,6,1
+Rule-based,5000059,1,3
+Rule-based,5000059,2,3
+Rule-based,5000059,3,3
+Rule-based,5000059,4,3
+Rule-based,5000059,5,3
+Rule-based,5000059,6,1
+Rule-based,5000060,1,3
+Rule-based,5000060,2,3
+Rule-based,5000060,3,3
+Rule-based,5000060,4,3
+Rule-based,5000060,5,3
+Rule-based,5000061,1,3
+Rule-based,5000061,2,3
+Rule-based,5000061,3,3
+Rule-based,5000061,4,3
+Rule-based,5000061,5,3
+Rule-based,5000061,6,3
+Rule-based,5000062,1,3
+Rule-based,5000062,2,3
+Rule-based,5000062,3,3
+Rule-based,5000062,4,3
+Rule-based,5000062,5,3
+Rule-based,5000062,6,2
+Rule-based,5000063,1,3
+Rule-based,5000063,2,3
+Rule-based,5000063,3,3
+Rule-based,5000063,4,3
+Rule-based,5000063,5,3
+Rule-based,5000063,6,2
+Rule-based,5000063,7,2
+Rule-based,5000063,8,1
+Rule-based,5000064,1,3
+Rule-based,5000064,2,3
+Rule-based,5000064,3,3
+Rule-based,5000064,4,3
+Rule-based,5000064,5,3
+Rule-based,5000064,6,2
+Rule-based,5000064,7,1
+Rule-based,5000065,1,3
+Rule-based,5000065,2,3
+Rule-based,5000065,3,3
+Rule-based,5000065,4,3
+Rule-based,5000065,5,3
+Rule-based,5000065,6,3
+Rule-based,5000065,7,1
+Rule-based,5000066,1,3
+Rule-based,5000066,2,3
+Rule-based,5000066,3,3
+Rule-based,5000066,4,3
+Rule-based,5000066,5,3
+Rule-based,5000066,6,3
+Rule-based,5000066,7,3
+Rule-based,5000066,8,1
+Rule-based,5000067,1,3
+Rule-based,5000067,2,3
+Rule-based,5000067,3,3
+Rule-based,5000067,4,3
+Rule-based,5000067,5,3
+Rule-based,5000068,1,3
+Rule-based,5000068,2,3
+Rule-based,5000068,3,3
+Rule-based,5000068,4,3
+Rule-based,5000068,5,3
+Rule-based,5000068,6,3
+Rule-based,5000069,1,3
+Rule-based,5000069,2,3
+Rule-based,5000069,3,3
+Rule-based,5000069,4,3
+Rule-based,5000069,5,3
+Rule-based,5000069,6,3
+Rule-based,5000070,1,3
+Rule-based,5000070,2,3
+Rule-based,5000070,3,3
+Rule-based,5000070,4,3
+Rule-based,5000070,5,3
+Rule-based,5000070,6,3
+Rule-based,5000070,7,2
+Rule-based,5000071,1,3
+Rule-based,5000071,2,3
+Rule-based,5000071,3,3
+Rule-based,5000071,4,3
+Rule-based,5000071,5,3
+Rule-based,5000072,1,3
+Rule-based,5000072,2,3
+Rule-based,5000072,3,3
+Rule-based,5000072,4,3
+Rule-based,5000072,5,3
+Rule-based,5000072,6,2
+Rule-based,5000072,7,2
+Rule-based,5000072,8,1
+Rule-based,5000073,1,3
+Rule-based,5000073,2,3
+Rule-based,5000073,3,3
+Rule-based,5000073,4,3
+Rule-based,5000073,5,3
+Rule-based,5000073,6,3
+Rule-based,5000073,7,3
+Rule-based,5000073,8,3
+Rule-based,5000073,9,2
+Rule-based,5000074,1,3
+Rule-based,5000074,2,3
+Rule-based,5000074,3,3
+Rule-based,5000074,4,3
+Rule-based,5000074,5,3
+Rule-based,5000074,6,3
+Rule-based,5000074,7,2
+Rule-based,5000074,8,1
+Rule-based,5000075,1,3
+Rule-based,5000075,2,3
+Rule-based,5000075,3,3
+Rule-based,5000075,4,3
+Rule-based,5000075,5,3
+Rule-based,5000075,6,2
+Rule-based,5000075,7,1
+Rule-based,5000075,8,1
+Rule-based,5000076,1,3
+Rule-based,5000076,2,3
+Rule-based,5000076,3,3
+Rule-based,5000076,4,3
+Rule-based,5000076,5,3
+Rule-based,5000076,6,2
+Rule-based,5000076,7,2
+Rule-based,5000076,8,1
+Rule-based,5000077,1,3
+Rule-based,5000077,2,3
+Rule-based,5000077,3,3
+Rule-based,5000077,4,3
+Rule-based,5000077,5,3
+Rule-based,5000077,6,3
+Rule-based,5000077,7,2
+Rule-based,5000077,8,2
+Rule-based,5000077,9,2
+Rule-based,5000078,1,3
+Rule-based,5000078,2,3
+Rule-based,5000078,3,3
+Rule-based,5000078,4,3
+Rule-based,5000078,5,3
+Rule-based,5000078,6,3
+Rule-based,5000078,7,2
+Rule-based,5000078,8,2
+Rule-based,5000078,9,2
+Rule-based,5000078,10,1
+Rule-based,5000078,11,1
+Rule-based,5000079,1,3
+Rule-based,5000079,2,3
+Rule-based,5000079,3,3
+Rule-based,5000079,4,3
+Rule-based,5000079,5,3
+Rule-based,5000080,1,3
+Rule-based,5000080,2,3
+Rule-based,5000080,3,3
+Rule-based,5000080,4,3
+Rule-based,5000080,5,3
+Rule-based,5000080,6,2
+Rule-based,5000081,1,3
+Rule-based,5000081,2,3
+Rule-based,5000081,3,3
+Rule-based,5000081,4,3
+Rule-based,5000081,5,3
+Rule-based,5000082,1,3
+Rule-based,5000082,2,3
+Rule-based,5000082,3,3
+Rule-based,5000082,4,3
+Rule-based,5000082,5,3
+Rule-based,5000082,6,3
+Rule-based,5000082,7,1
+Rule-based,5000083,1,3
+Rule-based,5000083,2,3
+Rule-based,5000083,3,3
+Rule-based,5000083,4,3
+Rule-based,5000083,5,3
+Rule-based,5000083,6,3
+Rule-based,5000084,1,3
+Rule-based,5000084,2,3
+Rule-based,5000084,3,3
+Rule-based,5000084,4,3
+Rule-based,5000084,5,3
+Rule-based,5000085,1,3
+Rule-based,5000085,2,3
+Rule-based,5000085,3,3
+Rule-based,5000085,4,3
+Rule-based,5000085,5,3
+Rule-based,5000085,6,2
+Rule-based,5000085,7,2
+Rule-based,5000085,8,1
+Rule-based,5000086,1,3
+Rule-based,5000086,2,3
+Rule-based,5000086,3,3
+Rule-based,5000086,4,3
+Rule-based,5000086,5,3
+Rule-based,5000086,6,3
+Rule-based,5000087,1,3
+Rule-based,5000087,2,3
+Rule-based,5000087,3,3
+Rule-based,5000087,4,3
+Rule-based,5000087,5,3
+Rule-based,5000087,6,1
+Rule-based,5000087,7,1
+Rule-based,5000088,1,3
+Rule-based,5000088,2,3
+Rule-based,5000088,3,3
+Rule-based,5000088,4,3
+Rule-based,5000088,5,3
+Rule-based,5000088,6,1
+Rule-based,5000089,1,3
+Rule-based,5000089,2,3
+Rule-based,5000089,3,3
+Rule-based,5000089,4,3
+Rule-based,5000089,5,3
+Rule-based,5000090,1,3
+Rule-based,5000090,2,3
+Rule-based,5000090,3,3
+Rule-based,5000090,4,3
+Rule-based,5000090,5,3
+Rule-based,5000090,6,2
+Rule-based,5000090,7,2
+Rule-based,5000090,8,1
+Rule-based,5000091,1,3
+Rule-based,5000091,2,3
+Rule-based,5000091,3,3
+Rule-based,5000091,4,3
+Rule-based,5000091,5,3
+Rule-based,5000091,6,2
+Rule-based,5000091,7,2
+Rule-based,5000091,8,1
+Rule-based,5000092,1,3
+Rule-based,5000092,2,3
+Rule-based,5000092,3,3
+Rule-based,5000092,4,3
+Rule-based,5000092,5,3
+Rule-based,5000092,6,2
+Rule-based,5000093,1,3
+Rule-based,5000093,2,3
+Rule-based,5000093,3,3
+Rule-based,5000093,4,3
+Rule-based,5000093,5,3
+Rule-based,5000094,1,3
+Rule-based,5000094,2,3
+Rule-based,5000094,3,3
+Rule-based,5000094,4,3
+Rule-based,5000094,5,3
+Rule-based,5000094,6,2
+Rule-based,5000094,7,1
+Rule-based,5000094,8,1
+Rule-based,5000095,1,3
+Rule-based,5000095,2,3
+Rule-based,5000095,3,3
+Rule-based,5000095,4,3
+Rule-based,5000095,5,3
+Rule-based,5000095,6,3
+Rule-based,5000095,7,2
+Rule-based,5000096,1,3
+Rule-based,5000096,2,3
+Rule-based,5000096,3,3
+Rule-based,5000096,4,3
+Rule-based,5000096,5,3
+Rule-based,5000096,6,2
+Rule-based,5000097,1,3
+Rule-based,5000097,2,3
+Rule-based,5000097,3,3
+Rule-based,5000097,4,3
+Rule-based,5000097,5,3
+Rule-based,5000097,6,3
+Rule-based,5000097,7,2
+Rule-based,5000098,1,3
+Rule-based,5000098,2,3
+Rule-based,5000098,3,3
+Rule-based,5000098,4,3
+Rule-based,5000098,5,3
+Rule-based,5000098,6,3
+Rule-based,5000098,7,1
+Rule-based,5000099,1,3
+Rule-based,5000099,2,3
+Rule-based,5000099,3,3
+Rule-based,5000099,4,3
+Rule-based,5000099,5,3
+Rule-based,5000099,6,3
+Rule-based,5000099,7,2
+Rule-based,5000100,1,3
+Rule-based,5000100,2,3
+Rule-based,5000100,3,3
+Rule-based,5000100,4,3
+Rule-based,5000100,5,3
+Rule-based,5000100,6,1
+Rule-based,5000101,1,3
+Rule-based,5000101,2,3
+Rule-based,5000101,3,3
+Rule-based,5000101,4,3
+Rule-based,5000101,5,3
+Rule-based,5000101,6,1
+Rule-based,5000102,1,3
+Rule-based,5000102,2,3
+Rule-based,5000102,3,3
+Rule-based,5000102,4,3
+Rule-based,5000102,5,3
+Rule-based,5000102,6,1
+Rule-based,5000103,1,3
+Rule-based,5000103,2,3
+Rule-based,5000103,3,3
+Rule-based,5000103,4,3
+Rule-based,5000103,5,3
+Rule-based,5000103,6,2
+Rule-based,5000104,1,3
+Rule-based,5000104,2,3
+Rule-based,5000104,3,3
+Rule-based,5000104,4,3
+Rule-based,5000104,5,3
+Rule-based,5000104,6,2
+Rule-based,5000104,7,2
+Rule-based,5000104,8,1
+Rule-based,5000105,1,3
+Rule-based,5000105,2,3
+Rule-based,5000105,3,3
+Rule-based,5000105,4,3
+Rule-based,5000105,5,3
+Rule-based,5000105,6,2
+Rule-based,5000106,1,3
+Rule-based,5000106,2,3
+Rule-based,5000106,3,3
+Rule-based,5000106,4,3
+Rule-based,5000106,5,3
+Rule-based,5000106,6,2
+Rule-based,5000106,7,1
+Rule-based,5000107,1,3
+Rule-based,5000107,2,3
+Rule-based,5000107,3,3
+Rule-based,5000107,4,3
+Rule-based,5000107,5,3
+Rule-based,5000108,1,3
+Rule-based,5000108,2,3
+Rule-based,5000108,3,3
+Rule-based,5000108,4,3
+Rule-based,5000108,5,3
+Rule-based,5000109,1,3
+Rule-based,5000109,2,3
+Rule-based,5000109,3,3
+Rule-based,5000109,4,3
+Rule-based,5000109,5,3
+Rule-based,5000109,6,2
+Rule-based,5000109,7,1
+Rule-based,5000110,1,3
+Rule-based,5000110,2,3
+Rule-based,5000110,3,3
+Rule-based,5000110,4,3
+Rule-based,5000110,5,3
+Rule-based,5000110,6,3
+Rule-based,5000111,1,3
+Rule-based,5000111,2,3
+Rule-based,5000111,3,3
+Rule-based,5000111,4,3
+Rule-based,5000111,5,3
+Rule-based,5000111,6,1
+Rule-based,5000112,1,3
+Rule-based,5000112,2,3
+Rule-based,5000112,3,3
+Rule-based,5000112,4,3
+Rule-based,5000112,5,3
+Rule-based,5000112,6,2
+Rule-based,5000112,7,2
+Rule-based,5000113,1,3
+Rule-based,5000113,2,3
+Rule-based,5000113,3,3
+Rule-based,5000113,4,3
+Rule-based,5000113,5,3
+Rule-based,5000113,6,3
+Rule-based,5000113,7,1
+Rule-based,5000113,8,1
+Rule-based,5000114,1,3
+Rule-based,5000114,2,3
+Rule-based,5000114,3,3
+Rule-based,5000114,4,3
+Rule-based,5000114,5,3
+Rule-based,5000114,6,2
+Rule-based,5000114,7,1
+Rule-based,5000114,8,1
+Rule-based,5000115,1,3
+Rule-based,5000115,2,3
+Rule-based,5000115,3,3
+Rule-based,5000115,4,3
+Rule-based,5000115,5,3
+Rule-based,5000115,6,2
+Rule-based,5000115,7,1
+Rule-based,5000115,8,1
+Rule-based,5000116,1,3
+Rule-based,5000116,2,3
+Rule-based,5000116,3,3
+Rule-based,5000116,4,3
+Rule-based,5000116,5,3
+Rule-based,5000117,1,3
+Rule-based,5000117,2,3
+Rule-based,5000117,3,3
+Rule-based,5000117,4,3
+Rule-based,5000117,5,3
+Rule-based,5000117,6,2
+Rule-based,5000117,7,1
+Rule-based,5000117,8,1
+Rule-based,5000118,1,3
+Rule-based,5000118,2,3
+Rule-based,5000118,3,3
+Rule-based,5000118,4,3
+Rule-based,5000118,5,3
+Rule-based,5000118,6,2
+Rule-based,5000118,7,1
+Rule-based,5000119,1,3
+Rule-based,5000119,2,3
+Rule-based,5000119,3,3
+Rule-based,5000119,4,3
+Rule-based,5000119,5,3
+Rule-based,5000119,6,2
+Rule-based,5000119,7,2
+Rule-based,5000119,8,1
+Rule-based,5000119,9,1
+Rule-based,5000120,1,3
+Rule-based,5000120,2,3
+Rule-based,5000120,3,3
+Rule-based,5000120,4,3
+Rule-based,5000120,5,3
+Rule-based,5000120,6,3
+Rule-based,5000120,7,2
+Rule-based,5000121,1,3
+Rule-based,5000121,2,3
+Rule-based,5000121,3,3
+Rule-based,5000121,4,3
+Rule-based,5000121,5,3
+Rule-based,5000121,6,2
+Rule-based,5000121,7,2
+Rule-based,5000122,1,3
+Rule-based,5000122,2,3
+Rule-based,5000122,3,3
+Rule-based,5000122,4,3
+Rule-based,5000122,5,3
+Rule-based,5000122,6,2
+Rule-based,5000122,7,2
+Rule-based,5000123,1,3
+Rule-based,5000123,2,3
+Rule-based,5000123,3,3
+Rule-based,5000123,4,3
+Rule-based,5000123,5,3
+Rule-based,5000123,6,1
+Rule-based,5000124,1,3
+Rule-based,5000124,2,3
+Rule-based,5000124,3,3
+Rule-based,5000124,4,3
+Rule-based,5000124,5,3
+Rule-based,5000124,6,3
+Rule-based,5000125,1,3
+Rule-based,5000125,2,3
+Rule-based,5000125,3,3
+Rule-based,5000125,4,3
+Rule-based,5000125,5,3
+Rule-based,5000125,6,2
+Rule-based,5000125,7,1
+Rule-based,5000126,1,3
+Rule-based,5000126,2,3
+Rule-based,5000126,3,3
+Rule-based,5000126,4,3
+Rule-based,5000126,5,3
+Rule-based,5000126,6,2
+Rule-based,5000127,1,3
+Rule-based,5000127,2,3
+Rule-based,5000127,3,3
+Rule-based,5000127,4,3
+Rule-based,5000127,5,3
+Rule-based,5000128,1,3
+Rule-based,5000128,2,3
+Rule-based,5000128,3,3
+Rule-based,5000128,4,3
+Rule-based,5000128,5,3
+Rule-based,5000128,6,3
+Rule-based,5000128,7,3
+Rule-based,5000128,8,2
+Rule-based,5000129,1,3
+Rule-based,5000129,2,3
+Rule-based,5000129,3,3
+Rule-based,5000129,4,3
+Rule-based,5000129,5,3
+Rule-based,5000129,6,2
+Rule-based,5000129,7,2
+Rule-based,5000130,1,3
+Rule-based,5000130,2,3
+Rule-based,5000130,3,3
+Rule-based,5000130,4,3
+Rule-based,5000130,5,3
+Rule-based,5000130,6,1
+Rule-based,5000131,1,3
+Rule-based,5000131,2,3
+Rule-based,5000131,3,3
+Rule-based,5000131,4,3
+Rule-based,5000131,5,3
+Rule-based,5000131,6,1
+Rule-based,5000132,1,3
+Rule-based,5000132,2,3
+Rule-based,5000132,3,3
+Rule-based,5000132,4,3
+Rule-based,5000132,5,3
+Rule-based,5000132,6,3
+Rule-based,5000133,1,3
+Rule-based,5000133,2,3
+Rule-based,5000133,3,3
+Rule-based,5000133,4,3
+Rule-based,5000133,5,3
+Rule-based,5000133,6,2
+Rule-based,5000133,7,2
+Rule-based,5000133,8,2
+Rule-based,5000134,1,3
+Rule-based,5000134,2,3
+Rule-based,5000134,3,3
+Rule-based,5000134,4,3
+Rule-based,5000134,5,3
+Rule-based,5000135,1,3
+Rule-based,5000135,2,3
+Rule-based,5000135,3,3
+Rule-based,5000135,4,3
+Rule-based,5000135,5,3
+Rule-based,5000135,6,3
+Rule-based,5000136,1,3
+Rule-based,5000136,2,3
+Rule-based,5000136,3,3
+Rule-based,5000136,4,3
+Rule-based,5000136,5,3
+Rule-based,5000136,6,3
+Rule-based,5000136,7,2
+Rule-based,5000137,1,3
+Rule-based,5000137,2,3
+Rule-based,5000137,3,3
+Rule-based,5000137,4,3
+Rule-based,5000137,5,3
+Rule-based,5000138,1,3
+Rule-based,5000138,2,3
+Rule-based,5000138,3,3
+Rule-based,5000138,4,3
+Rule-based,5000138,5,3
+Rule-based,5000138,6,1
+Rule-based,5000138,7,1
+Rule-based,5000139,1,3
+Rule-based,5000139,2,3
+Rule-based,5000139,3,3
+Rule-based,5000139,4,3
+Rule-based,5000139,5,3
+Rule-based,5000140,1,3
+Rule-based,5000140,2,3
+Rule-based,5000140,3,3
+Rule-based,5000140,4,3
+Rule-based,5000140,5,3
+Rule-based,5000140,6,2
+Rule-based,5000140,7,1
+Rule-based,5000141,1,3
+Rule-based,5000141,2,3
+Rule-based,5000141,3,3
+Rule-based,5000141,4,3
+Rule-based,5000141,5,3
+Rule-based,5000141,6,2
+Rule-based,5000142,1,3
+Rule-based,5000142,2,3
+Rule-based,5000142,3,3
+Rule-based,5000142,4,3
+Rule-based,5000142,5,3
+Rule-based,5000143,1,3
+Rule-based,5000143,2,3
+Rule-based,5000143,3,3
+Rule-based,5000143,4,3
+Rule-based,5000143,5,3
+Rule-based,5000144,1,3
+Rule-based,5000144,2,3
+Rule-based,5000144,3,3
+Rule-based,5000144,4,3
+Rule-based,5000144,5,3
+Rule-based,5000144,6,3
+Rule-based,5000144,7,2
+Rule-based,5000144,8,2
+Rule-based,5000144,9,2
+Rule-based,5000144,10,2
+Rule-based,5000145,1,3
+Rule-based,5000145,2,3
+Rule-based,5000145,3,3
+Rule-based,5000145,4,3
+Rule-based,5000145,5,3
+Rule-based,5000145,6,1
+Rule-based,5000145,7,1
+Rule-based,5000146,1,3
+Rule-based,5000146,2,3
+Rule-based,5000146,3,3
+Rule-based,5000146,4,3
+Rule-based,5000146,5,3
+Rule-based,5000146,6,1
+Rule-based,5000146,7,1
+Rule-based,5000146,8,1
+Rule-based,5000147,1,3
+Rule-based,5000147,2,3
+Rule-based,5000147,3,3
+Rule-based,5000147,4,3
+Rule-based,5000147,5,3
+Rule-based,5000148,1,3
+Rule-based,5000148,2,3
+Rule-based,5000148,3,3
+Rule-based,5000148,4,3
+Rule-based,5000148,5,3
+Rule-based,5000148,6,1
+Rule-based,5000149,1,3
+Rule-based,5000149,2,3
+Rule-based,5000149,3,3
+Rule-based,5000149,4,3
+Rule-based,5000149,5,3
+Rule-based,5000149,6,2
+Rule-based,5000149,7,1
+Rule-based,5000150,1,3
+Rule-based,5000150,2,3
+Rule-based,5000150,3,3
+Rule-based,5000150,4,3
+Rule-based,5000150,5,3
+Rule-based,5000151,1,3
+Rule-based,5000151,2,3
+Rule-based,5000151,3,3
+Rule-based,5000151,4,3
+Rule-based,5000151,5,3
+Rule-based,5000151,6,3
+Rule-based,5000151,7,3
+Rule-based,5000152,1,3
+Rule-based,5000152,2,3
+Rule-based,5000152,3,3
+Rule-based,5000152,4,3
+Rule-based,5000152,5,3
+Rule-based,5000152,6,2
+Rule-based,5000152,7,2
+Rule-based,5000152,8,1
+Rule-based,5000152,9,1
+Rule-based,5000153,1,3
+Rule-based,5000153,2,3
+Rule-based,5000153,3,3
+Rule-based,5000153,4,3
+Rule-based,5000153,5,3
+Rule-based,5000153,6,2
+Rule-based,5000153,7,1
+Rule-based,5000154,1,3
+Rule-based,5000154,2,3
+Rule-based,5000154,3,3
+Rule-based,5000154,4,3
+Rule-based,5000154,5,3
+Rule-based,5000155,1,3
+Rule-based,5000155,2,3
+Rule-based,5000155,3,3
+Rule-based,5000155,4,3
+Rule-based,5000155,5,3
+Rule-based,5000155,6,1
+Rule-based,5000155,7,1
+Rule-based,5000156,1,3
+Rule-based,5000156,2,3
+Rule-based,5000156,3,3
+Rule-based,5000156,4,3
+Rule-based,5000156,5,3
+Rule-based,5000156,6,1
+Rule-based,5000157,1,3
+Rule-based,5000157,2,3
+Rule-based,5000157,3,3
+Rule-based,5000157,4,3
+Rule-based,5000157,5,3
+Rule-based,5000157,6,2
+Rule-based,5000158,1,3
+Rule-based,5000158,2,3
+Rule-based,5000158,3,3
+Rule-based,5000158,4,3
+Rule-based,5000158,5,3
+Rule-based,5000158,6,2
+Rule-based,5000158,7,2
+Rule-based,5000158,8,2
+Rule-based,5000158,9,2
+Rule-based,5000158,10,1
+Rule-based,5000158,11,1
+Rule-based,5000159,1,3
+Rule-based,5000159,2,3
+Rule-based,5000159,3,3
+Rule-based,5000159,4,3
+Rule-based,5000159,5,3
+Rule-based,5000159,6,2
+Rule-based,5000160,1,3
+Rule-based,5000160,2,3
+Rule-based,5000160,3,3
+Rule-based,5000160,4,3
+Rule-based,5000160,5,3
+Rule-based,5000160,6,3
+Rule-based,5000160,7,3
+Rule-based,5000160,8,2
+Rule-based,5000160,9,2
+Rule-based,5000160,10,1
+Rule-based,5000160,11,1
+Rule-based,5000161,1,3
+Rule-based,5000161,2,3
+Rule-based,5000161,3,3
+Rule-based,5000161,4,3
+Rule-based,5000161,5,3
+Rule-based,5000162,1,3
+Rule-based,5000162,2,3
+Rule-based,5000162,3,3
+Rule-based,5000162,4,3
+Rule-based,5000162,5,3
+Rule-based,5000162,6,2
+Rule-based,5000163,1,3
+Rule-based,5000163,2,3
+Rule-based,5000163,3,3
+Rule-based,5000163,4,3
+Rule-based,5000163,5,3
+Rule-based,5000163,6,1
+Rule-based,5000164,1,3
+Rule-based,5000164,2,3
+Rule-based,5000164,3,3
+Rule-based,5000164,4,3
+Rule-based,5000164,5,3
+Rule-based,5000164,6,3
+Rule-based,5000164,7,3
+Rule-based,5000164,8,2
+Rule-based,5000165,1,3
+Rule-based,5000165,2,3
+Rule-based,5000165,3,3
+Rule-based,5000165,4,3
+Rule-based,5000165,5,3
+Rule-based,5000166,1,3
+Rule-based,5000166,2,3
+Rule-based,5000166,3,3
+Rule-based,5000166,4,3
+Rule-based,5000166,5,3
+Rule-based,5000166,6,1
+Rule-based,5000167,1,3
+Rule-based,5000167,2,3
+Rule-based,5000167,3,3
+Rule-based,5000167,4,3
+Rule-based,5000167,5,3
+Rule-based,5000168,1,3
+Rule-based,5000168,2,3
+Rule-based,5000168,3,3
+Rule-based,5000168,4,3
+Rule-based,5000168,5,3
+Rule-based,5000168,6,3
+Rule-based,5000168,7,1
+Rule-based,5000169,1,3
+Rule-based,5000169,2,3
+Rule-based,5000169,3,3
+Rule-based,5000169,4,3
+Rule-based,5000169,5,3
+Rule-based,5000169,6,2
+Rule-based,5000169,7,2
+Rule-based,5000169,8,2
+Rule-based,5000170,1,3
+Rule-based,5000170,2,3
+Rule-based,5000170,3,3
+Rule-based,5000170,4,3
+Rule-based,5000170,5,3
+Rule-based,5000170,6,2
+Rule-based,5000171,1,3
+Rule-based,5000171,2,3
+Rule-based,5000171,3,3
+Rule-based,5000171,4,3
+Rule-based,5000171,5,3
+Rule-based,5000171,6,3
+Rule-based,5000171,7,3
+Rule-based,5000171,8,2
+Rule-based,5000171,9,2
+Rule-based,5000171,10,2
+Rule-based,5000171,11,1
+Rule-based,5000171,12,1
+Rule-based,5000172,1,3
+Rule-based,5000172,2,3
+Rule-based,5000172,3,3
+Rule-based,5000172,4,3
+Rule-based,5000172,5,3
+Rule-based,5000173,1,3
+Rule-based,5000173,2,3
+Rule-based,5000173,3,3
+Rule-based,5000173,4,3
+Rule-based,5000173,5,3
+Rule-based,5000173,6,3
+Rule-based,5000173,7,2
+Rule-based,5000173,8,2
+Rule-based,5000173,9,1
+Rule-based,5000173,10,1
+Rule-based,5000174,1,3
+Rule-based,5000174,2,3
+Rule-based,5000174,3,3
+Rule-based,5000174,4,3
+Rule-based,5000174,5,3
+Rule-based,5000174,6,1
+Rule-based,5000175,1,3
+Rule-based,5000175,2,3
+Rule-based,5000175,3,3
+Rule-based,5000175,4,3
+Rule-based,5000175,5,3
+Rule-based,5000175,6,3
+Rule-based,5000175,7,2
+Rule-based,5000175,8,1
+Rule-based,5000175,9,1
+Rule-based,5000176,1,3
+Rule-based,5000176,2,3
+Rule-based,5000176,3,3
+Rule-based,5000176,4,3
+Rule-based,5000176,5,3
+Rule-based,5000176,6,3
+Rule-based,5000176,7,1
+Rule-based,5000177,1,3
+Rule-based,5000177,2,3
+Rule-based,5000177,3,3
+Rule-based,5000177,4,3
+Rule-based,5000177,5,3
+Rule-based,5000177,6,3
+Rule-based,5000177,7,1
+Rule-based,5000177,8,1
+Rule-based,5000178,1,3
+Rule-based,5000178,2,3
+Rule-based,5000178,3,3
+Rule-based,5000178,4,3
+Rule-based,5000178,5,3
+Rule-based,5000178,6,1
+Rule-based,5000179,1,3
+Rule-based,5000179,2,3
+Rule-based,5000179,3,3
+Rule-based,5000179,4,3
+Rule-based,5000179,5,3
+Rule-based,5000179,6,1
+Rule-based,5000180,1,3
+Rule-based,5000180,2,3
+Rule-based,5000180,3,3
+Rule-based,5000180,4,3
+Rule-based,5000180,5,3
+Rule-based,5000180,6,3
+Rule-based,5000180,7,2
+Rule-based,5000180,8,2
+Rule-based,5000180,9,1
+Rule-based,5000181,1,3
+Rule-based,5000181,2,3
+Rule-based,5000181,3,3
+Rule-based,5000181,4,3
+Rule-based,5000181,5,3
+Rule-based,5000181,6,3
+Rule-based,5000181,7,2
+Rule-based,5000181,8,1
+Rule-based,5000182,1,3
+Rule-based,5000182,2,3
+Rule-based,5000182,3,3
+Rule-based,5000182,4,3
+Rule-based,5000182,5,3
+Rule-based,5000182,6,2
+Rule-based,5000182,7,2
+Rule-based,5000183,1,3
+Rule-based,5000183,2,3
+Rule-based,5000183,3,3
+Rule-based,5000183,4,3
+Rule-based,5000183,5,3
+Rule-based,5000183,6,2
+Rule-based,5000183,7,2
+Rule-based,5000183,8,1
+Rule-based,5000184,1,3
+Rule-based,5000184,2,3
+Rule-based,5000184,3,3
+Rule-based,5000184,4,3
+Rule-based,5000184,5,3
+Rule-based,5000184,6,1
+Rule-based,5000185,1,3
+Rule-based,5000185,2,3
+Rule-based,5000185,3,3
+Rule-based,5000185,4,3
+Rule-based,5000185,5,3
+Rule-based,5000186,1,3
+Rule-based,5000186,2,3
+Rule-based,5000186,3,3
+Rule-based,5000186,4,3
+Rule-based,5000186,5,3
+Rule-based,5000187,1,3
+Rule-based,5000187,2,3
+Rule-based,5000187,3,3
+Rule-based,5000187,4,3
+Rule-based,5000187,5,3
+Rule-based,5000187,6,2
+Rule-based,5000187,7,2
+Rule-based,5000187,8,1
+Rule-based,5000187,9,1
+Rule-based,5000188,1,3
+Rule-based,5000188,2,3
+Rule-based,5000188,3,3
+Rule-based,5000188,4,3
+Rule-based,5000188,5,3
+Rule-based,5000189,1,3
+Rule-based,5000189,2,3
+Rule-based,5000189,3,3
+Rule-based,5000189,4,3
+Rule-based,5000189,5,3
+Rule-based,5000189,6,2
+Rule-based,5000189,7,1
+Rule-based,5000189,8,1
+Rule-based,5000189,9,1
+Rule-based,5000189,10,1
+Rule-based,5000190,1,3
+Rule-based,5000190,2,3
+Rule-based,5000190,3,3
+Rule-based,5000190,4,3
+Rule-based,5000190,5,3
+Rule-based,5000190,6,2
+Rule-based,5000190,7,1
+Rule-based,5000190,8,1
+Rule-based,5000191,1,3
+Rule-based,5000191,2,3
+Rule-based,5000191,3,3
+Rule-based,5000191,4,3
+Rule-based,5000191,5,3
+Rule-based,5000191,6,3
+Rule-based,5000192,1,3
+Rule-based,5000192,2,3
+Rule-based,5000192,3,3
+Rule-based,5000192,4,3
+Rule-based,5000192,5,3
+Rule-based,5000192,6,1
+Rule-based,5000193,1,3
+Rule-based,5000193,2,3
+Rule-based,5000193,3,3
+Rule-based,5000193,4,3
+Rule-based,5000193,5,3
+Rule-based,5000193,6,3
+Rule-based,5000193,7,3
+Rule-based,5000194,1,3
+Rule-based,5000194,2,3
+Rule-based,5000194,3,3
+Rule-based,5000194,4,3
+Rule-based,5000194,5,3
+Rule-based,5000194,6,2
+Rule-based,5000194,7,1
+Rule-based,5000195,1,3
+Rule-based,5000195,2,3
+Rule-based,5000195,3,3
+Rule-based,5000195,4,3
+Rule-based,5000195,5,3
+Rule-based,5000195,6,2
+Rule-based,5000195,7,2
+Rule-based,5000195,8,2
+Rule-based,5000196,1,3
+Rule-based,5000196,2,3
+Rule-based,5000196,3,3
+Rule-based,5000196,4,3
+Rule-based,5000196,5,3
+Rule-based,5000196,6,1
+Rule-based,5000196,7,1
+Rule-based,5000197,1,3
+Rule-based,5000197,2,3
+Rule-based,5000197,3,3
+Rule-based,5000197,4,3
+Rule-based,5000197,5,3
+Rule-based,5000197,6,1
+Rule-based,5000197,7,1
+Rule-based,5000197,8,1
+Rule-based,5000198,1,3
+Rule-based,5000198,2,3
+Rule-based,5000198,3,3
+Rule-based,5000198,4,3
+Rule-based,5000198,5,3
+Rule-based,5000199,1,3
+Rule-based,5000199,2,3
+Rule-based,5000199,3,3
+Rule-based,5000199,4,3
+Rule-based,5000199,5,3
+DQN V1,5000000,1,3
+DQN V1,5000000,2,3
+DQN V1,5000000,3,3
+DQN V1,5000000,4,3
+DQN V1,5000000,5,3
+DQN V1,5000000,6,3
+DQN V1,5000000,7,3
+DQN V1,5000000,8,3
+DQN V1,5000000,9,3
+DQN V1,5000000,10,3
+DQN V1,5000000,11,3
+DQN V1,5000000,12,3
+DQN V1,5000000,13,2
+DQN V1,5000001,1,3
+DQN V1,5000001,2,3
+DQN V1,5000001,3,2
+DQN V1,5000001,4,2
+DQN V1,5000001,5,2
+DQN V1,5000001,6,2
+DQN V1,5000001,7,2
+DQN V1,5000001,8,2
+DQN V1,5000001,9,2
+DQN V1,5000001,10,2
+DQN V1,5000001,11,2
+DQN V1,5000001,12,2
+DQN V1,5000001,13,1
+DQN V1,5000002,1,3
+DQN V1,5000002,2,3
+DQN V1,5000002,3,3
+DQN V1,5000002,4,3
+DQN V1,5000002,5,3
+DQN V1,5000002,6,3
+DQN V1,5000002,7,3
+DQN V1,5000002,8,3
+DQN V1,5000002,9,3
+DQN V1,5000002,10,3
+DQN V1,5000002,11,2
+DQN V1,5000002,12,2
+DQN V1,5000002,13,2
+DQN V1,5000003,1,3
+DQN V1,5000003,2,3
+DQN V1,5000003,3,3
+DQN V1,5000003,4,2
+DQN V1,5000003,5,2
+DQN V1,5000003,6,2
+DQN V1,5000003,7,2
+DQN V1,5000003,8,2
+DQN V1,5000003,9,1
+DQN V1,5000003,10,1
+DQN V1,5000003,11,1
+DQN V1,5000004,1,3
+DQN V1,5000004,2,3
+DQN V1,5000004,3,3
+DQN V1,5000004,4,3
+DQN V1,5000004,5,3
+DQN V1,5000004,6,3
+DQN V1,5000004,7,3
+DQN V1,5000004,8,3
+DQN V1,5000004,9,3
+DQN V1,5000004,10,2
+DQN V1,5000004,11,2
+DQN V1,5000004,12,2
+DQN V1,5000004,13,2
+DQN V1,5000005,1,3
+DQN V1,5000005,2,3
+DQN V1,5000005,3,3
+DQN V1,5000005,4,2
+DQN V1,5000005,5,2
+DQN V1,5000005,6,2
+DQN V1,5000006,1,3
+DQN V1,5000006,2,3
+DQN V1,5000006,3,2
+DQN V1,5000006,4,2
+DQN V1,5000006,5,2
+DQN V1,5000006,6,2
+DQN V1,5000006,7,2
+DQN V1,5000006,8,1
+DQN V1,5000006,9,1
+DQN V1,5000006,10,1
+DQN V1,5000006,11,1
+DQN V1,5000007,1,3
+DQN V1,5000007,2,3
+DQN V1,5000007,3,3
+DQN V1,5000007,4,3
+DQN V1,5000007,5,2
+DQN V1,5000007,6,2
+DQN V1,5000007,7,2
+DQN V1,5000007,8,2
+DQN V1,5000007,9,2
+DQN V1,5000007,10,2
+DQN V1,5000007,11,2
+DQN V1,5000008,1,3
+DQN V1,5000008,2,3
+DQN V1,5000008,3,3
+DQN V1,5000008,4,3
+DQN V1,5000008,5,2
+DQN V1,5000008,6,2
+DQN V1,5000008,7,2
+DQN V1,5000008,8,2
+DQN V1,5000008,9,2
+DQN V1,5000008,10,2
+DQN V1,5000008,11,2
+DQN V1,5000008,12,2
+DQN V1,5000008,13,2
+DQN V1,5000009,1,3
+DQN V1,5000009,2,3
+DQN V1,5000009,3,3
+DQN V1,5000009,4,2
+DQN V1,5000009,5,1
+DQN V1,5000010,1,3
+DQN V1,5000010,2,3
+DQN V1,5000010,3,3
+DQN V1,5000010,4,3
+DQN V1,5000010,5,3
+DQN V1,5000010,6,3
+DQN V1,5000010,7,2
+DQN V1,5000010,8,2
+DQN V1,5000010,9,1
+DQN V1,5000010,10,1
+DQN V1,5000010,11,1
+DQN V1,5000011,1,3
+DQN V1,5000011,2,3
+DQN V1,5000012,1,3
+DQN V1,5000012,2,3
+DQN V1,5000012,3,3
+DQN V1,5000012,4,3
+DQN V1,5000012,5,1
+DQN V1,5000012,6,1
+DQN V1,5000012,7,1
+DQN V1,5000013,1,3
+DQN V1,5000013,2,3
+DQN V1,5000013,3,2
+DQN V1,5000013,4,2
+DQN V1,5000013,5,2
+DQN V1,5000013,6,2
+DQN V1,5000013,7,2
+DQN V1,5000014,1,3
+DQN V1,5000014,2,3
+DQN V1,5000014,3,3
+DQN V1,5000014,4,3
+DQN V1,5000014,5,3
+DQN V1,5000014,6,2
+DQN V1,5000014,7,2
+DQN V1,5000014,8,2
+DQN V1,5000014,9,1
+DQN V1,5000014,10,1
+DQN V1,5000015,1,3
+DQN V1,5000015,2,3
+DQN V1,5000015,3,3
+DQN V1,5000015,4,3
+DQN V1,5000015,5,3
+DQN V1,5000015,6,3
+DQN V1,5000015,7,3
+DQN V1,5000015,8,3
+DQN V1,5000015,9,3
+DQN V1,5000015,10,2
+DQN V1,5000015,11,1
+DQN V1,5000015,12,1
+DQN V1,5000016,1,3
+DQN V1,5000016,2,3
+DQN V1,5000016,3,2
+DQN V1,5000016,4,2
+DQN V1,5000016,5,2
+DQN V1,5000016,6,2
+DQN V1,5000016,7,2
+DQN V1,5000016,8,1
+DQN V1,5000016,9,1
+DQN V1,5000016,10,1
+DQN V1,5000016,11,1
+DQN V1,5000017,1,3
+DQN V1,5000017,2,3
+DQN V1,5000017,3,3
+DQN V1,5000017,4,3
+DQN V1,5000017,5,2
+DQN V1,5000017,6,1
+DQN V1,5000017,7,1
+DQN V1,5000017,8,1
+DQN V1,5000017,9,1
+DQN V1,5000017,10,1
+DQN V1,5000017,11,1
+DQN V1,5000017,12,1
+DQN V1,5000018,1,3
+DQN V1,5000018,2,3
+DQN V1,5000018,3,1
+DQN V1,5000018,4,1
+DQN V1,5000019,1,3
+DQN V1,5000019,2,3
+DQN V1,5000019,3,3
+DQN V1,5000019,4,2
+DQN V1,5000019,5,2
+DQN V1,5000019,6,2
+DQN V1,5000019,7,2
+DQN V1,5000019,8,2
+DQN V1,5000019,9,2
+DQN V1,5000019,10,1
+DQN V1,5000019,11,1
+DQN V1,5000020,1,3
+DQN V1,5000020,2,3
+DQN V1,5000020,3,3
+DQN V1,5000020,4,2
+DQN V1,5000020,5,1
+DQN V1,5000021,1,3
+DQN V1,5000021,2,3
+DQN V1,5000021,3,3
+DQN V1,5000021,4,2
+DQN V1,5000021,5,2
+DQN V1,5000021,6,1
+DQN V1,5000021,7,1
+DQN V1,5000021,8,1
+DQN V1,5000021,9,1
+DQN V1,5000022,1,3
+DQN V1,5000022,2,3
+DQN V1,5000022,3,2
+DQN V1,5000022,4,2
+DQN V1,5000023,1,3
+DQN V1,5000023,2,3
+DQN V1,5000023,3,3
+DQN V1,5000023,4,2
+DQN V1,5000024,1,3
+DQN V1,5000024,2,3
+DQN V1,5000024,3,3
+DQN V1,5000024,4,2
+DQN V1,5000024,5,2
+DQN V1,5000024,6,2
+DQN V1,5000024,7,2
+DQN V1,5000024,8,2
+DQN V1,5000024,9,2
+DQN V1,5000024,10,2
+DQN V1,5000024,11,2
+DQN V1,5000025,1,3
+DQN V1,5000025,2,3
+DQN V1,5000025,3,2
+DQN V1,5000025,4,2
+DQN V1,5000025,5,2
+DQN V1,5000025,6,1
+DQN V1,5000026,1,3
+DQN V1,5000026,2,3
+DQN V1,5000026,3,2
+DQN V1,5000026,4,2
+DQN V1,5000026,5,2
+DQN V1,5000026,6,2
+DQN V1,5000026,7,2
+DQN V1,5000026,8,2
+DQN V1,5000026,9,2
+DQN V1,5000027,1,3
+DQN V1,5000027,2,3
+DQN V1,5000027,3,3
+DQN V1,5000027,4,3
+DQN V1,5000027,5,3
+DQN V1,5000027,6,3
+DQN V1,5000027,7,3
+DQN V1,5000027,8,3
+DQN V1,5000027,9,1
+DQN V1,5000027,10,1
+DQN V1,5000027,11,1
+DQN V1,5000028,1,3
+DQN V1,5000028,2,3
+DQN V1,5000028,3,2
+DQN V1,5000028,4,2
+DQN V1,5000028,5,2
+DQN V1,5000028,6,2
+DQN V1,5000028,7,1
+DQN V1,5000028,8,1
+DQN V1,5000028,9,1
+DQN V1,5000028,10,1
+DQN V1,5000028,11,1
+DQN V1,5000029,1,3
+DQN V1,5000029,2,3
+DQN V1,5000029,3,2
+DQN V1,5000029,4,2
+DQN V1,5000029,5,2
+DQN V1,5000029,6,2
+DQN V1,5000029,7,1
+DQN V1,5000029,8,1
+DQN V1,5000029,9,1
+DQN V1,5000029,10,1
+DQN V1,5000029,11,1
+DQN V1,5000029,12,1
+DQN V1,5000029,13,1
+DQN V1,5000030,1,3
+DQN V1,5000030,2,3
+DQN V1,5000030,3,2
+DQN V1,5000030,4,2
+DQN V1,5000030,5,1
+DQN V1,5000030,6,1
+DQN V1,5000030,7,1
+DQN V1,5000030,8,1
+DQN V1,5000030,9,1
+DQN V1,5000030,10,1
+DQN V1,5000030,11,1
+DQN V1,5000030,12,1
+DQN V1,5000031,1,3
+DQN V1,5000031,2,3
+DQN V1,5000031,3,3
+DQN V1,5000031,4,3
+DQN V1,5000031,5,3
+DQN V1,5000031,6,3
+DQN V1,5000031,7,3
+DQN V1,5000031,8,3
+DQN V1,5000031,9,2
+DQN V1,5000032,1,3
+DQN V1,5000032,2,3
+DQN V1,5000032,3,1
+DQN V1,5000033,1,3
+DQN V1,5000033,2,3
+DQN V1,5000033,3,3
+DQN V1,5000033,4,3
+DQN V1,5000033,5,3
+DQN V1,5000033,6,3
+DQN V1,5000033,7,2
+DQN V1,5000033,8,2
+DQN V1,5000033,9,2
+DQN V1,5000033,10,1
+DQN V1,5000033,11,1
+DQN V1,5000033,12,1
+DQN V1,5000034,1,3
+DQN V1,5000034,2,3
+DQN V1,5000034,3,3
+DQN V1,5000034,4,3
+DQN V1,5000034,5,3
+DQN V1,5000034,6,3
+DQN V1,5000034,7,3
+DQN V1,5000034,8,3
+DQN V1,5000034,9,3
+DQN V1,5000034,10,3
+DQN V1,5000034,11,3
+DQN V1,5000034,12,3
+DQN V1,5000034,13,1
+DQN V1,5000034,14,1
+DQN V1,5000035,1,3
+DQN V1,5000035,2,3
+DQN V1,5000035,3,3
+DQN V1,5000035,4,3
+DQN V1,5000035,5,3
+DQN V1,5000035,6,3
+DQN V1,5000035,7,2
+DQN V1,5000035,8,2
+DQN V1,5000035,9,2
+DQN V1,5000035,10,2
+DQN V1,5000035,11,2
+DQN V1,5000035,12,2
+DQN V1,5000035,13,1
+DQN V1,5000036,1,3
+DQN V1,5000036,2,3
+DQN V1,5000036,3,3
+DQN V1,5000036,4,3
+DQN V1,5000036,5,3
+DQN V1,5000036,6,3
+DQN V1,5000036,7,3
+DQN V1,5000036,8,3
+DQN V1,5000036,9,3
+DQN V1,5000036,10,3
+DQN V1,5000036,11,3
+DQN V1,5000036,12,1
+DQN V1,5000036,13,1
+DQN V1,5000036,14,1
+DQN V1,5000036,15,1
+DQN V1,5000037,1,3
+DQN V1,5000037,2,3
+DQN V1,5000037,3,3
+DQN V1,5000037,4,2
+DQN V1,5000037,5,2
+DQN V1,5000037,6,2
+DQN V1,5000037,7,2
+DQN V1,5000037,8,2
+DQN V1,5000037,9,2
+DQN V1,5000037,10,2
+DQN V1,5000038,1,3
+DQN V1,5000038,2,3
+DQN V1,5000038,3,3
+DQN V1,5000038,4,2
+DQN V1,5000038,5,2
+DQN V1,5000038,6,1
+DQN V1,5000038,7,1
+DQN V1,5000038,8,1
+DQN V1,5000038,9,1
+DQN V1,5000039,1,3
+DQN V1,5000039,2,3
+DQN V1,5000039,3,3
+DQN V1,5000039,4,1
+DQN V1,5000039,5,1
+DQN V1,5000039,6,1
+DQN V1,5000040,1,3
+DQN V1,5000040,2,3
+DQN V1,5000040,3,3
+DQN V1,5000040,4,2
+DQN V1,5000040,5,1
+DQN V1,5000041,1,3
+DQN V1,5000041,2,3
+DQN V1,5000041,3,3
+DQN V1,5000041,4,2
+DQN V1,5000041,5,2
+DQN V1,5000041,6,1
+DQN V1,5000041,7,1
+DQN V1,5000042,1,3
+DQN V1,5000042,2,3
+DQN V1,5000042,3,3
+DQN V1,5000042,4,3
+DQN V1,5000042,5,3
+DQN V1,5000042,6,3
+DQN V1,5000042,7,3
+DQN V1,5000042,8,3
+DQN V1,5000042,9,3
+DQN V1,5000042,10,2
+DQN V1,5000042,11,2
+DQN V1,5000042,12,1
+DQN V1,5000043,1,3
+DQN V1,5000043,2,3
+DQN V1,5000043,3,2
+DQN V1,5000043,4,2
+DQN V1,5000043,5,2
+DQN V1,5000043,6,1
+DQN V1,5000043,7,1
+DQN V1,5000044,1,3
+DQN V1,5000044,2,3
+DQN V1,5000044,3,3
+DQN V1,5000044,4,3
+DQN V1,5000044,5,3
+DQN V1,5000044,6,3
+DQN V1,5000044,7,3
+DQN V1,5000044,8,3
+DQN V1,5000044,9,3
+DQN V1,5000044,10,3
+DQN V1,5000044,11,2
+DQN V1,5000044,12,2
+DQN V1,5000045,1,3
+DQN V1,5000045,2,3
+DQN V1,5000045,3,3
+DQN V1,5000045,4,3
+DQN V1,5000045,5,3
+DQN V1,5000045,6,3
+DQN V1,5000045,7,3
+DQN V1,5000045,8,3
+DQN V1,5000045,9,3
+DQN V1,5000045,10,3
+DQN V1,5000045,11,3
+DQN V1,5000045,12,3
+DQN V1,5000045,13,3
+DQN V1,5000046,1,3
+DQN V1,5000046,2,3
+DQN V1,5000046,3,2
+DQN V1,5000046,4,1
+DQN V1,5000046,5,1
+DQN V1,5000046,6,1
+DQN V1,5000047,1,3
+DQN V1,5000047,2,3
+DQN V1,5000047,3,3
+DQN V1,5000047,4,3
+DQN V1,5000047,5,2
+DQN V1,5000047,6,2
+DQN V1,5000047,7,2
+DQN V1,5000047,8,2
+DQN V1,5000047,9,2
+DQN V1,5000047,10,2
+DQN V1,5000047,11,1
+DQN V1,5000047,12,1
+DQN V1,5000048,1,3
+DQN V1,5000048,2,3
+DQN V1,5000048,3,3
+DQN V1,5000048,4,2
+DQN V1,5000048,5,1
+DQN V1,5000049,1,3
+DQN V1,5000049,2,3
+DQN V1,5000049,3,3
+DQN V1,5000049,4,3
+DQN V1,5000049,5,3
+DQN V1,5000049,6,2
+DQN V1,5000049,7,2
+DQN V1,5000049,8,2
+DQN V1,5000049,9,2
+DQN V1,5000049,10,2
+DQN V1,5000049,11,2
+DQN V1,5000049,12,2
+DQN V1,5000049,13,2
+DQN V1,5000050,1,3
+DQN V1,5000050,2,3
+DQN V1,5000050,3,2
+DQN V1,5000050,4,1
+DQN V1,5000050,5,1
+DQN V1,5000051,1,3
+DQN V1,5000051,2,3
+DQN V1,5000051,3,3
+DQN V1,5000051,4,2
+DQN V1,5000051,5,2
+DQN V1,5000051,6,2
+DQN V1,5000051,7,2
+DQN V1,5000051,8,1
+DQN V1,5000051,9,1
+DQN V1,5000051,10,1
+DQN V1,5000052,1,3
+DQN V1,5000052,2,3
+DQN V1,5000052,3,2
+DQN V1,5000052,4,2
+DQN V1,5000052,5,2
+DQN V1,5000052,6,2
+DQN V1,5000052,7,2
+DQN V1,5000052,8,2
+DQN V1,5000052,9,2
+DQN V1,5000052,10,2
+DQN V1,5000052,11,1
+DQN V1,5000052,12,1
+DQN V1,5000052,13,1
+DQN V1,5000053,1,3
+DQN V1,5000053,2,3
+DQN V1,5000053,3,3
+DQN V1,5000053,4,2
+DQN V1,5000053,5,1
+DQN V1,5000054,1,3
+DQN V1,5000054,2,3
+DQN V1,5000054,3,3
+DQN V1,5000054,4,3
+DQN V1,5000054,5,3
+DQN V1,5000054,6,3
+DQN V1,5000054,7,3
+DQN V1,5000054,8,3
+DQN V1,5000054,9,2
+DQN V1,5000054,10,2
+DQN V1,5000054,11,2
+DQN V1,5000054,12,2
+DQN V1,5000054,13,2
+DQN V1,5000054,14,2
+DQN V1,5000055,1,3
+DQN V1,5000055,2,3
+DQN V1,5000055,3,3
+DQN V1,5000055,4,3
+DQN V1,5000055,5,3
+DQN V1,5000055,6,2
+DQN V1,5000055,7,2
+DQN V1,5000055,8,1
+DQN V1,5000056,1,3
+DQN V1,5000056,2,3
+DQN V1,5000056,3,2
+DQN V1,5000056,4,2
+DQN V1,5000056,5,2
+DQN V1,5000056,6,1
+DQN V1,5000056,7,1
+DQN V1,5000056,8,1
+DQN V1,5000056,9,1
+DQN V1,5000056,10,1
+DQN V1,5000057,1,3
+DQN V1,5000057,2,3
+DQN V1,5000057,3,3
+DQN V1,5000057,4,3
+DQN V1,5000057,5,3
+DQN V1,5000057,6,2
+DQN V1,5000057,7,2
+DQN V1,5000057,8,1
+DQN V1,5000057,9,1
+DQN V1,5000057,10,1
+DQN V1,5000057,11,1
+DQN V1,5000058,1,3
+DQN V1,5000058,2,3
+DQN V1,5000058,3,3
+DQN V1,5000058,4,3
+DQN V1,5000058,5,2
+DQN V1,5000058,6,2
+DQN V1,5000058,7,2
+DQN V1,5000058,8,2
+DQN V1,5000058,9,2
+DQN V1,5000058,10,2
+DQN V1,5000059,1,3
+DQN V1,5000059,2,3
+DQN V1,5000059,3,3
+DQN V1,5000059,4,3
+DQN V1,5000059,5,3
+DQN V1,5000059,6,3
+DQN V1,5000059,7,3
+DQN V1,5000059,8,3
+DQN V1,5000059,9,3
+DQN V1,5000060,1,3
+DQN V1,5000060,2,3
+DQN V1,5000060,3,3
+DQN V1,5000060,4,3
+DQN V1,5000060,5,2
+DQN V1,5000060,6,2
+DQN V1,5000060,7,1
+DQN V1,5000060,8,1
+DQN V1,5000061,1,3
+DQN V1,5000061,2,3
+DQN V1,5000061,3,3
+DQN V1,5000061,4,3
+DQN V1,5000061,5,3
+DQN V1,5000061,6,3
+DQN V1,5000061,7,3
+DQN V1,5000061,8,3
+DQN V1,5000061,9,3
+DQN V1,5000061,10,3
+DQN V1,5000061,11,1
+DQN V1,5000061,12,1
+DQN V1,5000062,1,3
+DQN V1,5000062,2,3
+DQN V1,5000062,3,3
+DQN V1,5000062,4,3
+DQN V1,5000062,5,2
+DQN V1,5000062,6,1
+DQN V1,5000062,7,1
+DQN V1,5000062,8,1
+DQN V1,5000062,9,1
+DQN V1,5000062,10,1
+DQN V1,5000062,11,1
+DQN V1,5000063,1,3
+DQN V1,5000063,2,3
+DQN V1,5000063,3,3
+DQN V1,5000063,4,3
+DQN V1,5000063,5,3
+DQN V1,5000063,6,2
+DQN V1,5000063,7,2
+DQN V1,5000063,8,2
+DQN V1,5000063,9,2
+DQN V1,5000063,10,2
+DQN V1,5000063,11,2
+DQN V1,5000063,12,1
+DQN V1,5000064,1,3
+DQN V1,5000064,2,3
+DQN V1,5000064,3,3
+DQN V1,5000064,4,2
+DQN V1,5000064,5,2
+DQN V1,5000064,6,2
+DQN V1,5000064,7,2
+DQN V1,5000064,8,2
+DQN V1,5000064,9,2
+DQN V1,5000064,10,2
+DQN V1,5000065,1,3
+DQN V1,5000065,2,3
+DQN V1,5000065,3,2
+DQN V1,5000065,4,2
+DQN V1,5000065,5,1
+DQN V1,5000066,1,3
+DQN V1,5000066,2,3
+DQN V1,5000066,3,3
+DQN V1,5000066,4,3
+DQN V1,5000066,5,2
+DQN V1,5000066,6,2
+DQN V1,5000066,7,2
+DQN V1,5000066,8,2
+DQN V1,5000066,9,1
+DQN V1,5000066,10,1
+DQN V1,5000066,11,1
+DQN V1,5000067,1,3
+DQN V1,5000067,2,3
+DQN V1,5000067,3,3
+DQN V1,5000067,4,2
+DQN V1,5000067,5,2
+DQN V1,5000067,6,2
+DQN V1,5000067,7,1
+DQN V1,5000067,8,1
+DQN V1,5000067,9,1
+DQN V1,5000067,10,1
+DQN V1,5000067,11,1
+DQN V1,5000068,1,3
+DQN V1,5000068,2,3
+DQN V1,5000068,3,3
+DQN V1,5000068,4,2
+DQN V1,5000068,5,2
+DQN V1,5000068,6,2
+DQN V1,5000068,7,2
+DQN V1,5000068,8,2
+DQN V1,5000068,9,1
+DQN V1,5000068,10,1
+DQN V1,5000068,11,1
+DQN V1,5000068,12,1
+DQN V1,5000069,1,3
+DQN V1,5000069,2,3
+DQN V1,5000069,3,3
+DQN V1,5000069,4,3
+DQN V1,5000069,5,3
+DQN V1,5000069,6,3
+DQN V1,5000069,7,3
+DQN V1,5000069,8,3
+DQN V1,5000069,9,3
+DQN V1,5000069,10,3
+DQN V1,5000069,11,3
+DQN V1,5000069,12,1
+DQN V1,5000069,13,1
+DQN V1,5000069,14,1
+DQN V1,5000069,15,1
+DQN V1,5000069,16,1
+DQN V1,5000070,1,3
+DQN V1,5000070,2,3
+DQN V1,5000070,3,3
+DQN V1,5000070,4,1
+DQN V1,5000070,5,1
+DQN V1,5000071,1,3
+DQN V1,5000071,2,3
+DQN V1,5000071,3,3
+DQN V1,5000071,4,3
+DQN V1,5000071,5,2
+DQN V1,5000071,6,2
+DQN V1,5000071,7,2
+DQN V1,5000071,8,2
+DQN V1,5000071,9,2
+DQN V1,5000071,10,2
+DQN V1,5000071,11,2
+DQN V1,5000071,12,2
+DQN V1,5000072,1,3
+DQN V1,5000072,2,3
+DQN V1,5000072,3,3
+DQN V1,5000072,4,2
+DQN V1,5000072,5,2
+DQN V1,5000072,6,2
+DQN V1,5000072,7,2
+DQN V1,5000072,8,2
+DQN V1,5000072,9,2
+DQN V1,5000072,10,1
+DQN V1,5000072,11,1
+DQN V1,5000072,12,1
+DQN V1,5000073,1,3
+DQN V1,5000073,2,3
+DQN V1,5000073,3,3
+DQN V1,5000073,4,2
+DQN V1,5000073,5,2
+DQN V1,5000073,6,2
+DQN V1,5000073,7,2
+DQN V1,5000073,8,2
+DQN V1,5000073,9,2
+DQN V1,5000073,10,2
+DQN V1,5000073,11,2
+DQN V1,5000073,12,1
+DQN V1,5000073,13,1
+DQN V1,5000074,1,3
+DQN V1,5000074,2,3
+DQN V1,5000074,3,3
+DQN V1,5000074,4,2
+DQN V1,5000074,5,2
+DQN V1,5000074,6,2
+DQN V1,5000074,7,2
+DQN V1,5000074,8,1
+DQN V1,5000074,9,1
+DQN V1,5000074,10,1
+DQN V1,5000075,1,3
+DQN V1,5000075,2,3
+DQN V1,5000075,3,3
+DQN V1,5000075,4,3
+DQN V1,5000075,5,3
+DQN V1,5000075,6,3
+DQN V1,5000075,7,3
+DQN V1,5000075,8,3
+DQN V1,5000075,9,2
+DQN V1,5000075,10,2
+DQN V1,5000075,11,2
+DQN V1,5000075,12,2
+DQN V1,5000075,13,2
+DQN V1,5000076,1,3
+DQN V1,5000076,2,3
+DQN V1,5000076,3,3
+DQN V1,5000076,4,2
+DQN V1,5000076,5,2
+DQN V1,5000076,6,2
+DQN V1,5000076,7,2
+DQN V1,5000076,8,2
+DQN V1,5000076,9,1
+DQN V1,5000076,10,1
+DQN V1,5000076,11,1
+DQN V1,5000076,12,1
+DQN V1,5000076,13,1
+DQN V1,5000076,14,1
+DQN V1,5000077,1,3
+DQN V1,5000077,2,3
+DQN V1,5000077,3,3
+DQN V1,5000077,4,3
+DQN V1,5000077,5,3
+DQN V1,5000077,6,3
+DQN V1,5000077,7,1
+DQN V1,5000077,8,1
+DQN V1,5000077,9,1
+DQN V1,5000078,1,3
+DQN V1,5000078,2,3
+DQN V1,5000078,3,3
+DQN V1,5000078,4,3
+DQN V1,5000078,5,3
+DQN V1,5000078,6,2
+DQN V1,5000078,7,1
+DQN V1,5000079,1,3
+DQN V1,5000079,2,3
+DQN V1,5000079,3,3
+DQN V1,5000079,4,3
+DQN V1,5000079,5,2
+DQN V1,5000079,6,2
+DQN V1,5000079,7,2
+DQN V1,5000079,8,2
+DQN V1,5000079,9,2
+DQN V1,5000079,10,2
+DQN V1,5000079,11,2
+DQN V1,5000079,12,2
+DQN V1,5000079,13,1
+DQN V1,5000079,14,1
+DQN V1,5000080,1,3
+DQN V1,5000080,2,3
+DQN V1,5000080,3,1
+DQN V1,5000080,4,1
+DQN V1,5000080,5,1
+DQN V1,5000080,6,1
+DQN V1,5000080,7,1
+DQN V1,5000080,8,1
+DQN V1,5000081,1,3
+DQN V1,5000081,2,3
+DQN V1,5000081,3,3
+DQN V1,5000081,4,3
+DQN V1,5000081,5,3
+DQN V1,5000081,6,2
+DQN V1,5000081,7,1
+DQN V1,5000081,8,1
+DQN V1,5000081,9,1
+DQN V1,5000082,1,3
+DQN V1,5000082,2,3
+DQN V1,5000082,3,3
+DQN V1,5000082,4,2
+DQN V1,5000082,5,2
+DQN V1,5000082,6,1
+DQN V1,5000082,7,1
+DQN V1,5000082,8,1
+DQN V1,5000082,9,1
+DQN V1,5000082,10,1
+DQN V1,5000083,1,3
+DQN V1,5000083,2,2
+DQN V1,5000083,3,1
+DQN V1,5000083,4,1
+DQN V1,5000084,1,3
+DQN V1,5000084,2,3
+DQN V1,5000084,3,3
+DQN V1,5000084,4,2
+DQN V1,5000084,5,2
+DQN V1,5000084,6,2
+DQN V1,5000084,7,2
+DQN V1,5000084,8,2
+DQN V1,5000084,9,1
+DQN V1,5000084,10,1
+DQN V1,5000084,11,1
+DQN V1,5000085,1,3
+DQN V1,5000085,2,3
+DQN V1,5000085,3,3
+DQN V1,5000085,4,3
+DQN V1,5000085,5,3
+DQN V1,5000085,6,3
+DQN V1,5000085,7,3
+DQN V1,5000085,8,3
+DQN V1,5000085,9,2
+DQN V1,5000085,10,2
+DQN V1,5000085,11,2
+DQN V1,5000085,12,2
+DQN V1,5000086,1,3
+DQN V1,5000086,2,3
+DQN V1,5000086,3,3
+DQN V1,5000086,4,3
+DQN V1,5000086,5,2
+DQN V1,5000086,6,2
+DQN V1,5000086,7,2
+DQN V1,5000086,8,2
+DQN V1,5000086,9,2
+DQN V1,5000086,10,2
+DQN V1,5000086,11,2
+DQN V1,5000086,12,2
+DQN V1,5000086,13,1
+DQN V1,5000086,14,1
+DQN V1,5000086,15,1
+DQN V1,5000087,1,3
+DQN V1,5000087,2,3
+DQN V1,5000087,3,3
+DQN V1,5000087,4,3
+DQN V1,5000087,5,3
+DQN V1,5000087,6,3
+DQN V1,5000087,7,3
+DQN V1,5000087,8,3
+DQN V1,5000087,9,3
+DQN V1,5000087,10,3
+DQN V1,5000087,11,3
+DQN V1,5000087,12,3
+DQN V1,5000087,13,1
+DQN V1,5000088,1,3
+DQN V1,5000088,2,3
+DQN V1,5000088,3,3
+DQN V1,5000088,4,3
+DQN V1,5000088,5,3
+DQN V1,5000088,6,3
+DQN V1,5000088,7,3
+DQN V1,5000088,8,3
+DQN V1,5000088,9,3
+DQN V1,5000088,10,3
+DQN V1,5000088,11,3
+DQN V1,5000088,12,2
+DQN V1,5000088,13,1
+DQN V1,5000088,14,1
+DQN V1,5000089,1,3
+DQN V1,5000089,2,3
+DQN V1,5000089,3,2
+DQN V1,5000089,4,2
+DQN V1,5000089,5,2
+DQN V1,5000089,6,2
+DQN V1,5000089,7,2
+DQN V1,5000089,8,2
+DQN V1,5000089,9,2
+DQN V1,5000089,10,1
+DQN V1,5000089,11,1
+DQN V1,5000089,12,1
+DQN V1,5000090,1,3
+DQN V1,5000090,2,3
+DQN V1,5000090,3,2
+DQN V1,5000090,4,2
+DQN V1,5000090,5,2
+DQN V1,5000090,6,2
+DQN V1,5000091,1,3
+DQN V1,5000091,2,3
+DQN V1,5000091,3,2
+DQN V1,5000091,4,2
+DQN V1,5000091,5,1
+DQN V1,5000092,1,3
+DQN V1,5000092,2,3
+DQN V1,5000092,3,2
+DQN V1,5000092,4,2
+DQN V1,5000092,5,2
+DQN V1,5000092,6,2
+DQN V1,5000092,7,2
+DQN V1,5000092,8,1
+DQN V1,5000092,9,1
+DQN V1,5000092,10,1
+DQN V1,5000092,11,1
+DQN V1,5000092,12,1
+DQN V1,5000092,13,1
+DQN V1,5000092,14,1
+DQN V1,5000093,1,3
+DQN V1,5000093,2,3
+DQN V1,5000093,3,3
+DQN V1,5000093,4,2
+DQN V1,5000093,5,2
+DQN V1,5000093,6,2
+DQN V1,5000093,7,2
+DQN V1,5000093,8,2
+DQN V1,5000093,9,2
+DQN V1,5000093,10,2
+DQN V1,5000093,11,1
+DQN V1,5000093,12,1
+DQN V1,5000093,13,1
+DQN V1,5000094,1,3
+DQN V1,5000094,2,3
+DQN V1,5000094,3,3
+DQN V1,5000094,4,3
+DQN V1,5000094,5,2
+DQN V1,5000094,6,2
+DQN V1,5000094,7,2
+DQN V1,5000094,8,2
+DQN V1,5000094,9,2
+DQN V1,5000094,10,2
+DQN V1,5000094,11,2
+DQN V1,5000094,12,1
+DQN V1,5000094,13,1
+DQN V1,5000095,1,3
+DQN V1,5000095,2,3
+DQN V1,5000095,3,3
+DQN V1,5000095,4,3
+DQN V1,5000095,5,3
+DQN V1,5000095,6,3
+DQN V1,5000095,7,3
+DQN V1,5000095,8,3
+DQN V1,5000095,9,3
+DQN V1,5000095,10,3
+DQN V1,5000095,11,3
+DQN V1,5000095,12,3
+DQN V1,5000095,13,2
+DQN V1,5000095,14,1
+DQN V1,5000096,1,3
+DQN V1,5000096,2,3
+DQN V1,5000096,3,3
+DQN V1,5000096,4,3
+DQN V1,5000096,5,2
+DQN V1,5000096,6,2
+DQN V1,5000096,7,2
+DQN V1,5000096,8,2
+DQN V1,5000096,9,2
+DQN V1,5000096,10,2
+DQN V1,5000096,11,1
+DQN V1,5000096,12,1
+DQN V1,5000096,13,1
+DQN V1,5000097,1,3
+DQN V1,5000097,2,3
+DQN V1,5000097,3,3
+DQN V1,5000097,4,3
+DQN V1,5000097,5,2
+DQN V1,5000097,6,1
+DQN V1,5000098,1,3
+DQN V1,5000098,2,3
+DQN V1,5000098,3,3
+DQN V1,5000098,4,3
+DQN V1,5000098,5,2
+DQN V1,5000098,6,2
+DQN V1,5000098,7,2
+DQN V1,5000098,8,2
+DQN V1,5000098,9,2
+DQN V1,5000098,10,1
+DQN V1,5000098,11,1
+DQN V1,5000098,12,1
+DQN V1,5000099,1,3
+DQN V1,5000099,2,3
+DQN V1,5000099,3,3
+DQN V1,5000099,4,3
+DQN V1,5000099,5,3
+DQN V1,5000099,6,3
+DQN V1,5000099,7,3
+DQN V1,5000099,8,3
+DQN V1,5000099,9,2
+DQN V1,5000099,10,2
+DQN V1,5000099,11,2
+DQN V1,5000099,12,2
+DQN V1,5000099,13,2
+DQN V1,5000099,14,2
+DQN V1,5000100,1,3
+DQN V1,5000100,2,3
+DQN V1,5000100,3,2
+DQN V1,5000100,4,2
+DQN V1,5000100,5,2
+DQN V1,5000100,6,2
+DQN V1,5000100,7,2
+DQN V1,5000100,8,2
+DQN V1,5000100,9,2
+DQN V1,5000100,10,2
+DQN V1,5000100,11,2
+DQN V1,5000100,12,2
+DQN V1,5000100,13,2
+DQN V1,5000101,1,3
+DQN V1,5000101,2,3
+DQN V1,5000101,3,2
+DQN V1,5000101,4,2
+DQN V1,5000101,5,2
+DQN V1,5000101,6,1
+DQN V1,5000102,1,3
+DQN V1,5000102,2,3
+DQN V1,5000102,3,2
+DQN V1,5000102,4,1
+DQN V1,5000102,5,1
+DQN V1,5000103,1,3
+DQN V1,5000103,2,3
+DQN V1,5000103,3,3
+DQN V1,5000103,4,3
+DQN V1,5000103,5,2
+DQN V1,5000103,6,2
+DQN V1,5000103,7,1
+DQN V1,5000103,8,1
+DQN V1,5000103,9,1
+DQN V1,5000103,10,1
+DQN V1,5000103,11,1
+DQN V1,5000103,12,1
+DQN V1,5000104,1,3
+DQN V1,5000104,2,3
+DQN V1,5000104,3,2
+DQN V1,5000104,4,2
+DQN V1,5000105,1,3
+DQN V1,5000105,2,3
+DQN V1,5000105,3,3
+DQN V1,5000105,4,3
+DQN V1,5000105,5,3
+DQN V1,5000105,6,3
+DQN V1,5000105,7,2
+DQN V1,5000105,8,2
+DQN V1,5000105,9,2
+DQN V1,5000105,10,1
+DQN V1,5000106,1,3
+DQN V1,5000106,2,3
+DQN V1,5000106,3,3
+DQN V1,5000106,4,2
+DQN V1,5000106,5,2
+DQN V1,5000106,6,2
+DQN V1,5000106,7,1
+DQN V1,5000106,8,1
+DQN V1,5000107,1,3
+DQN V1,5000107,2,3
+DQN V1,5000107,3,3
+DQN V1,5000107,4,3
+DQN V1,5000107,5,3
+DQN V1,5000107,6,2
+DQN V1,5000107,7,2
+DQN V1,5000107,8,1
+DQN V1,5000108,1,3
+DQN V1,5000108,2,3
+DQN V1,5000108,3,3
+DQN V1,5000108,4,3
+DQN V1,5000108,5,3
+DQN V1,5000108,6,2
+DQN V1,5000108,7,2
+DQN V1,5000108,8,2
+DQN V1,5000108,9,2
+DQN V1,5000108,10,2
+DQN V1,5000108,11,2
+DQN V1,5000109,1,3
+DQN V1,5000109,2,3
+DQN V1,5000109,3,3
+DQN V1,5000109,4,2
+DQN V1,5000109,5,2
+DQN V1,5000109,6,1
+DQN V1,5000109,7,1
+DQN V1,5000109,8,1
+DQN V1,5000109,9,1
+DQN V1,5000109,10,1
+DQN V1,5000109,11,1
+DQN V1,5000110,1,3
+DQN V1,5000110,2,3
+DQN V1,5000110,3,3
+DQN V1,5000110,4,2
+DQN V1,5000110,5,2
+DQN V1,5000110,6,2
+DQN V1,5000110,7,1
+DQN V1,5000110,8,1
+DQN V1,5000110,9,1
+DQN V1,5000110,10,1
+DQN V1,5000110,11,1
+DQN V1,5000111,1,3
+DQN V1,5000111,2,3
+DQN V1,5000111,3,3
+DQN V1,5000111,4,3
+DQN V1,5000111,5,3
+DQN V1,5000111,6,3
+DQN V1,5000111,7,3
+DQN V1,5000111,8,3
+DQN V1,5000111,9,3
+DQN V1,5000111,10,3
+DQN V1,5000111,11,3
+DQN V1,5000111,12,3
+DQN V1,5000111,13,3
+DQN V1,5000111,14,1
+DQN V1,5000111,15,1
+DQN V1,5000112,1,3
+DQN V1,5000112,2,3
+DQN V1,5000112,3,3
+DQN V1,5000112,4,3
+DQN V1,5000112,5,3
+DQN V1,5000112,6,2
+DQN V1,5000112,7,1
+DQN V1,5000112,8,1
+DQN V1,5000112,9,1
+DQN V1,5000112,10,1
+DQN V1,5000113,1,3
+DQN V1,5000113,2,3
+DQN V1,5000113,3,3
+DQN V1,5000113,4,3
+DQN V1,5000113,5,3
+DQN V1,5000113,6,3
+DQN V1,5000113,7,3
+DQN V1,5000113,8,3
+DQN V1,5000113,9,3
+DQN V1,5000113,10,3
+DQN V1,5000113,11,3
+DQN V1,5000113,12,1
+DQN V1,5000113,13,1
+DQN V1,5000113,14,1
+DQN V1,5000114,1,3
+DQN V1,5000114,2,3
+DQN V1,5000114,3,3
+DQN V1,5000114,4,3
+DQN V1,5000114,5,3
+DQN V1,5000114,6,2
+DQN V1,5000114,7,1
+DQN V1,5000114,8,1
+DQN V1,5000114,9,1
+DQN V1,5000114,10,1
+DQN V1,5000114,11,1
+DQN V1,5000114,12,1
+DQN V1,5000115,1,3
+DQN V1,5000115,2,3
+DQN V1,5000115,3,3
+DQN V1,5000115,4,3
+DQN V1,5000115,5,3
+DQN V1,5000115,6,3
+DQN V1,5000115,7,3
+DQN V1,5000115,8,3
+DQN V1,5000115,9,3
+DQN V1,5000115,10,3
+DQN V1,5000115,11,2
+DQN V1,5000116,1,3
+DQN V1,5000116,2,3
+DQN V1,5000116,3,2
+DQN V1,5000116,4,2
+DQN V1,5000116,5,2
+DQN V1,5000116,6,1
+DQN V1,5000117,1,3
+DQN V1,5000117,2,3
+DQN V1,5000117,3,3
+DQN V1,5000117,4,3
+DQN V1,5000117,5,2
+DQN V1,5000117,6,2
+DQN V1,5000117,7,2
+DQN V1,5000117,8,2
+DQN V1,5000117,9,2
+DQN V1,5000117,10,2
+DQN V1,5000117,11,2
+DQN V1,5000117,12,2
+DQN V1,5000117,13,1
+DQN V1,5000118,1,3
+DQN V1,5000118,2,3
+DQN V1,5000118,3,3
+DQN V1,5000118,4,2
+DQN V1,5000118,5,2
+DQN V1,5000118,6,2
+DQN V1,5000118,7,2
+DQN V1,5000118,8,2
+DQN V1,5000118,9,1
+DQN V1,5000119,1,3
+DQN V1,5000119,2,3
+DQN V1,5000119,3,3
+DQN V1,5000119,4,2
+DQN V1,5000119,5,2
+DQN V1,5000119,6,2
+DQN V1,5000119,7,1
+DQN V1,5000119,8,1
+DQN V1,5000119,9,1
+DQN V1,5000119,10,1
+DQN V1,5000120,1,3
+DQN V1,5000120,2,3
+DQN V1,5000120,3,3
+DQN V1,5000120,4,2
+DQN V1,5000120,5,2
+DQN V1,5000120,6,1
+DQN V1,5000120,7,1
+DQN V1,5000120,8,1
+DQN V1,5000120,9,1
+DQN V1,5000120,10,1
+DQN V1,5000121,1,3
+DQN V1,5000121,2,3
+DQN V1,5000121,3,3
+DQN V1,5000121,4,3
+DQN V1,5000121,5,3
+DQN V1,5000121,6,3
+DQN V1,5000121,7,3
+DQN V1,5000121,8,3
+DQN V1,5000121,9,3
+DQN V1,5000121,10,3
+DQN V1,5000121,11,3
+DQN V1,5000121,12,1
+DQN V1,5000121,13,1
+DQN V1,5000121,14,1
+DQN V1,5000121,15,1
+DQN V1,5000122,1,3
+DQN V1,5000122,2,3
+DQN V1,5000122,3,3
+DQN V1,5000122,4,3
+DQN V1,5000122,5,3
+DQN V1,5000122,6,3
+DQN V1,5000122,7,3
+DQN V1,5000122,8,3
+DQN V1,5000122,9,3
+DQN V1,5000122,10,1
+DQN V1,5000122,11,1
+DQN V1,5000122,12,1
+DQN V1,5000123,1,3
+DQN V1,5000123,2,3
+DQN V1,5000123,3,2
+DQN V1,5000123,4,2
+DQN V1,5000124,1,3
+DQN V1,5000124,2,3
+DQN V1,5000124,3,2
+DQN V1,5000124,4,2
+DQN V1,5000124,5,2
+DQN V1,5000124,6,2
+DQN V1,5000124,7,2
+DQN V1,5000124,8,2
+DQN V1,5000125,1,3
+DQN V1,5000125,2,3
+DQN V1,5000125,3,3
+DQN V1,5000125,4,3
+DQN V1,5000125,5,3
+DQN V1,5000125,6,3
+DQN V1,5000125,7,1
+DQN V1,5000125,8,1
+DQN V1,5000125,9,1
+DQN V1,5000125,10,1
+DQN V1,5000125,11,1
+DQN V1,5000126,1,3
+DQN V1,5000126,2,3
+DQN V1,5000126,3,3
+DQN V1,5000126,4,3
+DQN V1,5000126,5,3
+DQN V1,5000126,6,3
+DQN V1,5000126,7,3
+DQN V1,5000126,8,3
+DQN V1,5000126,9,3
+DQN V1,5000126,10,3
+DQN V1,5000126,11,2
+DQN V1,5000126,12,2
+DQN V1,5000127,1,3
+DQN V1,5000127,2,3
+DQN V1,5000127,3,3
+DQN V1,5000127,4,3
+DQN V1,5000127,5,2
+DQN V1,5000127,6,2
+DQN V1,5000127,7,2
+DQN V1,5000127,8,2
+DQN V1,5000127,9,2
+DQN V1,5000127,10,1
+DQN V1,5000127,11,1
+DQN V1,5000128,1,3
+DQN V1,5000128,2,3
+DQN V1,5000128,3,3
+DQN V1,5000128,4,3
+DQN V1,5000128,5,3
+DQN V1,5000128,6,3
+DQN V1,5000128,7,2
+DQN V1,5000128,8,2
+DQN V1,5000128,9,2
+DQN V1,5000128,10,2
+DQN V1,5000129,1,3
+DQN V1,5000129,2,3
+DQN V1,5000129,3,3
+DQN V1,5000129,4,3
+DQN V1,5000129,5,3
+DQN V1,5000129,6,2
+DQN V1,5000129,7,2
+DQN V1,5000129,8,1
+DQN V1,5000129,9,1
+DQN V1,5000129,10,1
+DQN V1,5000130,1,3
+DQN V1,5000130,2,3
+DQN V1,5000130,3,3
+DQN V1,5000130,4,2
+DQN V1,5000130,5,2
+DQN V1,5000130,6,1
+DQN V1,5000130,7,1
+DQN V1,5000130,8,1
+DQN V1,5000130,9,1
+DQN V1,5000130,10,1
+DQN V1,5000131,1,3
+DQN V1,5000131,2,3
+DQN V1,5000131,3,3
+DQN V1,5000131,4,3
+DQN V1,5000131,5,3
+DQN V1,5000131,6,2
+DQN V1,5000131,7,1
+DQN V1,5000131,8,1
+DQN V1,5000132,1,3
+DQN V1,5000132,2,3
+DQN V1,5000132,3,3
+DQN V1,5000132,4,3
+DQN V1,5000132,5,3
+DQN V1,5000132,6,3
+DQN V1,5000132,7,3
+DQN V1,5000132,8,3
+DQN V1,5000132,9,3
+DQN V1,5000132,10,3
+DQN V1,5000132,11,2
+DQN V1,5000132,12,2
+DQN V1,5000132,13,2
+DQN V1,5000133,1,3
+DQN V1,5000133,2,3
+DQN V1,5000133,3,3
+DQN V1,5000133,4,3
+DQN V1,5000133,5,3
+DQN V1,5000133,6,3
+DQN V1,5000133,7,3
+DQN V1,5000133,8,3
+DQN V1,5000133,9,3
+DQN V1,5000133,10,3
+DQN V1,5000133,11,3
+DQN V1,5000133,12,1
+DQN V1,5000133,13,1
+DQN V1,5000134,1,3
+DQN V1,5000134,2,3
+DQN V1,5000134,3,3
+DQN V1,5000134,4,3
+DQN V1,5000134,5,3
+DQN V1,5000134,6,3
+DQN V1,5000134,7,3
+DQN V1,5000134,8,3
+DQN V1,5000134,9,3
+DQN V1,5000134,10,3
+DQN V1,5000134,11,3
+DQN V1,5000134,12,2
+DQN V1,5000135,1,3
+DQN V1,5000135,2,3
+DQN V1,5000135,3,2
+DQN V1,5000135,4,2
+DQN V1,5000135,5,2
+DQN V1,5000135,6,2
+DQN V1,5000135,7,1
+DQN V1,5000135,8,1
+DQN V1,5000135,9,1
+DQN V1,5000135,10,1
+DQN V1,5000135,11,1
+DQN V1,5000136,1,3
+DQN V1,5000136,2,3
+DQN V1,5000136,3,3
+DQN V1,5000136,4,3
+DQN V1,5000136,5,3
+DQN V1,5000136,6,3
+DQN V1,5000136,7,3
+DQN V1,5000136,8,3
+DQN V1,5000136,9,2
+DQN V1,5000136,10,2
+DQN V1,5000136,11,2
+DQN V1,5000136,12,2
+DQN V1,5000136,13,2
+DQN V1,5000136,14,1
+DQN V1,5000137,1,3
+DQN V1,5000137,2,3
+DQN V1,5000137,3,3
+DQN V1,5000137,4,3
+DQN V1,5000137,5,3
+DQN V1,5000137,6,3
+DQN V1,5000137,7,3
+DQN V1,5000137,8,3
+DQN V1,5000137,9,2
+DQN V1,5000137,10,2
+DQN V1,5000137,11,2
+DQN V1,5000137,12,2
+DQN V1,5000137,13,2
+DQN V1,5000137,14,2
+DQN V1,5000138,1,3
+DQN V1,5000138,2,3
+DQN V1,5000138,3,3
+DQN V1,5000138,4,3
+DQN V1,5000138,5,3
+DQN V1,5000138,6,3
+DQN V1,5000138,7,3
+DQN V1,5000138,8,2
+DQN V1,5000138,9,2
+DQN V1,5000138,10,2
+DQN V1,5000138,11,2
+DQN V1,5000138,12,1
+DQN V1,5000139,1,3
+DQN V1,5000139,2,3
+DQN V1,5000139,3,3
+DQN V1,5000139,4,1
+DQN V1,5000139,5,1
+DQN V1,5000139,6,1
+DQN V1,5000139,7,1
+DQN V1,5000140,1,3
+DQN V1,5000140,2,3
+DQN V1,5000140,3,2
+DQN V1,5000140,4,2
+DQN V1,5000140,5,2
+DQN V1,5000140,6,2
+DQN V1,5000140,7,2
+DQN V1,5000140,8,2
+DQN V1,5000140,9,1
+DQN V1,5000141,1,3
+DQN V1,5000141,2,3
+DQN V1,5000141,3,2
+DQN V1,5000141,4,2
+DQN V1,5000141,5,2
+DQN V1,5000141,6,1
+DQN V1,5000142,1,3
+DQN V1,5000142,2,3
+DQN V1,5000142,3,3
+DQN V1,5000142,4,3
+DQN V1,5000142,5,3
+DQN V1,5000142,6,3
+DQN V1,5000142,7,3
+DQN V1,5000142,8,1
+DQN V1,5000142,9,1
+DQN V1,5000142,10,1
+DQN V1,5000142,11,1
+DQN V1,5000142,12,1
+DQN V1,5000142,13,1
+DQN V1,5000142,14,1
+DQN V1,5000143,1,3
+DQN V1,5000143,2,3
+DQN V1,5000143,3,3
+DQN V1,5000143,4,2
+DQN V1,5000143,5,2
+DQN V1,5000143,6,2
+DQN V1,5000143,7,1
+DQN V1,5000143,8,1
+DQN V1,5000143,9,1
+DQN V1,5000143,10,1
+DQN V1,5000143,11,1
+DQN V1,5000144,1,3
+DQN V1,5000144,2,3
+DQN V1,5000144,3,3
+DQN V1,5000144,4,2
+DQN V1,5000144,5,2
+DQN V1,5000144,6,2
+DQN V1,5000144,7,1
+DQN V1,5000144,8,1
+DQN V1,5000144,9,1
+DQN V1,5000145,1,3
+DQN V1,5000145,2,3
+DQN V1,5000145,3,3
+DQN V1,5000145,4,2
+DQN V1,5000145,5,1
+DQN V1,5000145,6,1
+DQN V1,5000145,7,1
+DQN V1,5000146,1,3
+DQN V1,5000146,2,3
+DQN V1,5000146,3,3
+DQN V1,5000146,4,3
+DQN V1,5000146,5,3
+DQN V1,5000146,6,3
+DQN V1,5000146,7,3
+DQN V1,5000146,8,3
+DQN V1,5000146,9,3
+DQN V1,5000146,10,3
+DQN V1,5000146,11,2
+DQN V1,5000146,12,2
+DQN V1,5000147,1,3
+DQN V1,5000147,2,3
+DQN V1,5000147,3,3
+DQN V1,5000147,4,3
+DQN V1,5000147,5,3
+DQN V1,5000147,6,3
+DQN V1,5000147,7,3
+DQN V1,5000147,8,3
+DQN V1,5000147,9,3
+DQN V1,5000147,10,3
+DQN V1,5000147,11,3
+DQN V1,5000147,12,3
+DQN V1,5000147,13,2
+DQN V1,5000147,14,2
+DQN V1,5000148,1,3
+DQN V1,5000148,2,3
+DQN V1,5000148,3,3
+DQN V1,5000148,4,3
+DQN V1,5000148,5,3
+DQN V1,5000148,6,3
+DQN V1,5000148,7,3
+DQN V1,5000148,8,3
+DQN V1,5000148,9,3
+DQN V1,5000148,10,3
+DQN V1,5000148,11,2
+DQN V1,5000149,1,3
+DQN V1,5000149,2,3
+DQN V1,5000149,3,2
+DQN V1,5000149,4,2
+DQN V1,5000149,5,2
+DQN V1,5000149,6,1
+DQN V1,5000149,7,1
+DQN V1,5000149,8,1
+DQN V1,5000149,9,1
+DQN V1,5000150,1,3
+DQN V1,5000150,2,3
+DQN V1,5000150,3,2
+DQN V1,5000150,4,2
+DQN V1,5000150,5,2
+DQN V1,5000150,6,2
+DQN V1,5000150,7,2
+DQN V1,5000150,8,2
+DQN V1,5000150,9,2
+DQN V1,5000150,10,2
+DQN V1,5000150,11,1
+DQN V1,5000151,1,3
+DQN V1,5000151,2,3
+DQN V1,5000151,3,3
+DQN V1,5000151,4,3
+DQN V1,5000151,5,3
+DQN V1,5000151,6,1
+DQN V1,5000151,7,1
+DQN V1,5000152,1,3
+DQN V1,5000152,2,3
+DQN V1,5000152,3,3
+DQN V1,5000152,4,3
+DQN V1,5000152,5,3
+DQN V1,5000152,6,3
+DQN V1,5000152,7,3
+DQN V1,5000152,8,3
+DQN V1,5000152,9,3
+DQN V1,5000152,10,3
+DQN V1,5000152,11,3
+DQN V1,5000152,12,3
+DQN V1,5000152,13,2
+DQN V1,5000152,14,1
+DQN V1,5000153,1,3
+DQN V1,5000153,2,3
+DQN V1,5000153,3,3
+DQN V1,5000153,4,1
+DQN V1,5000154,1,3
+DQN V1,5000154,2,3
+DQN V1,5000154,3,3
+DQN V1,5000154,4,3
+DQN V1,5000154,5,2
+DQN V1,5000154,6,2
+DQN V1,5000154,7,2
+DQN V1,5000154,8,1
+DQN V1,5000154,9,1
+DQN V1,5000155,1,3
+DQN V1,5000155,2,3
+DQN V1,5000155,3,3
+DQN V1,5000155,4,3
+DQN V1,5000155,5,3
+DQN V1,5000155,6,3
+DQN V1,5000155,7,3
+DQN V1,5000155,8,3
+DQN V1,5000155,9,3
+DQN V1,5000155,10,3
+DQN V1,5000155,11,1
+DQN V1,5000155,12,1
+DQN V1,5000156,1,3
+DQN V1,5000156,2,3
+DQN V1,5000156,3,3
+DQN V1,5000156,4,2
+DQN V1,5000156,5,2
+DQN V1,5000156,6,2
+DQN V1,5000156,7,1
+DQN V1,5000156,8,1
+DQN V1,5000156,9,1
+DQN V1,5000157,1,3
+DQN V1,5000157,2,3
+DQN V1,5000157,3,3
+DQN V1,5000157,4,3
+DQN V1,5000157,5,2
+DQN V1,5000158,1,3
+DQN V1,5000158,2,3
+DQN V1,5000158,3,2
+DQN V1,5000158,4,2
+DQN V1,5000158,5,2
+DQN V1,5000158,6,2
+DQN V1,5000158,7,2
+DQN V1,5000158,8,2
+DQN V1,5000158,9,1
+DQN V1,5000158,10,1
+DQN V1,5000158,11,1
+DQN V1,5000159,1,3
+DQN V1,5000159,2,3
+DQN V1,5000159,3,3
+DQN V1,5000159,4,3
+DQN V1,5000159,5,2
+DQN V1,5000159,6,2
+DQN V1,5000159,7,2
+DQN V1,5000159,8,1
+DQN V1,5000159,9,1
+DQN V1,5000159,10,1
+DQN V1,5000159,11,1
+DQN V1,5000159,12,1
+DQN V1,5000159,13,1
+DQN V1,5000159,14,1
+DQN V1,5000160,1,3
+DQN V1,5000160,2,3
+DQN V1,5000160,3,3
+DQN V1,5000160,4,2
+DQN V1,5000160,5,2
+DQN V1,5000160,6,2
+DQN V1,5000160,7,2
+DQN V1,5000160,8,2
+DQN V1,5000160,9,2
+DQN V1,5000161,1,3
+DQN V1,5000161,2,3
+DQN V1,5000161,3,3
+DQN V1,5000161,4,3
+DQN V1,5000161,5,2
+DQN V1,5000161,6,2
+DQN V1,5000161,7,2
+DQN V1,5000161,8,2
+DQN V1,5000161,9,2
+DQN V1,5000161,10,1
+DQN V1,5000161,11,1
+DQN V1,5000162,1,3
+DQN V1,5000162,2,3
+DQN V1,5000162,3,3
+DQN V1,5000162,4,3
+DQN V1,5000162,5,3
+DQN V1,5000162,6,2
+DQN V1,5000162,7,2
+DQN V1,5000162,8,2
+DQN V1,5000162,9,2
+DQN V1,5000162,10,2
+DQN V1,5000162,11,2
+DQN V1,5000162,12,1
+DQN V1,5000163,1,3
+DQN V1,5000163,2,3
+DQN V1,5000163,3,3
+DQN V1,5000163,4,3
+DQN V1,5000163,5,3
+DQN V1,5000163,6,2
+DQN V1,5000163,7,2
+DQN V1,5000163,8,2
+DQN V1,5000163,9,2
+DQN V1,5000163,10,2
+DQN V1,5000163,11,2
+DQN V1,5000163,12,2
+DQN V1,5000164,1,3
+DQN V1,5000164,2,3
+DQN V1,5000164,3,3
+DQN V1,5000164,4,3
+DQN V1,5000164,5,3
+DQN V1,5000164,6,3
+DQN V1,5000164,7,3
+DQN V1,5000164,8,3
+DQN V1,5000164,9,3
+DQN V1,5000164,10,3
+DQN V1,5000164,11,3
+DQN V1,5000164,12,3
+DQN V1,5000164,13,1
+DQN V1,5000164,14,1
+DQN V1,5000165,1,3
+DQN V1,5000165,2,3
+DQN V1,5000165,3,3
+DQN V1,5000165,4,3
+DQN V1,5000165,5,2
+DQN V1,5000165,6,2
+DQN V1,5000165,7,2
+DQN V1,5000165,8,2
+DQN V1,5000165,9,2
+DQN V1,5000165,10,2
+DQN V1,5000165,11,1
+DQN V1,5000165,12,1
+DQN V1,5000166,1,3
+DQN V1,5000166,2,3
+DQN V1,5000166,3,3
+DQN V1,5000166,4,3
+DQN V1,5000166,5,3
+DQN V1,5000166,6,3
+DQN V1,5000166,7,3
+DQN V1,5000166,8,3
+DQN V1,5000166,9,2
+DQN V1,5000167,1,3
+DQN V1,5000167,2,3
+DQN V1,5000167,3,3
+DQN V1,5000167,4,3
+DQN V1,5000167,5,3
+DQN V1,5000167,6,3
+DQN V1,5000167,7,1
+DQN V1,5000167,8,1
+DQN V1,5000168,1,3
+DQN V1,5000168,2,3
+DQN V1,5000168,3,3
+DQN V1,5000168,4,3
+DQN V1,5000168,5,1
+DQN V1,5000169,1,3
+DQN V1,5000169,2,3
+DQN V1,5000169,3,2
+DQN V1,5000169,4,1
+DQN V1,5000169,5,1
+DQN V1,5000169,6,1
+DQN V1,5000169,7,1
+DQN V1,5000169,8,1
+DQN V1,5000169,9,1
+DQN V1,5000169,10,1
+DQN V1,5000169,11,1
+DQN V1,5000170,1,3
+DQN V1,5000170,2,3
+DQN V1,5000170,3,3
+DQN V1,5000170,4,2
+DQN V1,5000170,5,1
+DQN V1,5000171,1,3
+DQN V1,5000171,2,3
+DQN V1,5000171,3,3
+DQN V1,5000171,4,3
+DQN V1,5000171,5,3
+DQN V1,5000171,6,2
+DQN V1,5000171,7,2
+DQN V1,5000171,8,2
+DQN V1,5000171,9,2
+DQN V1,5000171,10,2
+DQN V1,5000171,11,2
+DQN V1,5000171,12,2
+DQN V1,5000171,13,1
+DQN V1,5000172,1,3
+DQN V1,5000172,2,3
+DQN V1,5000172,3,3
+DQN V1,5000172,4,3
+DQN V1,5000172,5,3
+DQN V1,5000172,6,3
+DQN V1,5000172,7,3
+DQN V1,5000172,8,3
+DQN V1,5000172,9,3
+DQN V1,5000172,10,3
+DQN V1,5000172,11,3
+DQN V1,5000172,12,3
+DQN V1,5000172,13,3
+DQN V1,5000172,14,3
+DQN V1,5000172,15,1
+DQN V1,5000173,1,3
+DQN V1,5000173,2,3
+DQN V1,5000173,3,3
+DQN V1,5000173,4,3
+DQN V1,5000173,5,2
+DQN V1,5000173,6,2
+DQN V1,5000173,7,2
+DQN V1,5000173,8,2
+DQN V1,5000173,9,2
+DQN V1,5000173,10,2
+DQN V1,5000173,11,2
+DQN V1,5000173,12,2
+DQN V1,5000174,1,3
+DQN V1,5000174,2,3
+DQN V1,5000174,3,3
+DQN V1,5000174,4,3
+DQN V1,5000174,5,3
+DQN V1,5000174,6,3
+DQN V1,5000174,7,3
+DQN V1,5000174,8,2
+DQN V1,5000174,9,2
+DQN V1,5000174,10,1
+DQN V1,5000174,11,1
+DQN V1,5000174,12,1
+DQN V1,5000174,13,1
+DQN V1,5000175,1,3
+DQN V1,5000175,2,3
+DQN V1,5000175,3,3
+DQN V1,5000175,4,3
+DQN V1,5000175,5,2
+DQN V1,5000175,6,2
+DQN V1,5000175,7,2
+DQN V1,5000175,8,2
+DQN V1,5000175,9,2
+DQN V1,5000175,10,2
+DQN V1,5000175,11,2
+DQN V1,5000175,12,2
+DQN V1,5000175,13,2
+DQN V1,5000175,14,2
+DQN V1,5000175,15,1
+DQN V1,5000176,1,3
+DQN V1,5000176,2,3
+DQN V1,5000176,3,3
+DQN V1,5000176,4,2
+DQN V1,5000176,5,2
+DQN V1,5000176,6,2
+DQN V1,5000176,7,2
+DQN V1,5000176,8,2
+DQN V1,5000176,9,2
+DQN V1,5000176,10,2
+DQN V1,5000176,11,2
+DQN V1,5000177,1,3
+DQN V1,5000177,2,3
+DQN V1,5000177,3,3
+DQN V1,5000177,4,2
+DQN V1,5000177,5,2
+DQN V1,5000177,6,2
+DQN V1,5000177,7,2
+DQN V1,5000177,8,2
+DQN V1,5000177,9,1
+DQN V1,5000177,10,1
+DQN V1,5000177,11,1
+DQN V1,5000177,12,1
+DQN V1,5000177,13,1
+DQN V1,5000178,1,3
+DQN V1,5000178,2,3
+DQN V1,5000178,3,3
+DQN V1,5000178,4,3
+DQN V1,5000178,5,3
+DQN V1,5000178,6,3
+DQN V1,5000178,7,3
+DQN V1,5000178,8,3
+DQN V1,5000178,9,3
+DQN V1,5000178,10,3
+DQN V1,5000178,11,2
+DQN V1,5000179,1,3
+DQN V1,5000179,2,3
+DQN V1,5000179,3,3
+DQN V1,5000179,4,2
+DQN V1,5000179,5,2
+DQN V1,5000179,6,2
+DQN V1,5000179,7,2
+DQN V1,5000179,8,1
+DQN V1,5000179,9,1
+DQN V1,5000179,10,1
+DQN V1,5000179,11,1
+DQN V1,5000179,12,1
+DQN V1,5000179,13,1
+DQN V1,5000180,1,3
+DQN V1,5000180,2,3
+DQN V1,5000180,3,2
+DQN V1,5000180,4,2
+DQN V1,5000180,5,2
+DQN V1,5000180,6,2
+DQN V1,5000180,7,2
+DQN V1,5000180,8,2
+DQN V1,5000180,9,1
+DQN V1,5000180,10,1
+DQN V1,5000180,11,1
+DQN V1,5000180,12,1
+DQN V1,5000181,1,3
+DQN V1,5000181,2,3
+DQN V1,5000181,3,3
+DQN V1,5000181,4,2
+DQN V1,5000181,5,1
+DQN V1,5000181,6,1
+DQN V1,5000181,7,1
+DQN V1,5000181,8,1
+DQN V1,5000182,1,3
+DQN V1,5000182,2,3
+DQN V1,5000182,3,3
+DQN V1,5000182,4,2
+DQN V1,5000182,5,2
+DQN V1,5000182,6,2
+DQN V1,5000182,7,2
+DQN V1,5000182,8,1
+DQN V1,5000183,1,3
+DQN V1,5000183,2,3
+DQN V1,5000183,3,3
+DQN V1,5000183,4,3
+DQN V1,5000183,5,3
+DQN V1,5000183,6,3
+DQN V1,5000183,7,3
+DQN V1,5000183,8,3
+DQN V1,5000183,9,3
+DQN V1,5000183,10,3
+DQN V1,5000183,11,3
+DQN V1,5000183,12,3
+DQN V1,5000183,13,1
+DQN V1,5000183,14,1
+DQN V1,5000184,1,3
+DQN V1,5000184,2,3
+DQN V1,5000184,3,3
+DQN V1,5000184,4,3
+DQN V1,5000184,5,2
+DQN V1,5000184,6,1
+DQN V1,5000184,7,1
+DQN V1,5000184,8,1
+DQN V1,5000184,9,1
+DQN V1,5000184,10,1
+DQN V1,5000185,1,3
+DQN V1,5000185,2,3
+DQN V1,5000185,3,3
+DQN V1,5000185,4,3
+DQN V1,5000185,5,3
+DQN V1,5000185,6,1
+DQN V1,5000185,7,1
+DQN V1,5000185,8,1
+DQN V1,5000185,9,1
+DQN V1,5000186,1,3
+DQN V1,5000186,2,3
+DQN V1,5000186,3,3
+DQN V1,5000186,4,2
+DQN V1,5000186,5,2
+DQN V1,5000186,6,2
+DQN V1,5000186,7,1
+DQN V1,5000186,8,1
+DQN V1,5000187,1,3
+DQN V1,5000187,2,3
+DQN V1,5000187,3,2
+DQN V1,5000188,1,3
+DQN V1,5000188,2,3
+DQN V1,5000188,3,3
+DQN V1,5000188,4,2
+DQN V1,5000188,5,2
+DQN V1,5000188,6,2
+DQN V1,5000188,7,2
+DQN V1,5000188,8,2
+DQN V1,5000188,9,2
+DQN V1,5000188,10,1
+DQN V1,5000188,11,1
+DQN V1,5000189,1,3
+DQN V1,5000189,2,3
+DQN V1,5000189,3,3
+DQN V1,5000189,4,3
+DQN V1,5000189,5,3
+DQN V1,5000189,6,3
+DQN V1,5000189,7,3
+DQN V1,5000189,8,3
+DQN V1,5000189,9,3
+DQN V1,5000189,10,3
+DQN V1,5000189,11,3
+DQN V1,5000189,12,2
+DQN V1,5000189,13,1
+DQN V1,5000189,14,1
+DQN V1,5000189,15,1
+DQN V1,5000190,1,3
+DQN V1,5000190,2,3
+DQN V1,5000190,3,2
+DQN V1,5000191,1,3
+DQN V1,5000191,2,3
+DQN V1,5000191,3,1
+DQN V1,5000192,1,3
+DQN V1,5000192,2,3
+DQN V1,5000192,3,3
+DQN V1,5000192,4,3
+DQN V1,5000192,5,3
+DQN V1,5000192,6,3
+DQN V1,5000192,7,2
+DQN V1,5000192,8,2
+DQN V1,5000192,9,2
+DQN V1,5000192,10,2
+DQN V1,5000192,11,1
+DQN V1,5000192,12,1
+DQN V1,5000193,1,3
+DQN V1,5000193,2,3
+DQN V1,5000193,3,2
+DQN V1,5000193,4,2
+DQN V1,5000193,5,2
+DQN V1,5000193,6,2
+DQN V1,5000193,7,1
+DQN V1,5000193,8,1
+DQN V1,5000193,9,1
+DQN V1,5000193,10,1
+DQN V1,5000193,11,1
+DQN V1,5000193,12,1
+DQN V1,5000193,13,1
+DQN V1,5000193,14,1
+DQN V1,5000194,1,3
+DQN V1,5000194,2,3
+DQN V1,5000194,3,3
+DQN V1,5000194,4,3
+DQN V1,5000194,5,3
+DQN V1,5000194,6,3
+DQN V1,5000194,7,3
+DQN V1,5000194,8,3
+DQN V1,5000194,9,3
+DQN V1,5000194,10,3
+DQN V1,5000194,11,2
+DQN V1,5000194,12,2
+DQN V1,5000194,13,2
+DQN V1,5000195,1,3
+DQN V1,5000195,2,3
+DQN V1,5000195,3,3
+DQN V1,5000195,4,1
+DQN V1,5000196,1,3
+DQN V1,5000196,2,3
+DQN V1,5000196,3,3
+DQN V1,5000196,4,3
+DQN V1,5000196,5,3
+DQN V1,5000196,6,3
+DQN V1,5000196,7,3
+DQN V1,5000196,8,3
+DQN V1,5000196,9,3
+DQN V1,5000196,10,3
+DQN V1,5000196,11,3
+DQN V1,5000196,12,3
+DQN V1,5000196,13,3
+DQN V1,5000196,14,1
+DQN V1,5000197,1,3
+DQN V1,5000197,2,3
+DQN V1,5000197,3,2
+DQN V1,5000197,4,2
+DQN V1,5000197,5,2
+DQN V1,5000198,1,3
+DQN V1,5000198,2,3
+DQN V1,5000198,3,1
+DQN V1,5000198,4,1
+DQN V1,5000199,1,3
+DQN V1,5000199,2,3
+DQN V1,5000199,3,2
+DQN V1,5000199,4,2
+DQN V1,5000199,5,2
+DQN V1,5000199,6,2
+DQN V1,5000199,7,1
+DQN V1,5000199,8,1
+DQN V1,5000199,9,1
+Evolution B1,5000000,1,3
+Evolution B1,5000000,2,3
+Evolution B1,5000000,3,3
+Evolution B1,5000000,4,3
+Evolution B1,5000000,5,2
+Evolution B1,5000000,6,2
+Evolution B1,5000000,7,2
+Evolution B1,5000000,8,2
+Evolution B1,5000000,9,2
+Evolution B1,5000000,10,2
+Evolution B1,5000000,11,2
+Evolution B1,5000000,12,2
+Evolution B1,5000000,13,2
+Evolution B1,5000000,14,2
+Evolution B1,5000000,15,2
+Evolution B1,5000000,16,2
+Evolution B1,5000000,17,1
+Evolution B1,5000001,1,3
+Evolution B1,5000001,2,3
+Evolution B1,5000001,3,3
+Evolution B1,5000001,4,2
+Evolution B1,5000001,5,2
+Evolution B1,5000001,6,2
+Evolution B1,5000001,7,2
+Evolution B1,5000001,8,2
+Evolution B1,5000001,9,2
+Evolution B1,5000001,10,2
+Evolution B1,5000001,11,2
+Evolution B1,5000001,12,2
+Evolution B1,5000001,13,2
+Evolution B1,5000001,14,2
+Evolution B1,5000001,15,2
+Evolution B1,5000001,16,2
+Evolution B1,5000001,17,2
+Evolution B1,5000001,18,2
+Evolution B1,5000001,19,2
+Evolution B1,5000001,20,2
+Evolution B1,5000002,1,3
+Evolution B1,5000002,2,3
+Evolution B1,5000002,3,3
+Evolution B1,5000002,4,3
+Evolution B1,5000002,5,3
+Evolution B1,5000002,6,3
+Evolution B1,5000002,7,3
+Evolution B1,5000002,8,3
+Evolution B1,5000002,9,3
+Evolution B1,5000002,10,3
+Evolution B1,5000002,11,3
+Evolution B1,5000002,12,3
+Evolution B1,5000002,13,3
+Evolution B1,5000002,14,3
+Evolution B1,5000002,15,3
+Evolution B1,5000002,16,3
+Evolution B1,5000002,17,3
+Evolution B1,5000002,18,3
+Evolution B1,5000002,19,3
+Evolution B1,5000002,20,3
+Evolution B1,5000003,1,3
+Evolution B1,5000003,2,3
+Evolution B1,5000003,3,3
+Evolution B1,5000003,4,3
+Evolution B1,5000003,5,3
+Evolution B1,5000003,6,3
+Evolution B1,5000003,7,3
+Evolution B1,5000003,8,3
+Evolution B1,5000003,9,3
+Evolution B1,5000003,10,3
+Evolution B1,5000003,11,3
+Evolution B1,5000003,12,3
+Evolution B1,5000003,13,3
+Evolution B1,5000003,14,3
+Evolution B1,5000003,15,3
+Evolution B1,5000003,16,3
+Evolution B1,5000003,17,3
+Evolution B1,5000003,18,3
+Evolution B1,5000003,19,3
+Evolution B1,5000003,20,2
+Evolution B1,5000004,1,3
+Evolution B1,5000004,2,3
+Evolution B1,5000004,3,3
+Evolution B1,5000004,4,3
+Evolution B1,5000004,5,2
+Evolution B1,5000004,6,2
+Evolution B1,5000004,7,2
+Evolution B1,5000004,8,2
+Evolution B1,5000004,9,2
+Evolution B1,5000004,10,2
+Evolution B1,5000004,11,1
+Evolution B1,5000004,12,1
+Evolution B1,5000004,13,1
+Evolution B1,5000004,14,1
+Evolution B1,5000004,15,1
+Evolution B1,5000005,1,3
+Evolution B1,5000005,2,3
+Evolution B1,5000005,3,3
+Evolution B1,5000005,4,2
+Evolution B1,5000005,5,2
+Evolution B1,5000005,6,2
+Evolution B1,5000005,7,2
+Evolution B1,5000005,8,2
+Evolution B1,5000005,9,2
+Evolution B1,5000005,10,2
+Evolution B1,5000005,11,2
+Evolution B1,5000005,12,2
+Evolution B1,5000005,13,2
+Evolution B1,5000005,14,2
+Evolution B1,5000005,15,2
+Evolution B1,5000005,16,2
+Evolution B1,5000005,17,2
+Evolution B1,5000005,18,2
+Evolution B1,5000005,19,2
+Evolution B1,5000005,20,1
+Evolution B1,5000006,1,3
+Evolution B1,5000006,2,3
+Evolution B1,5000006,3,3
+Evolution B1,5000006,4,3
+Evolution B1,5000006,5,3
+Evolution B1,5000006,6,3
+Evolution B1,5000006,7,3
+Evolution B1,5000006,8,2
+Evolution B1,5000006,9,2
+Evolution B1,5000006,10,2
+Evolution B1,5000006,11,2
+Evolution B1,5000006,12,2
+Evolution B1,5000006,13,2
+Evolution B1,5000006,14,2
+Evolution B1,5000006,15,2
+Evolution B1,5000006,16,2
+Evolution B1,5000006,17,2
+Evolution B1,5000006,18,2
+Evolution B1,5000007,1,3
+Evolution B1,5000007,2,3
+Evolution B1,5000007,3,3
+Evolution B1,5000007,4,3
+Evolution B1,5000007,5,3
+Evolution B1,5000007,6,3
+Evolution B1,5000007,7,3
+Evolution B1,5000007,8,3
+Evolution B1,5000007,9,3
+Evolution B1,5000007,10,3
+Evolution B1,5000007,11,3
+Evolution B1,5000007,12,3
+Evolution B1,5000007,13,3
+Evolution B1,5000007,14,3
+Evolution B1,5000007,15,3
+Evolution B1,5000007,16,2
+Evolution B1,5000007,17,2
+Evolution B1,5000007,18,2
+Evolution B1,5000008,1,3
+Evolution B1,5000008,2,3
+Evolution B1,5000008,3,3
+Evolution B1,5000008,4,3
+Evolution B1,5000008,5,3
+Evolution B1,5000008,6,1
+Evolution B1,5000008,7,1
+Evolution B1,5000008,8,1
+Evolution B1,5000009,1,3
+Evolution B1,5000009,2,3
+Evolution B1,5000009,3,3
+Evolution B1,5000009,4,3
+Evolution B1,5000009,5,3
+Evolution B1,5000009,6,3
+Evolution B1,5000009,7,3
+Evolution B1,5000009,8,3
+Evolution B1,5000009,9,3
+Evolution B1,5000009,10,3
+Evolution B1,5000009,11,3
+Evolution B1,5000009,12,3
+Evolution B1,5000009,13,3
+Evolution B1,5000009,14,3
+Evolution B1,5000009,15,3
+Evolution B1,5000009,16,3
+Evolution B1,5000009,17,3
+Evolution B1,5000009,18,3
+Evolution B1,5000009,19,3
+Evolution B1,5000009,20,3
+Evolution B1,5000010,1,3
+Evolution B1,5000010,2,3
+Evolution B1,5000010,3,3
+Evolution B1,5000010,4,3
+Evolution B1,5000010,5,3
+Evolution B1,5000010,6,3
+Evolution B1,5000010,7,3
+Evolution B1,5000010,8,3
+Evolution B1,5000010,9,3
+Evolution B1,5000010,10,3
+Evolution B1,5000010,11,3
+Evolution B1,5000010,12,3
+Evolution B1,5000010,13,3
+Evolution B1,5000010,14,3
+Evolution B1,5000010,15,3
+Evolution B1,5000010,16,3
+Evolution B1,5000010,17,3
+Evolution B1,5000010,18,3
+Evolution B1,5000010,19,3
+Evolution B1,5000010,20,3
+Evolution B1,5000010,21,3
+Evolution B1,5000010,22,3
+Evolution B1,5000010,23,3
+Evolution B1,5000010,24,3
+Evolution B1,5000010,25,2
+Evolution B1,5000011,1,3
+Evolution B1,5000011,2,3
+Evolution B1,5000011,3,3
+Evolution B1,5000011,4,2
+Evolution B1,5000011,5,2
+Evolution B1,5000011,6,2
+Evolution B1,5000011,7,2
+Evolution B1,5000011,8,2
+Evolution B1,5000011,9,2
+Evolution B1,5000011,10,2
+Evolution B1,5000011,11,2
+Evolution B1,5000011,12,1
+Evolution B1,5000011,13,1
+Evolution B1,5000011,14,1
+Evolution B1,5000011,15,1
+Evolution B1,5000011,16,1
+Evolution B1,5000011,17,1
+Evolution B1,5000012,1,3
+Evolution B1,5000012,2,3
+Evolution B1,5000012,3,3
+Evolution B1,5000012,4,3
+Evolution B1,5000012,5,3
+Evolution B1,5000012,6,3
+Evolution B1,5000012,7,3
+Evolution B1,5000012,8,3
+Evolution B1,5000012,9,2
+Evolution B1,5000012,10,2
+Evolution B1,5000012,11,2
+Evolution B1,5000012,12,2
+Evolution B1,5000012,13,2
+Evolution B1,5000012,14,2
+Evolution B1,5000012,15,2
+Evolution B1,5000012,16,2
+Evolution B1,5000012,17,2
+Evolution B1,5000012,18,2
+Evolution B1,5000012,19,2
+Evolution B1,5000013,1,3
+Evolution B1,5000013,2,3
+Evolution B1,5000013,3,3
+Evolution B1,5000013,4,3
+Evolution B1,5000013,5,3
+Evolution B1,5000013,6,3
+Evolution B1,5000013,7,3
+Evolution B1,5000013,8,3
+Evolution B1,5000013,9,2
+Evolution B1,5000014,1,3
+Evolution B1,5000014,2,3
+Evolution B1,5000014,3,3
+Evolution B1,5000014,4,3
+Evolution B1,5000014,5,3
+Evolution B1,5000014,6,2
+Evolution B1,5000014,7,2
+Evolution B1,5000014,8,2
+Evolution B1,5000014,9,2
+Evolution B1,5000014,10,2
+Evolution B1,5000014,11,2
+Evolution B1,5000014,12,2
+Evolution B1,5000014,13,2
+Evolution B1,5000014,14,2
+Evolution B1,5000014,15,2
+Evolution B1,5000014,16,2
+Evolution B1,5000014,17,2
+Evolution B1,5000014,18,2
+Evolution B1,5000014,19,2
+Evolution B1,5000014,20,2
+Evolution B1,5000014,21,2
+Evolution B1,5000014,22,2
+Evolution B1,5000015,1,3
+Evolution B1,5000015,2,3
+Evolution B1,5000015,3,3
+Evolution B1,5000015,4,2
+Evolution B1,5000015,5,2
+Evolution B1,5000015,6,2
+Evolution B1,5000015,7,2
+Evolution B1,5000015,8,2
+Evolution B1,5000015,9,2
+Evolution B1,5000015,10,2
+Evolution B1,5000015,11,2
+Evolution B1,5000015,12,2
+Evolution B1,5000015,13,2
+Evolution B1,5000015,14,2
+Evolution B1,5000015,15,2
+Evolution B1,5000015,16,1
+Evolution B1,5000015,17,1
+Evolution B1,5000015,18,1
+Evolution B1,5000015,19,1
+Evolution B1,5000016,1,3
+Evolution B1,5000016,2,3
+Evolution B1,5000016,3,3
+Evolution B1,5000016,4,2
+Evolution B1,5000016,5,2
+Evolution B1,5000016,6,2
+Evolution B1,5000016,7,2
+Evolution B1,5000016,8,2
+Evolution B1,5000016,9,2
+Evolution B1,5000016,10,2
+Evolution B1,5000016,11,2
+Evolution B1,5000016,12,2
+Evolution B1,5000016,13,2
+Evolution B1,5000016,14,2
+Evolution B1,5000016,15,2
+Evolution B1,5000016,16,2
+Evolution B1,5000017,1,3
+Evolution B1,5000017,2,3
+Evolution B1,5000017,3,3
+Evolution B1,5000017,4,1
+Evolution B1,5000017,5,1
+Evolution B1,5000017,6,1
+Evolution B1,5000017,7,1
+Evolution B1,5000018,1,3
+Evolution B1,5000018,2,3
+Evolution B1,5000018,3,3
+Evolution B1,5000018,4,3
+Evolution B1,5000018,5,3
+Evolution B1,5000018,6,3
+Evolution B1,5000018,7,3
+Evolution B1,5000018,8,3
+Evolution B1,5000018,9,3
+Evolution B1,5000018,10,3
+Evolution B1,5000018,11,3
+Evolution B1,5000018,12,3
+Evolution B1,5000018,13,3
+Evolution B1,5000018,14,3
+Evolution B1,5000018,15,3
+Evolution B1,5000018,16,3
+Evolution B1,5000018,17,3
+Evolution B1,5000018,18,3
+Evolution B1,5000018,19,3
+Evolution B1,5000018,20,3
+Evolution B1,5000018,21,3
+Evolution B1,5000018,22,3
+Evolution B1,5000018,23,3
+Evolution B1,5000018,24,2
+Evolution B1,5000019,1,3
+Evolution B1,5000019,2,3
+Evolution B1,5000019,3,3
+Evolution B1,5000019,4,3
+Evolution B1,5000019,5,3
+Evolution B1,5000019,6,3
+Evolution B1,5000019,7,3
+Evolution B1,5000019,8,3
+Evolution B1,5000019,9,3
+Evolution B1,5000019,10,3
+Evolution B1,5000019,11,3
+Evolution B1,5000019,12,3
+Evolution B1,5000019,13,3
+Evolution B1,5000019,14,3
+Evolution B1,5000019,15,3
+Evolution B1,5000019,16,3
+Evolution B1,5000019,17,3
+Evolution B1,5000019,18,3
+Evolution B1,5000019,19,3
+Evolution B1,5000019,20,2
+Evolution B1,5000020,1,3
+Evolution B1,5000020,2,3
+Evolution B1,5000020,3,3
+Evolution B1,5000020,4,3
+Evolution B1,5000020,5,3
+Evolution B1,5000020,6,2
+Evolution B1,5000020,7,2
+Evolution B1,5000020,8,2
+Evolution B1,5000020,9,2
+Evolution B1,5000020,10,2
+Evolution B1,5000020,11,2
+Evolution B1,5000020,12,2
+Evolution B1,5000020,13,2
+Evolution B1,5000020,14,2
+Evolution B1,5000020,15,2
+Evolution B1,5000020,16,2
+Evolution B1,5000020,17,2
+Evolution B1,5000021,1,3
+Evolution B1,5000021,2,3
+Evolution B1,5000021,3,3
+Evolution B1,5000021,4,3
+Evolution B1,5000021,5,3
+Evolution B1,5000021,6,3
+Evolution B1,5000021,7,3
+Evolution B1,5000021,8,2
+Evolution B1,5000021,9,2
+Evolution B1,5000021,10,2
+Evolution B1,5000021,11,2
+Evolution B1,5000021,12,2
+Evolution B1,5000021,13,2
+Evolution B1,5000021,14,2
+Evolution B1,5000021,15,2
+Evolution B1,5000021,16,2
+Evolution B1,5000021,17,2
+Evolution B1,5000021,18,2
+Evolution B1,5000021,19,2
+Evolution B1,5000021,20,2
+Evolution B1,5000021,21,2
+Evolution B1,5000022,1,3
+Evolution B1,5000022,2,3
+Evolution B1,5000022,3,3
+Evolution B1,5000022,4,3
+Evolution B1,5000022,5,2
+Evolution B1,5000022,6,2
+Evolution B1,5000022,7,2
+Evolution B1,5000022,8,2
+Evolution B1,5000022,9,2
+Evolution B1,5000022,10,2
+Evolution B1,5000022,11,2
+Evolution B1,5000022,12,2
+Evolution B1,5000022,13,2
+Evolution B1,5000022,14,2
+Evolution B1,5000022,15,2
+Evolution B1,5000022,16,2
+Evolution B1,5000022,17,2
+Evolution B1,5000022,18,2
+Evolution B1,5000023,1,3
+Evolution B1,5000023,2,3
+Evolution B1,5000023,3,3
+Evolution B1,5000023,4,3
+Evolution B1,5000023,5,3
+Evolution B1,5000023,6,3
+Evolution B1,5000023,7,3
+Evolution B1,5000023,8,3
+Evolution B1,5000023,9,3
+Evolution B1,5000023,10,3
+Evolution B1,5000023,11,3
+Evolution B1,5000023,12,3
+Evolution B1,5000023,13,3
+Evolution B1,5000023,14,3
+Evolution B1,5000023,15,3
+Evolution B1,5000023,16,3
+Evolution B1,5000023,17,3
+Evolution B1,5000023,18,3
+Evolution B1,5000023,19,2
+Evolution B1,5000024,1,3
+Evolution B1,5000024,2,3
+Evolution B1,5000024,3,3
+Evolution B1,5000024,4,3
+Evolution B1,5000024,5,2
+Evolution B1,5000024,6,2
+Evolution B1,5000024,7,2
+Evolution B1,5000024,8,2
+Evolution B1,5000024,9,2
+Evolution B1,5000024,10,2
+Evolution B1,5000024,11,2
+Evolution B1,5000024,12,2
+Evolution B1,5000024,13,2
+Evolution B1,5000024,14,2
+Evolution B1,5000024,15,2
+Evolution B1,5000024,16,2
+Evolution B1,5000024,17,2
+Evolution B1,5000024,18,2
+Evolution B1,5000024,19,2
+Evolution B1,5000025,1,3
+Evolution B1,5000025,2,3
+Evolution B1,5000025,3,3
+Evolution B1,5000025,4,3
+Evolution B1,5000025,5,3
+Evolution B1,5000025,6,3
+Evolution B1,5000025,7,3
+Evolution B1,5000025,8,3
+Evolution B1,5000025,9,3
+Evolution B1,5000025,10,3
+Evolution B1,5000025,11,3
+Evolution B1,5000025,12,3
+Evolution B1,5000025,13,3
+Evolution B1,5000025,14,3
+Evolution B1,5000025,15,3
+Evolution B1,5000025,16,3
+Evolution B1,5000025,17,3
+Evolution B1,5000025,18,3
+Evolution B1,5000025,19,2
+Evolution B1,5000026,1,3
+Evolution B1,5000026,2,3
+Evolution B1,5000026,3,3
+Evolution B1,5000026,4,3
+Evolution B1,5000026,5,3
+Evolution B1,5000026,6,3
+Evolution B1,5000026,7,3
+Evolution B1,5000026,8,3
+Evolution B1,5000026,9,3
+Evolution B1,5000026,10,3
+Evolution B1,5000026,11,3
+Evolution B1,5000026,12,3
+Evolution B1,5000026,13,3
+Evolution B1,5000026,14,3
+Evolution B1,5000026,15,3
+Evolution B1,5000026,16,3
+Evolution B1,5000026,17,3
+Evolution B1,5000026,18,3
+Evolution B1,5000026,19,3
+Evolution B1,5000026,20,3
+Evolution B1,5000026,21,3
+Evolution B1,5000026,22,3
+Evolution B1,5000026,23,3
+Evolution B1,5000026,24,3
+Evolution B1,5000027,1,3
+Evolution B1,5000027,2,3
+Evolution B1,5000027,3,3
+Evolution B1,5000027,4,2
+Evolution B1,5000027,5,2
+Evolution B1,5000027,6,2
+Evolution B1,5000027,7,2
+Evolution B1,5000027,8,2
+Evolution B1,5000027,9,2
+Evolution B1,5000027,10,2
+Evolution B1,5000027,11,2
+Evolution B1,5000027,12,2
+Evolution B1,5000027,13,2
+Evolution B1,5000027,14,2
+Evolution B1,5000027,15,2
+Evolution B1,5000027,16,2
+Evolution B1,5000027,17,2
+Evolution B1,5000027,18,2
+Evolution B1,5000028,1,3
+Evolution B1,5000028,2,3
+Evolution B1,5000028,3,3
+Evolution B1,5000028,4,3
+Evolution B1,5000028,5,2
+Evolution B1,5000028,6,1
+Evolution B1,5000028,7,1
+Evolution B1,5000028,8,1
+Evolution B1,5000028,9,1
+Evolution B1,5000028,10,1
+Evolution B1,5000028,11,1
+Evolution B1,5000028,12,1
+Evolution B1,5000028,13,1
+Evolution B1,5000028,14,1
+Evolution B1,5000028,15,1
+Evolution B1,5000029,1,3
+Evolution B1,5000029,2,3
+Evolution B1,5000029,3,3
+Evolution B1,5000029,4,2
+Evolution B1,5000029,5,2
+Evolution B1,5000029,6,2
+Evolution B1,5000029,7,2
+Evolution B1,5000029,8,2
+Evolution B1,5000029,9,2
+Evolution B1,5000029,10,2
+Evolution B1,5000029,11,2
+Evolution B1,5000029,12,2
+Evolution B1,5000029,13,2
+Evolution B1,5000029,14,2
+Evolution B1,5000029,15,2
+Evolution B1,5000029,16,1
+Evolution B1,5000030,1,3
+Evolution B1,5000030,2,3
+Evolution B1,5000030,3,3
+Evolution B1,5000030,4,3
+Evolution B1,5000030,5,3
+Evolution B1,5000030,6,3
+Evolution B1,5000030,7,3
+Evolution B1,5000030,8,3
+Evolution B1,5000030,9,3
+Evolution B1,5000030,10,3
+Evolution B1,5000030,11,3
+Evolution B1,5000030,12,3
+Evolution B1,5000030,13,3
+Evolution B1,5000030,14,3
+Evolution B1,5000030,15,3
+Evolution B1,5000030,16,3
+Evolution B1,5000030,17,2
+Evolution B1,5000030,18,2
+Evolution B1,5000030,19,1
+Evolution B1,5000031,1,3
+Evolution B1,5000031,2,3
+Evolution B1,5000031,3,3
+Evolution B1,5000031,4,3
+Evolution B1,5000031,5,3
+Evolution B1,5000031,6,3
+Evolution B1,5000031,7,3
+Evolution B1,5000031,8,3
+Evolution B1,5000031,9,2
+Evolution B1,5000031,10,2
+Evolution B1,5000031,11,2
+Evolution B1,5000031,12,2
+Evolution B1,5000031,13,1
+Evolution B1,5000031,14,1
+Evolution B1,5000031,15,1
+Evolution B1,5000031,16,1
+Evolution B1,5000032,1,3
+Evolution B1,5000032,2,3
+Evolution B1,5000032,3,3
+Evolution B1,5000032,4,3
+Evolution B1,5000032,5,3
+Evolution B1,5000032,6,3
+Evolution B1,5000032,7,3
+Evolution B1,5000032,8,3
+Evolution B1,5000032,9,3
+Evolution B1,5000032,10,3
+Evolution B1,5000032,11,3
+Evolution B1,5000032,12,3
+Evolution B1,5000032,13,2
+Evolution B1,5000032,14,2
+Evolution B1,5000032,15,2
+Evolution B1,5000032,16,2
+Evolution B1,5000032,17,2
+Evolution B1,5000032,18,2
+Evolution B1,5000032,19,1
+Evolution B1,5000033,1,3
+Evolution B1,5000033,2,3
+Evolution B1,5000033,3,3
+Evolution B1,5000033,4,3
+Evolution B1,5000033,5,3
+Evolution B1,5000033,6,2
+Evolution B1,5000033,7,2
+Evolution B1,5000033,8,2
+Evolution B1,5000033,9,2
+Evolution B1,5000033,10,2
+Evolution B1,5000033,11,2
+Evolution B1,5000033,12,1
+Evolution B1,5000033,13,1
+Evolution B1,5000033,14,1
+Evolution B1,5000033,15,1
+Evolution B1,5000033,16,1
+Evolution B1,5000033,17,1
+Evolution B1,5000034,1,3
+Evolution B1,5000034,2,3
+Evolution B1,5000034,3,3
+Evolution B1,5000034,4,3
+Evolution B1,5000034,5,3
+Evolution B1,5000034,6,3
+Evolution B1,5000034,7,3
+Evolution B1,5000034,8,3
+Evolution B1,5000034,9,3
+Evolution B1,5000034,10,3
+Evolution B1,5000034,11,3
+Evolution B1,5000034,12,3
+Evolution B1,5000034,13,3
+Evolution B1,5000034,14,3
+Evolution B1,5000034,15,3
+Evolution B1,5000034,16,3
+Evolution B1,5000034,17,3
+Evolution B1,5000034,18,3
+Evolution B1,5000034,19,3
+Evolution B1,5000034,20,3
+Evolution B1,5000034,21,3
+Evolution B1,5000034,22,3
+Evolution B1,5000035,1,3
+Evolution B1,5000035,2,3
+Evolution B1,5000035,3,3
+Evolution B1,5000035,4,3
+Evolution B1,5000035,5,3
+Evolution B1,5000035,6,3
+Evolution B1,5000035,7,3
+Evolution B1,5000035,8,3
+Evolution B1,5000035,9,3
+Evolution B1,5000035,10,3
+Evolution B1,5000035,11,3
+Evolution B1,5000035,12,3
+Evolution B1,5000035,13,3
+Evolution B1,5000035,14,3
+Evolution B1,5000035,15,3
+Evolution B1,5000035,16,3
+Evolution B1,5000035,17,3
+Evolution B1,5000035,18,3
+Evolution B1,5000035,19,3
+Evolution B1,5000035,20,3
+Evolution B1,5000035,21,3
+Evolution B1,5000035,22,3
+Evolution B1,5000035,23,3
+Evolution B1,5000036,1,3
+Evolution B1,5000036,2,3
+Evolution B1,5000036,3,3
+Evolution B1,5000036,4,3
+Evolution B1,5000036,5,2
+Evolution B1,5000036,6,2
+Evolution B1,5000036,7,2
+Evolution B1,5000036,8,2
+Evolution B1,5000036,9,2
+Evolution B1,5000036,10,2
+Evolution B1,5000036,11,2
+Evolution B1,5000036,12,2
+Evolution B1,5000036,13,2
+Evolution B1,5000036,14,2
+Evolution B1,5000036,15,2
+Evolution B1,5000036,16,2
+Evolution B1,5000036,17,2
+Evolution B1,5000037,1,3
+Evolution B1,5000037,2,3
+Evolution B1,5000037,3,3
+Evolution B1,5000037,4,3
+Evolution B1,5000037,5,2
+Evolution B1,5000037,6,2
+Evolution B1,5000037,7,2
+Evolution B1,5000037,8,2
+Evolution B1,5000037,9,2
+Evolution B1,5000037,10,2
+Evolution B1,5000037,11,2
+Evolution B1,5000037,12,2
+Evolution B1,5000037,13,2
+Evolution B1,5000037,14,2
+Evolution B1,5000037,15,2
+Evolution B1,5000037,16,2
+Evolution B1,5000037,17,2
+Evolution B1,5000037,18,2
+Evolution B1,5000038,1,3
+Evolution B1,5000038,2,3
+Evolution B1,5000038,3,3
+Evolution B1,5000038,4,3
+Evolution B1,5000038,5,3
+Evolution B1,5000038,6,3
+Evolution B1,5000038,7,3
+Evolution B1,5000038,8,3
+Evolution B1,5000038,9,3
+Evolution B1,5000038,10,3
+Evolution B1,5000038,11,3
+Evolution B1,5000038,12,2
+Evolution B1,5000038,13,2
+Evolution B1,5000038,14,2
+Evolution B1,5000038,15,2
+Evolution B1,5000038,16,2
+Evolution B1,5000038,17,2
+Evolution B1,5000038,18,2
+Evolution B1,5000038,19,1
+Evolution B1,5000039,1,3
+Evolution B1,5000039,2,3
+Evolution B1,5000039,3,3
+Evolution B1,5000039,4,3
+Evolution B1,5000039,5,3
+Evolution B1,5000039,6,3
+Evolution B1,5000039,7,3
+Evolution B1,5000039,8,3
+Evolution B1,5000039,9,3
+Evolution B1,5000039,10,3
+Evolution B1,5000039,11,3
+Evolution B1,5000039,12,3
+Evolution B1,5000039,13,3
+Evolution B1,5000039,14,3
+Evolution B1,5000039,15,2
+Evolution B1,5000039,16,2
+Evolution B1,5000039,17,2
+Evolution B1,5000039,18,2
+Evolution B1,5000039,19,2
+Evolution B1,5000039,20,2
+Evolution B1,5000040,1,3
+Evolution B1,5000040,2,3
+Evolution B1,5000040,3,3
+Evolution B1,5000040,4,3
+Evolution B1,5000040,5,3
+Evolution B1,5000040,6,3
+Evolution B1,5000040,7,3
+Evolution B1,5000040,8,3
+Evolution B1,5000040,9,3
+Evolution B1,5000040,10,3
+Evolution B1,5000040,11,3
+Evolution B1,5000040,12,3
+Evolution B1,5000040,13,3
+Evolution B1,5000040,14,3
+Evolution B1,5000040,15,3
+Evolution B1,5000040,16,3
+Evolution B1,5000040,17,3
+Evolution B1,5000040,18,3
+Evolution B1,5000040,19,3
+Evolution B1,5000040,20,3
+Evolution B1,5000040,21,3
+Evolution B1,5000040,22,3
+Evolution B1,5000040,23,3
+Evolution B1,5000040,24,2
+Evolution B1,5000041,1,3
+Evolution B1,5000041,2,3
+Evolution B1,5000041,3,3
+Evolution B1,5000041,4,3
+Evolution B1,5000041,5,3
+Evolution B1,5000041,6,3
+Evolution B1,5000041,7,3
+Evolution B1,5000041,8,3
+Evolution B1,5000041,9,3
+Evolution B1,5000041,10,3
+Evolution B1,5000041,11,3
+Evolution B1,5000041,12,3
+Evolution B1,5000041,13,3
+Evolution B1,5000041,14,3
+Evolution B1,5000041,15,3
+Evolution B1,5000041,16,3
+Evolution B1,5000041,17,3
+Evolution B1,5000041,18,3
+Evolution B1,5000041,19,2
+Evolution B1,5000042,1,3
+Evolution B1,5000042,2,3
+Evolution B1,5000042,3,3
+Evolution B1,5000042,4,3
+Evolution B1,5000042,5,2
+Evolution B1,5000042,6,2
+Evolution B1,5000042,7,2
+Evolution B1,5000042,8,2
+Evolution B1,5000042,9,2
+Evolution B1,5000042,10,2
+Evolution B1,5000042,11,2
+Evolution B1,5000042,12,2
+Evolution B1,5000042,13,1
+Evolution B1,5000042,14,1
+Evolution B1,5000043,1,3
+Evolution B1,5000043,2,3
+Evolution B1,5000043,3,3
+Evolution B1,5000043,4,3
+Evolution B1,5000043,5,3
+Evolution B1,5000043,6,3
+Evolution B1,5000043,7,3
+Evolution B1,5000043,8,3
+Evolution B1,5000043,9,3
+Evolution B1,5000043,10,3
+Evolution B1,5000043,11,3
+Evolution B1,5000043,12,3
+Evolution B1,5000043,13,3
+Evolution B1,5000043,14,3
+Evolution B1,5000043,15,3
+Evolution B1,5000043,16,3
+Evolution B1,5000043,17,3
+Evolution B1,5000043,18,3
+Evolution B1,5000043,19,3
+Evolution B1,5000043,20,3
+Evolution B1,5000043,21,3
+Evolution B1,5000043,22,3
+Evolution B1,5000043,23,2
+Evolution B1,5000044,1,3
+Evolution B1,5000044,2,3
+Evolution B1,5000044,3,3
+Evolution B1,5000044,4,3
+Evolution B1,5000044,5,3
+Evolution B1,5000044,6,2
+Evolution B1,5000044,7,2
+Evolution B1,5000044,8,2
+Evolution B1,5000044,9,2
+Evolution B1,5000044,10,2
+Evolution B1,5000044,11,2
+Evolution B1,5000044,12,2
+Evolution B1,5000044,13,1
+Evolution B1,5000044,14,1
+Evolution B1,5000044,15,1
+Evolution B1,5000044,16,1
+Evolution B1,5000045,1,3
+Evolution B1,5000045,2,3
+Evolution B1,5000045,3,3
+Evolution B1,5000045,4,3
+Evolution B1,5000045,5,3
+Evolution B1,5000045,6,3
+Evolution B1,5000045,7,3
+Evolution B1,5000045,8,2
+Evolution B1,5000045,9,2
+Evolution B1,5000045,10,2
+Evolution B1,5000045,11,2
+Evolution B1,5000045,12,2
+Evolution B1,5000045,13,2
+Evolution B1,5000045,14,2
+Evolution B1,5000045,15,2
+Evolution B1,5000045,16,2
+Evolution B1,5000045,17,2
+Evolution B1,5000045,18,2
+Evolution B1,5000045,19,2
+Evolution B1,5000045,20,2
+Evolution B1,5000046,1,3
+Evolution B1,5000046,2,3
+Evolution B1,5000046,3,3
+Evolution B1,5000046,4,3
+Evolution B1,5000046,5,3
+Evolution B1,5000046,6,3
+Evolution B1,5000046,7,3
+Evolution B1,5000046,8,3
+Evolution B1,5000046,9,3
+Evolution B1,5000046,10,3
+Evolution B1,5000046,11,3
+Evolution B1,5000046,12,3
+Evolution B1,5000046,13,3
+Evolution B1,5000046,14,2
+Evolution B1,5000046,15,2
+Evolution B1,5000046,16,2
+Evolution B1,5000046,17,2
+Evolution B1,5000046,18,2
+Evolution B1,5000046,19,2
+Evolution B1,5000046,20,2
+Evolution B1,5000046,21,1
+Evolution B1,5000047,1,3
+Evolution B1,5000047,2,3
+Evolution B1,5000047,3,3
+Evolution B1,5000047,4,3
+Evolution B1,5000047,5,3
+Evolution B1,5000047,6,3
+Evolution B1,5000047,7,3
+Evolution B1,5000047,8,3
+Evolution B1,5000047,9,3
+Evolution B1,5000047,10,3
+Evolution B1,5000047,11,3
+Evolution B1,5000047,12,3
+Evolution B1,5000047,13,2
+Evolution B1,5000047,14,2
+Evolution B1,5000047,15,2
+Evolution B1,5000047,16,2
+Evolution B1,5000048,1,3
+Evolution B1,5000048,2,3
+Evolution B1,5000048,3,3
+Evolution B1,5000048,4,3
+Evolution B1,5000048,5,3
+Evolution B1,5000048,6,3
+Evolution B1,5000048,7,3
+Evolution B1,5000048,8,3
+Evolution B1,5000048,9,3
+Evolution B1,5000048,10,3
+Evolution B1,5000048,11,3
+Evolution B1,5000048,12,3
+Evolution B1,5000048,13,3
+Evolution B1,5000048,14,3
+Evolution B1,5000048,15,3
+Evolution B1,5000048,16,3
+Evolution B1,5000048,17,3
+Evolution B1,5000048,18,3
+Evolution B1,5000048,19,2
+Evolution B1,5000048,20,2
+Evolution B1,5000049,1,3
+Evolution B1,5000049,2,3
+Evolution B1,5000049,3,3
+Evolution B1,5000049,4,3
+Evolution B1,5000049,5,3
+Evolution B1,5000049,6,3
+Evolution B1,5000049,7,3
+Evolution B1,5000049,8,3
+Evolution B1,5000049,9,3
+Evolution B1,5000049,10,2
+Evolution B1,5000049,11,2
+Evolution B1,5000049,12,2
+Evolution B1,5000049,13,2
+Evolution B1,5000049,14,2
+Evolution B1,5000049,15,2
+Evolution B1,5000049,16,2
+Evolution B1,5000049,17,2
+Evolution B1,5000049,18,1
+Evolution B1,5000049,19,1
+Evolution B1,5000050,1,3
+Evolution B1,5000050,2,3
+Evolution B1,5000050,3,3
+Evolution B1,5000050,4,2
+Evolution B1,5000050,5,1
+Evolution B1,5000050,6,1
+Evolution B1,5000050,7,1
+Evolution B1,5000050,8,1
+Evolution B1,5000051,1,3
+Evolution B1,5000051,2,3
+Evolution B1,5000051,3,3
+Evolution B1,5000051,4,2
+Evolution B1,5000051,5,2
+Evolution B1,5000051,6,2
+Evolution B1,5000051,7,2
+Evolution B1,5000051,8,2
+Evolution B1,5000051,9,2
+Evolution B1,5000051,10,2
+Evolution B1,5000051,11,1
+Evolution B1,5000051,12,1
+Evolution B1,5000051,13,1
+Evolution B1,5000052,1,3
+Evolution B1,5000052,2,3
+Evolution B1,5000052,3,3
+Evolution B1,5000052,4,3
+Evolution B1,5000052,5,3
+Evolution B1,5000052,6,3
+Evolution B1,5000052,7,3
+Evolution B1,5000052,8,3
+Evolution B1,5000052,9,3
+Evolution B1,5000052,10,3
+Evolution B1,5000052,11,3
+Evolution B1,5000052,12,3
+Evolution B1,5000052,13,3
+Evolution B1,5000052,14,3
+Evolution B1,5000052,15,3
+Evolution B1,5000052,16,3
+Evolution B1,5000052,17,3
+Evolution B1,5000052,18,3
+Evolution B1,5000052,19,3
+Evolution B1,5000052,20,3
+Evolution B1,5000052,21,3
+Evolution B1,5000053,1,3
+Evolution B1,5000053,2,3
+Evolution B1,5000053,3,3
+Evolution B1,5000053,4,3
+Evolution B1,5000053,5,3
+Evolution B1,5000053,6,3
+Evolution B1,5000053,7,3
+Evolution B1,5000053,8,3
+Evolution B1,5000053,9,3
+Evolution B1,5000053,10,3
+Evolution B1,5000053,11,3
+Evolution B1,5000053,12,3
+Evolution B1,5000053,13,2
+Evolution B1,5000053,14,2
+Evolution B1,5000053,15,1
+Evolution B1,5000054,1,3
+Evolution B1,5000054,2,3
+Evolution B1,5000054,3,3
+Evolution B1,5000054,4,3
+Evolution B1,5000054,5,3
+Evolution B1,5000054,6,3
+Evolution B1,5000054,7,3
+Evolution B1,5000054,8,3
+Evolution B1,5000054,9,3
+Evolution B1,5000054,10,1
+Evolution B1,5000054,11,1
+Evolution B1,5000055,1,3
+Evolution B1,5000055,2,3
+Evolution B1,5000055,3,3
+Evolution B1,5000055,4,3
+Evolution B1,5000055,5,3
+Evolution B1,5000055,6,3
+Evolution B1,5000055,7,3
+Evolution B1,5000055,8,3
+Evolution B1,5000055,9,3
+Evolution B1,5000055,10,3
+Evolution B1,5000055,11,3
+Evolution B1,5000055,12,3
+Evolution B1,5000055,13,3
+Evolution B1,5000055,14,2
+Evolution B1,5000055,15,2
+Evolution B1,5000055,16,2
+Evolution B1,5000055,17,2
+Evolution B1,5000055,18,2
+Evolution B1,5000055,19,2
+Evolution B1,5000055,20,1
+Evolution B1,5000055,21,1
+Evolution B1,5000056,1,3
+Evolution B1,5000056,2,3
+Evolution B1,5000056,3,3
+Evolution B1,5000056,4,3
+Evolution B1,5000056,5,3
+Evolution B1,5000056,6,3
+Evolution B1,5000056,7,3
+Evolution B1,5000056,8,3
+Evolution B1,5000056,9,3
+Evolution B1,5000056,10,2
+Evolution B1,5000056,11,2
+Evolution B1,5000056,12,2
+Evolution B1,5000056,13,2
+Evolution B1,5000056,14,2
+Evolution B1,5000056,15,2
+Evolution B1,5000056,16,2
+Evolution B1,5000056,17,2
+Evolution B1,5000056,18,2
+Evolution B1,5000057,1,3
+Evolution B1,5000057,2,3
+Evolution B1,5000057,3,3
+Evolution B1,5000057,4,1
+Evolution B1,5000058,1,3
+Evolution B1,5000058,2,3
+Evolution B1,5000058,3,3
+Evolution B1,5000058,4,2
+Evolution B1,5000058,5,2
+Evolution B1,5000058,6,2
+Evolution B1,5000058,7,2
+Evolution B1,5000058,8,2
+Evolution B1,5000058,9,2
+Evolution B1,5000058,10,2
+Evolution B1,5000058,11,2
+Evolution B1,5000058,12,2
+Evolution B1,5000058,13,2
+Evolution B1,5000058,14,2
+Evolution B1,5000058,15,2
+Evolution B1,5000058,16,2
+Evolution B1,5000058,17,2
+Evolution B1,5000058,18,2
+Evolution B1,5000059,1,3
+Evolution B1,5000059,2,3
+Evolution B1,5000059,3,3
+Evolution B1,5000059,4,3
+Evolution B1,5000059,5,3
+Evolution B1,5000059,6,3
+Evolution B1,5000059,7,3
+Evolution B1,5000059,8,3
+Evolution B1,5000059,9,3
+Evolution B1,5000059,10,3
+Evolution B1,5000059,11,3
+Evolution B1,5000059,12,3
+Evolution B1,5000059,13,3
+Evolution B1,5000059,14,3
+Evolution B1,5000059,15,3
+Evolution B1,5000059,16,3
+Evolution B1,5000059,17,3
+Evolution B1,5000059,18,3
+Evolution B1,5000059,19,3
+Evolution B1,5000059,20,3
+Evolution B1,5000059,21,3
+Evolution B1,5000059,22,3
+Evolution B1,5000059,23,3
+Evolution B1,5000059,24,1
+Evolution B1,5000060,1,3
+Evolution B1,5000060,2,3
+Evolution B1,5000060,3,3
+Evolution B1,5000060,4,2
+Evolution B1,5000060,5,2
+Evolution B1,5000060,6,2
+Evolution B1,5000060,7,2
+Evolution B1,5000060,8,2
+Evolution B1,5000060,9,2
+Evolution B1,5000060,10,2
+Evolution B1,5000060,11,2
+Evolution B1,5000060,12,2
+Evolution B1,5000060,13,2
+Evolution B1,5000060,14,1
+Evolution B1,5000061,1,3
+Evolution B1,5000061,2,3
+Evolution B1,5000061,3,3
+Evolution B1,5000061,4,3
+Evolution B1,5000061,5,3
+Evolution B1,5000061,6,3
+Evolution B1,5000061,7,3
+Evolution B1,5000061,8,3
+Evolution B1,5000061,9,3
+Evolution B1,5000061,10,3
+Evolution B1,5000061,11,3
+Evolution B1,5000061,12,3
+Evolution B1,5000061,13,3
+Evolution B1,5000061,14,3
+Evolution B1,5000061,15,3
+Evolution B1,5000061,16,2
+Evolution B1,5000061,17,2
+Evolution B1,5000061,18,2
+Evolution B1,5000061,19,2
+Evolution B1,5000061,20,1
+Evolution B1,5000062,1,3
+Evolution B1,5000062,2,3
+Evolution B1,5000062,3,3
+Evolution B1,5000062,4,3
+Evolution B1,5000062,5,1
+Evolution B1,5000062,6,1
+Evolution B1,5000063,1,3
+Evolution B1,5000063,2,3
+Evolution B1,5000063,3,3
+Evolution B1,5000063,4,1
+Evolution B1,5000063,5,1
+Evolution B1,5000063,6,1
+Evolution B1,5000063,7,1
+Evolution B1,5000063,8,1
+Evolution B1,5000063,9,1
+Evolution B1,5000064,1,3
+Evolution B1,5000064,2,3
+Evolution B1,5000064,3,3
+Evolution B1,5000064,4,3
+Evolution B1,5000064,5,3
+Evolution B1,5000064,6,2
+Evolution B1,5000064,7,2
+Evolution B1,5000064,8,2
+Evolution B1,5000064,9,1
+Evolution B1,5000064,10,1
+Evolution B1,5000064,11,1
+Evolution B1,5000064,12,1
+Evolution B1,5000064,13,1
+Evolution B1,5000064,14,1
+Evolution B1,5000064,15,1
+Evolution B1,5000064,16,1
+Evolution B1,5000064,17,1
+Evolution B1,5000065,1,3
+Evolution B1,5000065,2,3
+Evolution B1,5000065,3,3
+Evolution B1,5000065,4,3
+Evolution B1,5000065,5,2
+Evolution B1,5000065,6,2
+Evolution B1,5000065,7,2
+Evolution B1,5000065,8,2
+Evolution B1,5000065,9,2
+Evolution B1,5000065,10,2
+Evolution B1,5000065,11,2
+Evolution B1,5000065,12,2
+Evolution B1,5000065,13,2
+Evolution B1,5000065,14,2
+Evolution B1,5000065,15,2
+Evolution B1,5000065,16,2
+Evolution B1,5000065,17,2
+Evolution B1,5000065,18,2
+Evolution B1,5000065,19,2
+Evolution B1,5000066,1,3
+Evolution B1,5000066,2,3
+Evolution B1,5000066,3,3
+Evolution B1,5000066,4,3
+Evolution B1,5000066,5,3
+Evolution B1,5000066,6,3
+Evolution B1,5000066,7,3
+Evolution B1,5000066,8,3
+Evolution B1,5000066,9,3
+Evolution B1,5000066,10,3
+Evolution B1,5000066,11,3
+Evolution B1,5000066,12,3
+Evolution B1,5000066,13,3
+Evolution B1,5000066,14,3
+Evolution B1,5000066,15,3
+Evolution B1,5000066,16,3
+Evolution B1,5000066,17,3
+Evolution B1,5000066,18,3
+Evolution B1,5000066,19,3
+Evolution B1,5000066,20,3
+Evolution B1,5000067,1,3
+Evolution B1,5000067,2,3
+Evolution B1,5000067,3,3
+Evolution B1,5000067,4,3
+Evolution B1,5000067,5,3
+Evolution B1,5000067,6,3
+Evolution B1,5000067,7,3
+Evolution B1,5000067,8,3
+Evolution B1,5000067,9,3
+Evolution B1,5000067,10,3
+Evolution B1,5000067,11,3
+Evolution B1,5000067,12,3
+Evolution B1,5000067,13,3
+Evolution B1,5000067,14,3
+Evolution B1,5000067,15,3
+Evolution B1,5000067,16,3
+Evolution B1,5000067,17,3
+Evolution B1,5000067,18,3
+Evolution B1,5000067,19,3
+Evolution B1,5000067,20,3
+Evolution B1,5000067,21,3
+Evolution B1,5000067,22,3
+Evolution B1,5000067,23,2
+Evolution B1,5000068,1,3
+Evolution B1,5000068,2,3
+Evolution B1,5000068,3,3
+Evolution B1,5000068,4,3
+Evolution B1,5000068,5,3
+Evolution B1,5000068,6,3
+Evolution B1,5000068,7,3
+Evolution B1,5000068,8,3
+Evolution B1,5000068,9,3
+Evolution B1,5000068,10,3
+Evolution B1,5000068,11,3
+Evolution B1,5000068,12,3
+Evolution B1,5000068,13,3
+Evolution B1,5000068,14,3
+Evolution B1,5000068,15,3
+Evolution B1,5000068,16,3
+Evolution B1,5000068,17,3
+Evolution B1,5000068,18,2
+Evolution B1,5000068,19,2
+Evolution B1,5000068,20,2
+Evolution B1,5000068,21,1
+Evolution B1,5000069,1,3
+Evolution B1,5000069,2,3
+Evolution B1,5000069,3,3
+Evolution B1,5000069,4,3
+Evolution B1,5000069,5,3
+Evolution B1,5000069,6,3
+Evolution B1,5000069,7,3
+Evolution B1,5000069,8,3
+Evolution B1,5000069,9,3
+Evolution B1,5000069,10,3
+Evolution B1,5000069,11,3
+Evolution B1,5000069,12,3
+Evolution B1,5000069,13,3
+Evolution B1,5000069,14,3
+Evolution B1,5000069,15,3
+Evolution B1,5000069,16,3
+Evolution B1,5000069,17,3
+Evolution B1,5000069,18,3
+Evolution B1,5000069,19,3
+Evolution B1,5000069,20,3
+Evolution B1,5000069,21,3
+Evolution B1,5000069,22,3
+Evolution B1,5000069,23,3
+Evolution B1,5000069,24,3
+Evolution B1,5000070,1,3
+Evolution B1,5000070,2,3
+Evolution B1,5000070,3,3
+Evolution B1,5000070,4,3
+Evolution B1,5000070,5,2
+Evolution B1,5000070,6,2
+Evolution B1,5000070,7,2
+Evolution B1,5000070,8,2
+Evolution B1,5000070,9,2
+Evolution B1,5000070,10,2
+Evolution B1,5000070,11,2
+Evolution B1,5000070,12,1
+Evolution B1,5000070,13,1
+Evolution B1,5000070,14,1
+Evolution B1,5000070,15,1
+Evolution B1,5000070,16,1
+Evolution B1,5000070,17,1
+Evolution B1,5000071,1,3
+Evolution B1,5000071,2,3
+Evolution B1,5000071,3,3
+Evolution B1,5000071,4,3
+Evolution B1,5000071,5,3
+Evolution B1,5000071,6,3
+Evolution B1,5000071,7,3
+Evolution B1,5000071,8,3
+Evolution B1,5000071,9,3
+Evolution B1,5000071,10,3
+Evolution B1,5000071,11,3
+Evolution B1,5000071,12,3
+Evolution B1,5000071,13,3
+Evolution B1,5000071,14,3
+Evolution B1,5000071,15,3
+Evolution B1,5000071,16,3
+Evolution B1,5000071,17,3
+Evolution B1,5000071,18,3
+Evolution B1,5000071,19,3
+Evolution B1,5000071,20,3
+Evolution B1,5000071,21,3
+Evolution B1,5000071,22,3
+Evolution B1,5000071,23,3
+Evolution B1,5000072,1,3
+Evolution B1,5000072,2,3
+Evolution B1,5000072,3,3
+Evolution B1,5000072,4,3
+Evolution B1,5000072,5,3
+Evolution B1,5000072,6,3
+Evolution B1,5000072,7,3
+Evolution B1,5000072,8,3
+Evolution B1,5000072,9,3
+Evolution B1,5000072,10,3
+Evolution B1,5000072,11,3
+Evolution B1,5000072,12,2
+Evolution B1,5000072,13,2
+Evolution B1,5000072,14,1
+Evolution B1,5000072,15,1
+Evolution B1,5000073,1,3
+Evolution B1,5000073,2,3
+Evolution B1,5000073,3,3
+Evolution B1,5000073,4,1
+Evolution B1,5000073,5,1
+Evolution B1,5000073,6,1
+Evolution B1,5000073,7,1
+Evolution B1,5000073,8,1
+Evolution B1,5000073,9,1
+Evolution B1,5000073,10,1
+Evolution B1,5000073,11,1
+Evolution B1,5000073,12,1
+Evolution B1,5000073,13,1
+Evolution B1,5000073,14,1
+Evolution B1,5000074,1,3
+Evolution B1,5000074,2,3
+Evolution B1,5000074,3,3
+Evolution B1,5000074,4,3
+Evolution B1,5000074,5,3
+Evolution B1,5000074,6,3
+Evolution B1,5000074,7,3
+Evolution B1,5000074,8,2
+Evolution B1,5000074,9,2
+Evolution B1,5000074,10,2
+Evolution B1,5000074,11,2
+Evolution B1,5000074,12,2
+Evolution B1,5000074,13,2
+Evolution B1,5000074,14,2
+Evolution B1,5000075,1,3
+Evolution B1,5000075,2,3
+Evolution B1,5000075,3,3
+Evolution B1,5000075,4,3
+Evolution B1,5000075,5,3
+Evolution B1,5000075,6,3
+Evolution B1,5000075,7,3
+Evolution B1,5000075,8,3
+Evolution B1,5000075,9,3
+Evolution B1,5000075,10,3
+Evolution B1,5000075,11,3
+Evolution B1,5000075,12,3
+Evolution B1,5000075,13,3
+Evolution B1,5000075,14,3
+Evolution B1,5000075,15,3
+Evolution B1,5000075,16,3
+Evolution B1,5000075,17,3
+Evolution B1,5000075,18,3
+Evolution B1,5000075,19,3
+Evolution B1,5000075,20,3
+Evolution B1,5000075,21,3
+Evolution B1,5000075,22,3
+Evolution B1,5000075,23,3
+Evolution B1,5000075,24,3
+Evolution B1,5000075,25,2
+Evolution B1,5000076,1,3
+Evolution B1,5000076,2,3
+Evolution B1,5000076,3,3
+Evolution B1,5000076,4,3
+Evolution B1,5000076,5,3
+Evolution B1,5000076,6,3
+Evolution B1,5000076,7,3
+Evolution B1,5000076,8,2
+Evolution B1,5000076,9,2
+Evolution B1,5000076,10,2
+Evolution B1,5000076,11,2
+Evolution B1,5000076,12,2
+Evolution B1,5000076,13,2
+Evolution B1,5000076,14,2
+Evolution B1,5000076,15,2
+Evolution B1,5000076,16,2
+Evolution B1,5000076,17,2
+Evolution B1,5000076,18,1
+Evolution B1,5000077,1,3
+Evolution B1,5000077,2,3
+Evolution B1,5000077,3,3
+Evolution B1,5000077,4,3
+Evolution B1,5000077,5,3
+Evolution B1,5000077,6,3
+Evolution B1,5000077,7,3
+Evolution B1,5000077,8,3
+Evolution B1,5000077,9,3
+Evolution B1,5000077,10,3
+Evolution B1,5000077,11,3
+Evolution B1,5000077,12,3
+Evolution B1,5000077,13,3
+Evolution B1,5000077,14,3
+Evolution B1,5000077,15,3
+Evolution B1,5000077,16,3
+Evolution B1,5000077,17,3
+Evolution B1,5000077,18,3
+Evolution B1,5000077,19,3
+Evolution B1,5000077,20,3
+Evolution B1,5000077,21,3
+Evolution B1,5000077,22,1
+Evolution B1,5000078,1,3
+Evolution B1,5000078,2,3
+Evolution B1,5000078,3,3
+Evolution B1,5000078,4,3
+Evolution B1,5000078,5,3
+Evolution B1,5000078,6,3
+Evolution B1,5000078,7,3
+Evolution B1,5000078,8,3
+Evolution B1,5000078,9,3
+Evolution B1,5000078,10,3
+Evolution B1,5000078,11,3
+Evolution B1,5000078,12,3
+Evolution B1,5000078,13,3
+Evolution B1,5000078,14,3
+Evolution B1,5000078,15,3
+Evolution B1,5000078,16,3
+Evolution B1,5000078,17,3
+Evolution B1,5000078,18,3
+Evolution B1,5000078,19,3
+Evolution B1,5000078,20,3
+Evolution B1,5000078,21,3
+Evolution B1,5000078,22,3
+Evolution B1,5000078,23,3
+Evolution B1,5000078,24,1
+Evolution B1,5000079,1,3
+Evolution B1,5000079,2,3
+Evolution B1,5000079,3,3
+Evolution B1,5000079,4,3
+Evolution B1,5000079,5,2
+Evolution B1,5000079,6,1
+Evolution B1,5000079,7,1
+Evolution B1,5000080,1,3
+Evolution B1,5000080,2,3
+Evolution B1,5000080,3,3
+Evolution B1,5000080,4,3
+Evolution B1,5000080,5,2
+Evolution B1,5000080,6,2
+Evolution B1,5000080,7,2
+Evolution B1,5000080,8,2
+Evolution B1,5000080,9,2
+Evolution B1,5000080,10,2
+Evolution B1,5000080,11,2
+Evolution B1,5000080,12,2
+Evolution B1,5000080,13,2
+Evolution B1,5000080,14,2
+Evolution B1,5000080,15,2
+Evolution B1,5000080,16,2
+Evolution B1,5000080,17,2
+Evolution B1,5000080,18,2
+Evolution B1,5000080,19,2
+Evolution B1,5000080,20,1
+Evolution B1,5000081,1,3
+Evolution B1,5000081,2,3
+Evolution B1,5000081,3,3
+Evolution B1,5000081,4,2
+Evolution B1,5000081,5,2
+Evolution B1,5000081,6,2
+Evolution B1,5000081,7,2
+Evolution B1,5000081,8,2
+Evolution B1,5000081,9,2
+Evolution B1,5000081,10,2
+Evolution B1,5000081,11,2
+Evolution B1,5000081,12,2
+Evolution B1,5000081,13,2
+Evolution B1,5000081,14,2
+Evolution B1,5000081,15,2
+Evolution B1,5000081,16,2
+Evolution B1,5000081,17,2
+Evolution B1,5000081,18,2
+Evolution B1,5000081,19,2
+Evolution B1,5000082,1,3
+Evolution B1,5000082,2,3
+Evolution B1,5000082,3,3
+Evolution B1,5000082,4,3
+Evolution B1,5000082,5,3
+Evolution B1,5000082,6,3
+Evolution B1,5000082,7,3
+Evolution B1,5000082,8,3
+Evolution B1,5000082,9,3
+Evolution B1,5000082,10,3
+Evolution B1,5000082,11,3
+Evolution B1,5000082,12,3
+Evolution B1,5000082,13,3
+Evolution B1,5000082,14,3
+Evolution B1,5000082,15,2
+Evolution B1,5000082,16,2
+Evolution B1,5000082,17,2
+Evolution B1,5000082,18,1
+Evolution B1,5000083,1,3
+Evolution B1,5000083,2,3
+Evolution B1,5000083,3,3
+Evolution B1,5000083,4,2
+Evolution B1,5000083,5,2
+Evolution B1,5000083,6,1
+Evolution B1,5000083,7,1
+Evolution B1,5000083,8,1
+Evolution B1,5000083,9,1
+Evolution B1,5000084,1,3
+Evolution B1,5000084,2,3
+Evolution B1,5000084,3,3
+Evolution B1,5000084,4,2
+Evolution B1,5000084,5,1
+Evolution B1,5000084,6,1
+Evolution B1,5000084,7,1
+Evolution B1,5000084,8,1
+Evolution B1,5000084,9,1
+Evolution B1,5000084,10,1
+Evolution B1,5000084,11,1
+Evolution B1,5000084,12,1
+Evolution B1,5000084,13,1
+Evolution B1,5000084,14,1
+Evolution B1,5000084,15,1
+Evolution B1,5000084,16,1
+Evolution B1,5000085,1,3
+Evolution B1,5000085,2,3
+Evolution B1,5000085,3,3
+Evolution B1,5000085,4,3
+Evolution B1,5000085,5,3
+Evolution B1,5000085,6,3
+Evolution B1,5000085,7,3
+Evolution B1,5000085,8,3
+Evolution B1,5000085,9,3
+Evolution B1,5000085,10,3
+Evolution B1,5000085,11,3
+Evolution B1,5000085,12,3
+Evolution B1,5000085,13,3
+Evolution B1,5000085,14,3
+Evolution B1,5000085,15,3
+Evolution B1,5000085,16,3
+Evolution B1,5000085,17,3
+Evolution B1,5000085,18,3
+Evolution B1,5000085,19,3
+Evolution B1,5000085,20,3
+Evolution B1,5000085,21,3
+Evolution B1,5000086,1,3
+Evolution B1,5000086,2,3
+Evolution B1,5000086,3,3
+Evolution B1,5000086,4,3
+Evolution B1,5000086,5,2
+Evolution B1,5000086,6,2
+Evolution B1,5000086,7,2
+Evolution B1,5000086,8,2
+Evolution B1,5000086,9,2
+Evolution B1,5000086,10,2
+Evolution B1,5000086,11,2
+Evolution B1,5000086,12,2
+Evolution B1,5000086,13,2
+Evolution B1,5000086,14,2
+Evolution B1,5000086,15,2
+Evolution B1,5000086,16,1
+Evolution B1,5000087,1,3
+Evolution B1,5000087,2,3
+Evolution B1,5000087,3,3
+Evolution B1,5000087,4,3
+Evolution B1,5000087,5,3
+Evolution B1,5000087,6,3
+Evolution B1,5000087,7,3
+Evolution B1,5000087,8,3
+Evolution B1,5000087,9,3
+Evolution B1,5000087,10,3
+Evolution B1,5000087,11,3
+Evolution B1,5000087,12,3
+Evolution B1,5000087,13,3
+Evolution B1,5000087,14,2
+Evolution B1,5000087,15,2
+Evolution B1,5000087,16,2
+Evolution B1,5000087,17,2
+Evolution B1,5000087,18,2
+Evolution B1,5000087,19,2
+Evolution B1,5000088,1,3
+Evolution B1,5000088,2,3
+Evolution B1,5000088,3,3
+Evolution B1,5000088,4,3
+Evolution B1,5000088,5,3
+Evolution B1,5000088,6,3
+Evolution B1,5000088,7,3
+Evolution B1,5000088,8,3
+Evolution B1,5000088,9,3
+Evolution B1,5000088,10,3
+Evolution B1,5000088,11,3
+Evolution B1,5000088,12,3
+Evolution B1,5000088,13,3
+Evolution B1,5000088,14,3
+Evolution B1,5000088,15,3
+Evolution B1,5000088,16,3
+Evolution B1,5000088,17,3
+Evolution B1,5000088,18,3
+Evolution B1,5000088,19,3
+Evolution B1,5000088,20,3
+Evolution B1,5000088,21,3
+Evolution B1,5000089,1,3
+Evolution B1,5000089,2,3
+Evolution B1,5000089,3,3
+Evolution B1,5000089,4,3
+Evolution B1,5000089,5,3
+Evolution B1,5000089,6,3
+Evolution B1,5000089,7,3
+Evolution B1,5000089,8,3
+Evolution B1,5000089,9,3
+Evolution B1,5000089,10,3
+Evolution B1,5000089,11,3
+Evolution B1,5000089,12,3
+Evolution B1,5000089,13,3
+Evolution B1,5000089,14,3
+Evolution B1,5000089,15,3
+Evolution B1,5000089,16,3
+Evolution B1,5000089,17,3
+Evolution B1,5000089,18,3
+Evolution B1,5000089,19,3
+Evolution B1,5000089,20,3
+Evolution B1,5000089,21,1
+Evolution B1,5000090,1,3
+Evolution B1,5000090,2,3
+Evolution B1,5000090,3,3
+Evolution B1,5000090,4,3
+Evolution B1,5000090,5,3
+Evolution B1,5000090,6,3
+Evolution B1,5000090,7,3
+Evolution B1,5000090,8,3
+Evolution B1,5000090,9,3
+Evolution B1,5000090,10,3
+Evolution B1,5000090,11,3
+Evolution B1,5000090,12,3
+Evolution B1,5000090,13,3
+Evolution B1,5000090,14,3
+Evolution B1,5000090,15,3
+Evolution B1,5000090,16,3
+Evolution B1,5000090,17,3
+Evolution B1,5000090,18,3
+Evolution B1,5000090,19,2
+Evolution B1,5000090,20,2
+Evolution B1,5000091,1,3
+Evolution B1,5000091,2,3
+Evolution B1,5000091,3,3
+Evolution B1,5000091,4,3
+Evolution B1,5000091,5,3
+Evolution B1,5000091,6,3
+Evolution B1,5000091,7,3
+Evolution B1,5000091,8,3
+Evolution B1,5000091,9,3
+Evolution B1,5000091,10,3
+Evolution B1,5000091,11,3
+Evolution B1,5000091,12,3
+Evolution B1,5000091,13,3
+Evolution B1,5000091,14,3
+Evolution B1,5000091,15,3
+Evolution B1,5000091,16,3
+Evolution B1,5000091,17,3
+Evolution B1,5000091,18,3
+Evolution B1,5000091,19,3
+Evolution B1,5000091,20,3
+Evolution B1,5000092,1,3
+Evolution B1,5000092,2,3
+Evolution B1,5000092,3,3
+Evolution B1,5000092,4,3
+Evolution B1,5000092,5,3
+Evolution B1,5000092,6,3
+Evolution B1,5000092,7,3
+Evolution B1,5000092,8,3
+Evolution B1,5000092,9,3
+Evolution B1,5000092,10,3
+Evolution B1,5000092,11,3
+Evolution B1,5000092,12,3
+Evolution B1,5000092,13,3
+Evolution B1,5000092,14,3
+Evolution B1,5000092,15,3
+Evolution B1,5000092,16,3
+Evolution B1,5000092,17,3
+Evolution B1,5000092,18,3
+Evolution B1,5000092,19,3
+Evolution B1,5000092,20,3
+Evolution B1,5000092,21,3
+Evolution B1,5000092,22,3
+Evolution B1,5000092,23,3
+Evolution B1,5000093,1,3
+Evolution B1,5000093,2,3
+Evolution B1,5000093,3,3
+Evolution B1,5000093,4,3
+Evolution B1,5000093,5,3
+Evolution B1,5000093,6,3
+Evolution B1,5000093,7,3
+Evolution B1,5000093,8,3
+Evolution B1,5000093,9,3
+Evolution B1,5000093,10,3
+Evolution B1,5000093,11,2
+Evolution B1,5000093,12,2
+Evolution B1,5000093,13,2
+Evolution B1,5000093,14,2
+Evolution B1,5000093,15,2
+Evolution B1,5000093,16,1
+Evolution B1,5000094,1,3
+Evolution B1,5000094,2,3
+Evolution B1,5000094,3,3
+Evolution B1,5000094,4,2
+Evolution B1,5000094,5,2
+Evolution B1,5000094,6,2
+Evolution B1,5000094,7,2
+Evolution B1,5000094,8,2
+Evolution B1,5000094,9,2
+Evolution B1,5000094,10,2
+Evolution B1,5000094,11,2
+Evolution B1,5000094,12,2
+Evolution B1,5000094,13,2
+Evolution B1,5000094,14,2
+Evolution B1,5000094,15,2
+Evolution B1,5000094,16,2
+Evolution B1,5000094,17,2
+Evolution B1,5000094,18,2
+Evolution B1,5000094,19,2
+Evolution B1,5000095,1,3
+Evolution B1,5000095,2,3
+Evolution B1,5000095,3,3
+Evolution B1,5000095,4,3
+Evolution B1,5000095,5,3
+Evolution B1,5000095,6,3
+Evolution B1,5000095,7,3
+Evolution B1,5000095,8,3
+Evolution B1,5000095,9,3
+Evolution B1,5000095,10,3
+Evolution B1,5000095,11,3
+Evolution B1,5000095,12,3
+Evolution B1,5000095,13,3
+Evolution B1,5000095,14,3
+Evolution B1,5000095,15,3
+Evolution B1,5000095,16,3
+Evolution B1,5000095,17,3
+Evolution B1,5000095,18,3
+Evolution B1,5000095,19,3
+Evolution B1,5000095,20,3
+Evolution B1,5000095,21,3
+Evolution B1,5000096,1,3
+Evolution B1,5000096,2,3
+Evolution B1,5000096,3,3
+Evolution B1,5000096,4,3
+Evolution B1,5000096,5,3
+Evolution B1,5000096,6,3
+Evolution B1,5000096,7,3
+Evolution B1,5000096,8,3
+Evolution B1,5000096,9,3
+Evolution B1,5000096,10,3
+Evolution B1,5000096,11,3
+Evolution B1,5000096,12,3
+Evolution B1,5000096,13,3
+Evolution B1,5000096,14,3
+Evolution B1,5000096,15,3
+Evolution B1,5000096,16,3
+Evolution B1,5000096,17,3
+Evolution B1,5000096,18,3
+Evolution B1,5000096,19,3
+Evolution B1,5000096,20,3
+Evolution B1,5000096,21,2
+Evolution B1,5000096,22,1
+Evolution B1,5000097,1,3
+Evolution B1,5000097,2,3
+Evolution B1,5000097,3,3
+Evolution B1,5000097,4,3
+Evolution B1,5000097,5,3
+Evolution B1,5000097,6,3
+Evolution B1,5000097,7,3
+Evolution B1,5000097,8,3
+Evolution B1,5000097,9,3
+Evolution B1,5000097,10,3
+Evolution B1,5000097,11,3
+Evolution B1,5000097,12,3
+Evolution B1,5000097,13,3
+Evolution B1,5000097,14,3
+Evolution B1,5000097,15,3
+Evolution B1,5000097,16,2
+Evolution B1,5000097,17,2
+Evolution B1,5000097,18,2
+Evolution B1,5000097,19,2
+Evolution B1,5000097,20,2
+Evolution B1,5000097,21,1
+Evolution B1,5000098,1,3
+Evolution B1,5000098,2,3
+Evolution B1,5000098,3,3
+Evolution B1,5000098,4,3
+Evolution B1,5000098,5,3
+Evolution B1,5000098,6,3
+Evolution B1,5000098,7,2
+Evolution B1,5000098,8,2
+Evolution B1,5000098,9,2
+Evolution B1,5000098,10,2
+Evolution B1,5000098,11,2
+Evolution B1,5000098,12,2
+Evolution B1,5000098,13,2
+Evolution B1,5000098,14,2
+Evolution B1,5000098,15,2
+Evolution B1,5000098,16,2
+Evolution B1,5000098,17,2
+Evolution B1,5000098,18,2
+Evolution B1,5000098,19,2
+Evolution B1,5000099,1,3
+Evolution B1,5000099,2,3
+Evolution B1,5000099,3,3
+Evolution B1,5000099,4,3
+Evolution B1,5000099,5,3
+Evolution B1,5000099,6,3
+Evolution B1,5000099,7,2
+Evolution B1,5000099,8,2
+Evolution B1,5000099,9,2
+Evolution B1,5000099,10,2
+Evolution B1,5000099,11,2
+Evolution B1,5000099,12,2
+Evolution B1,5000099,13,2
+Evolution B1,5000099,14,2
+Evolution B1,5000099,15,2
+Evolution B1,5000099,16,2
+Evolution B1,5000099,17,2
+Evolution B1,5000100,1,3
+Evolution B1,5000100,2,3
+Evolution B1,5000100,3,3
+Evolution B1,5000100,4,3
+Evolution B1,5000100,5,3
+Evolution B1,5000100,6,3
+Evolution B1,5000100,7,3
+Evolution B1,5000100,8,2
+Evolution B1,5000100,9,2
+Evolution B1,5000100,10,2
+Evolution B1,5000100,11,2
+Evolution B1,5000100,12,2
+Evolution B1,5000100,13,2
+Evolution B1,5000100,14,2
+Evolution B1,5000100,15,2
+Evolution B1,5000100,16,2
+Evolution B1,5000100,17,2
+Evolution B1,5000100,18,2
+Evolution B1,5000100,19,2
+Evolution B1,5000100,20,2
+Evolution B1,5000100,21,2
+Evolution B1,5000101,1,3
+Evolution B1,5000101,2,3
+Evolution B1,5000101,3,3
+Evolution B1,5000101,4,3
+Evolution B1,5000101,5,2
+Evolution B1,5000101,6,2
+Evolution B1,5000101,7,2
+Evolution B1,5000101,8,2
+Evolution B1,5000101,9,2
+Evolution B1,5000101,10,2
+Evolution B1,5000101,11,2
+Evolution B1,5000101,12,2
+Evolution B1,5000101,13,1
+Evolution B1,5000102,1,3
+Evolution B1,5000102,2,3
+Evolution B1,5000102,3,3
+Evolution B1,5000102,4,3
+Evolution B1,5000102,5,3
+Evolution B1,5000102,6,3
+Evolution B1,5000102,7,3
+Evolution B1,5000102,8,3
+Evolution B1,5000102,9,3
+Evolution B1,5000102,10,3
+Evolution B1,5000102,11,3
+Evolution B1,5000102,12,3
+Evolution B1,5000102,13,3
+Evolution B1,5000102,14,3
+Evolution B1,5000102,15,3
+Evolution B1,5000102,16,3
+Evolution B1,5000102,17,3
+Evolution B1,5000102,18,3
+Evolution B1,5000102,19,3
+Evolution B1,5000102,20,2
+Evolution B1,5000103,1,3
+Evolution B1,5000103,2,3
+Evolution B1,5000103,3,3
+Evolution B1,5000103,4,3
+Evolution B1,5000103,5,3
+Evolution B1,5000103,6,3
+Evolution B1,5000103,7,3
+Evolution B1,5000103,8,3
+Evolution B1,5000103,9,3
+Evolution B1,5000103,10,3
+Evolution B1,5000103,11,3
+Evolution B1,5000103,12,3
+Evolution B1,5000103,13,3
+Evolution B1,5000103,14,3
+Evolution B1,5000103,15,2
+Evolution B1,5000103,16,2
+Evolution B1,5000103,17,2
+Evolution B1,5000103,18,2
+Evolution B1,5000103,19,2
+Evolution B1,5000103,20,2
+Evolution B1,5000104,1,3
+Evolution B1,5000104,2,3
+Evolution B1,5000104,3,3
+Evolution B1,5000104,4,2
+Evolution B1,5000104,5,1
+Evolution B1,5000104,6,1
+Evolution B1,5000104,7,1
+Evolution B1,5000104,8,1
+Evolution B1,5000104,9,1
+Evolution B1,5000104,10,1
+Evolution B1,5000104,11,1
+Evolution B1,5000104,12,1
+Evolution B1,5000104,13,1
+Evolution B1,5000105,1,3
+Evolution B1,5000105,2,3
+Evolution B1,5000105,3,3
+Evolution B1,5000105,4,3
+Evolution B1,5000105,5,3
+Evolution B1,5000105,6,3
+Evolution B1,5000105,7,3
+Evolution B1,5000105,8,3
+Evolution B1,5000105,9,3
+Evolution B1,5000105,10,3
+Evolution B1,5000105,11,3
+Evolution B1,5000105,12,3
+Evolution B1,5000105,13,3
+Evolution B1,5000105,14,3
+Evolution B1,5000105,15,3
+Evolution B1,5000105,16,3
+Evolution B1,5000105,17,2
+Evolution B1,5000105,18,2
+Evolution B1,5000106,1,3
+Evolution B1,5000106,2,3
+Evolution B1,5000106,3,3
+Evolution B1,5000106,4,3
+Evolution B1,5000106,5,3
+Evolution B1,5000106,6,3
+Evolution B1,5000106,7,3
+Evolution B1,5000106,8,3
+Evolution B1,5000106,9,3
+Evolution B1,5000106,10,3
+Evolution B1,5000106,11,3
+Evolution B1,5000106,12,3
+Evolution B1,5000106,13,3
+Evolution B1,5000106,14,3
+Evolution B1,5000106,15,3
+Evolution B1,5000106,16,3
+Evolution B1,5000106,17,3
+Evolution B1,5000106,18,2
+Evolution B1,5000106,19,1
+Evolution B1,5000107,1,3
+Evolution B1,5000107,2,3
+Evolution B1,5000107,3,3
+Evolution B1,5000107,4,3
+Evolution B1,5000107,5,1
+Evolution B1,5000107,6,1
+Evolution B1,5000107,7,1
+Evolution B1,5000107,8,1
+Evolution B1,5000107,9,1
+Evolution B1,5000107,10,1
+Evolution B1,5000107,11,1
+Evolution B1,5000107,12,1
+Evolution B1,5000108,1,3
+Evolution B1,5000108,2,3
+Evolution B1,5000108,3,3
+Evolution B1,5000108,4,3
+Evolution B1,5000108,5,3
+Evolution B1,5000108,6,3
+Evolution B1,5000108,7,3
+Evolution B1,5000108,8,3
+Evolution B1,5000108,9,3
+Evolution B1,5000108,10,3
+Evolution B1,5000108,11,3
+Evolution B1,5000108,12,3
+Evolution B1,5000108,13,3
+Evolution B1,5000108,14,3
+Evolution B1,5000108,15,3
+Evolution B1,5000108,16,3
+Evolution B1,5000108,17,3
+Evolution B1,5000108,18,3
+Evolution B1,5000108,19,3
+Evolution B1,5000108,20,3
+Evolution B1,5000108,21,3
+Evolution B1,5000108,22,3
+Evolution B1,5000108,23,3
+Evolution B1,5000108,24,1
+Evolution B1,5000109,1,3
+Evolution B1,5000109,2,3
+Evolution B1,5000109,3,3
+Evolution B1,5000109,4,3
+Evolution B1,5000109,5,2
+Evolution B1,5000109,6,2
+Evolution B1,5000109,7,2
+Evolution B1,5000109,8,2
+Evolution B1,5000109,9,2
+Evolution B1,5000109,10,2
+Evolution B1,5000109,11,2
+Evolution B1,5000109,12,2
+Evolution B1,5000109,13,2
+Evolution B1,5000109,14,2
+Evolution B1,5000109,15,2
+Evolution B1,5000109,16,2
+Evolution B1,5000109,17,2
+Evolution B1,5000109,18,2
+Evolution B1,5000109,19,2
+Evolution B1,5000109,20,2
+Evolution B1,5000110,1,3
+Evolution B1,5000110,2,3
+Evolution B1,5000110,3,3
+Evolution B1,5000110,4,3
+Evolution B1,5000110,5,2
+Evolution B1,5000110,6,2
+Evolution B1,5000110,7,1
+Evolution B1,5000110,8,1
+Evolution B1,5000110,9,1
+Evolution B1,5000110,10,1
+Evolution B1,5000111,1,3
+Evolution B1,5000111,2,3
+Evolution B1,5000111,3,3
+Evolution B1,5000111,4,3
+Evolution B1,5000111,5,2
+Evolution B1,5000111,6,2
+Evolution B1,5000111,7,2
+Evolution B1,5000111,8,2
+Evolution B1,5000111,9,2
+Evolution B1,5000111,10,2
+Evolution B1,5000111,11,2
+Evolution B1,5000111,12,2
+Evolution B1,5000111,13,2
+Evolution B1,5000111,14,2
+Evolution B1,5000111,15,2
+Evolution B1,5000111,16,2
+Evolution B1,5000111,17,2
+Evolution B1,5000112,1,3
+Evolution B1,5000112,2,3
+Evolution B1,5000112,3,3
+Evolution B1,5000112,4,3
+Evolution B1,5000112,5,2
+Evolution B1,5000112,6,1
+Evolution B1,5000112,7,1
+Evolution B1,5000112,8,1
+Evolution B1,5000112,9,1
+Evolution B1,5000113,1,3
+Evolution B1,5000113,2,3
+Evolution B1,5000113,3,3
+Evolution B1,5000113,4,3
+Evolution B1,5000113,5,3
+Evolution B1,5000113,6,2
+Evolution B1,5000113,7,2
+Evolution B1,5000113,8,2
+Evolution B1,5000113,9,2
+Evolution B1,5000113,10,2
+Evolution B1,5000113,11,2
+Evolution B1,5000113,12,2
+Evolution B1,5000113,13,2
+Evolution B1,5000113,14,2
+Evolution B1,5000113,15,2
+Evolution B1,5000113,16,2
+Evolution B1,5000113,17,2
+Evolution B1,5000114,1,3
+Evolution B1,5000114,2,3
+Evolution B1,5000114,3,3
+Evolution B1,5000114,4,3
+Evolution B1,5000114,5,3
+Evolution B1,5000114,6,3
+Evolution B1,5000114,7,3
+Evolution B1,5000114,8,3
+Evolution B1,5000114,9,3
+Evolution B1,5000114,10,3
+Evolution B1,5000114,11,3
+Evolution B1,5000114,12,3
+Evolution B1,5000114,13,3
+Evolution B1,5000114,14,3
+Evolution B1,5000114,15,3
+Evolution B1,5000114,16,3
+Evolution B1,5000114,17,3
+Evolution B1,5000114,18,3
+Evolution B1,5000114,19,3
+Evolution B1,5000114,20,3
+Evolution B1,5000114,21,3
+Evolution B1,5000114,22,3
+Evolution B1,5000114,23,3
+Evolution B1,5000114,24,2
+Evolution B1,5000114,25,1
+Evolution B1,5000115,1,3
+Evolution B1,5000115,2,3
+Evolution B1,5000115,3,3
+Evolution B1,5000115,4,3
+Evolution B1,5000115,5,3
+Evolution B1,5000115,6,3
+Evolution B1,5000115,7,3
+Evolution B1,5000115,8,3
+Evolution B1,5000115,9,3
+Evolution B1,5000115,10,3
+Evolution B1,5000115,11,3
+Evolution B1,5000115,12,3
+Evolution B1,5000115,13,3
+Evolution B1,5000115,14,3
+Evolution B1,5000115,15,3
+Evolution B1,5000115,16,3
+Evolution B1,5000115,17,3
+Evolution B1,5000115,18,3
+Evolution B1,5000115,19,3
+Evolution B1,5000115,20,3
+Evolution B1,5000115,21,3
+Evolution B1,5000115,22,3
+Evolution B1,5000115,23,3
+Evolution B1,5000115,24,2
+Evolution B1,5000116,1,3
+Evolution B1,5000116,2,3
+Evolution B1,5000116,3,3
+Evolution B1,5000116,4,3
+Evolution B1,5000116,5,3
+Evolution B1,5000116,6,3
+Evolution B1,5000116,7,3
+Evolution B1,5000116,8,3
+Evolution B1,5000116,9,3
+Evolution B1,5000116,10,3
+Evolution B1,5000116,11,3
+Evolution B1,5000116,12,3
+Evolution B1,5000116,13,3
+Evolution B1,5000116,14,3
+Evolution B1,5000116,15,3
+Evolution B1,5000116,16,3
+Evolution B1,5000116,17,2
+Evolution B1,5000116,18,2
+Evolution B1,5000116,19,2
+Evolution B1,5000116,20,2
+Evolution B1,5000117,1,3
+Evolution B1,5000117,2,3
+Evolution B1,5000117,3,3
+Evolution B1,5000117,4,3
+Evolution B1,5000117,5,3
+Evolution B1,5000117,6,3
+Evolution B1,5000117,7,3
+Evolution B1,5000117,8,3
+Evolution B1,5000117,9,3
+Evolution B1,5000117,10,3
+Evolution B1,5000117,11,3
+Evolution B1,5000117,12,3
+Evolution B1,5000117,13,3
+Evolution B1,5000117,14,3
+Evolution B1,5000117,15,3
+Evolution B1,5000117,16,3
+Evolution B1,5000117,17,2
+Evolution B1,5000118,1,3
+Evolution B1,5000118,2,3
+Evolution B1,5000118,3,3
+Evolution B1,5000118,4,3
+Evolution B1,5000118,5,3
+Evolution B1,5000118,6,3
+Evolution B1,5000118,7,3
+Evolution B1,5000118,8,3
+Evolution B1,5000118,9,3
+Evolution B1,5000118,10,3
+Evolution B1,5000118,11,3
+Evolution B1,5000118,12,3
+Evolution B1,5000118,13,3
+Evolution B1,5000118,14,3
+Evolution B1,5000118,15,3
+Evolution B1,5000118,16,3
+Evolution B1,5000118,17,3
+Evolution B1,5000118,18,3
+Evolution B1,5000118,19,3
+Evolution B1,5000119,1,3
+Evolution B1,5000119,2,3
+Evolution B1,5000119,3,3
+Evolution B1,5000119,4,3
+Evolution B1,5000119,5,2
+Evolution B1,5000119,6,2
+Evolution B1,5000119,7,2
+Evolution B1,5000119,8,1
+Evolution B1,5000119,9,1
+Evolution B1,5000119,10,1
+Evolution B1,5000119,11,1
+Evolution B1,5000119,12,1
+Evolution B1,5000120,1,3
+Evolution B1,5000120,2,3
+Evolution B1,5000120,3,3
+Evolution B1,5000120,4,3
+Evolution B1,5000120,5,3
+Evolution B1,5000120,6,3
+Evolution B1,5000120,7,3
+Evolution B1,5000120,8,3
+Evolution B1,5000120,9,3
+Evolution B1,5000120,10,2
+Evolution B1,5000120,11,2
+Evolution B1,5000120,12,1
+Evolution B1,5000120,13,1
+Evolution B1,5000121,1,3
+Evolution B1,5000121,2,3
+Evolution B1,5000121,3,3
+Evolution B1,5000121,4,3
+Evolution B1,5000121,5,3
+Evolution B1,5000121,6,3
+Evolution B1,5000121,7,3
+Evolution B1,5000121,8,3
+Evolution B1,5000121,9,3
+Evolution B1,5000121,10,3
+Evolution B1,5000121,11,3
+Evolution B1,5000121,12,3
+Evolution B1,5000121,13,3
+Evolution B1,5000121,14,2
+Evolution B1,5000121,15,2
+Evolution B1,5000121,16,2
+Evolution B1,5000121,17,2
+Evolution B1,5000122,1,3
+Evolution B1,5000122,2,3
+Evolution B1,5000122,3,3
+Evolution B1,5000122,4,3
+Evolution B1,5000122,5,3
+Evolution B1,5000122,6,3
+Evolution B1,5000122,7,3
+Evolution B1,5000122,8,3
+Evolution B1,5000122,9,3
+Evolution B1,5000122,10,3
+Evolution B1,5000122,11,3
+Evolution B1,5000122,12,3
+Evolution B1,5000122,13,3
+Evolution B1,5000122,14,3
+Evolution B1,5000122,15,3
+Evolution B1,5000122,16,3
+Evolution B1,5000122,17,2
+Evolution B1,5000122,18,2
+Evolution B1,5000123,1,3
+Evolution B1,5000123,2,3
+Evolution B1,5000123,3,3
+Evolution B1,5000123,4,3
+Evolution B1,5000123,5,3
+Evolution B1,5000123,6,3
+Evolution B1,5000123,7,3
+Evolution B1,5000123,8,2
+Evolution B1,5000123,9,2
+Evolution B1,5000123,10,2
+Evolution B1,5000123,11,2
+Evolution B1,5000123,12,2
+Evolution B1,5000123,13,2
+Evolution B1,5000123,14,1
+Evolution B1,5000123,15,1
+Evolution B1,5000123,16,1
+Evolution B1,5000123,17,1
+Evolution B1,5000124,1,3
+Evolution B1,5000124,2,3
+Evolution B1,5000124,3,3
+Evolution B1,5000124,4,3
+Evolution B1,5000124,5,3
+Evolution B1,5000124,6,3
+Evolution B1,5000124,7,2
+Evolution B1,5000124,8,2
+Evolution B1,5000124,9,2
+Evolution B1,5000124,10,2
+Evolution B1,5000124,11,2
+Evolution B1,5000124,12,2
+Evolution B1,5000124,13,2
+Evolution B1,5000124,14,2
+Evolution B1,5000124,15,2
+Evolution B1,5000124,16,2
+Evolution B1,5000124,17,2
+Evolution B1,5000124,18,2
+Evolution B1,5000124,19,2
+Evolution B1,5000124,20,2
+Evolution B1,5000125,1,3
+Evolution B1,5000125,2,3
+Evolution B1,5000125,3,3
+Evolution B1,5000125,4,3
+Evolution B1,5000125,5,2
+Evolution B1,5000125,6,2
+Evolution B1,5000125,7,2
+Evolution B1,5000125,8,2
+Evolution B1,5000125,9,2
+Evolution B1,5000125,10,2
+Evolution B1,5000125,11,2
+Evolution B1,5000125,12,2
+Evolution B1,5000125,13,2
+Evolution B1,5000125,14,2
+Evolution B1,5000125,15,2
+Evolution B1,5000125,16,2
+Evolution B1,5000125,17,2
+Evolution B1,5000125,18,2
+Evolution B1,5000125,19,2
+Evolution B1,5000125,20,2
+Evolution B1,5000125,21,1
+Evolution B1,5000126,1,3
+Evolution B1,5000126,2,3
+Evolution B1,5000126,3,3
+Evolution B1,5000126,4,3
+Evolution B1,5000126,5,3
+Evolution B1,5000126,6,3
+Evolution B1,5000126,7,3
+Evolution B1,5000126,8,3
+Evolution B1,5000126,9,3
+Evolution B1,5000126,10,2
+Evolution B1,5000126,11,2
+Evolution B1,5000126,12,2
+Evolution B1,5000126,13,2
+Evolution B1,5000126,14,2
+Evolution B1,5000126,15,2
+Evolution B1,5000126,16,2
+Evolution B1,5000126,17,2
+Evolution B1,5000126,18,2
+Evolution B1,5000126,19,2
+Evolution B1,5000127,1,3
+Evolution B1,5000127,2,3
+Evolution B1,5000127,3,3
+Evolution B1,5000127,4,3
+Evolution B1,5000127,5,3
+Evolution B1,5000127,6,3
+Evolution B1,5000127,7,3
+Evolution B1,5000127,8,3
+Evolution B1,5000127,9,3
+Evolution B1,5000127,10,3
+Evolution B1,5000127,11,3
+Evolution B1,5000127,12,3
+Evolution B1,5000127,13,3
+Evolution B1,5000127,14,3
+Evolution B1,5000127,15,3
+Evolution B1,5000127,16,3
+Evolution B1,5000127,17,3
+Evolution B1,5000127,18,3
+Evolution B1,5000127,19,3
+Evolution B1,5000127,20,3
+Evolution B1,5000127,21,3
+Evolution B1,5000127,22,1
+Evolution B1,5000128,1,3
+Evolution B1,5000128,2,3
+Evolution B1,5000128,3,3
+Evolution B1,5000128,4,3
+Evolution B1,5000128,5,3
+Evolution B1,5000128,6,3
+Evolution B1,5000128,7,3
+Evolution B1,5000128,8,3
+Evolution B1,5000128,9,3
+Evolution B1,5000128,10,3
+Evolution B1,5000128,11,2
+Evolution B1,5000128,12,2
+Evolution B1,5000128,13,2
+Evolution B1,5000128,14,2
+Evolution B1,5000128,15,2
+Evolution B1,5000128,16,2
+Evolution B1,5000128,17,2
+Evolution B1,5000128,18,2
+Evolution B1,5000128,19,2
+Evolution B1,5000128,20,2
+Evolution B1,5000129,1,3
+Evolution B1,5000129,2,3
+Evolution B1,5000129,3,3
+Evolution B1,5000129,4,3
+Evolution B1,5000129,5,2
+Evolution B1,5000129,6,2
+Evolution B1,5000129,7,2
+Evolution B1,5000129,8,2
+Evolution B1,5000129,9,2
+Evolution B1,5000129,10,1
+Evolution B1,5000130,1,3
+Evolution B1,5000130,2,3
+Evolution B1,5000130,3,3
+Evolution B1,5000130,4,2
+Evolution B1,5000130,5,2
+Evolution B1,5000130,6,2
+Evolution B1,5000130,7,2
+Evolution B1,5000130,8,2
+Evolution B1,5000130,9,1
+Evolution B1,5000130,10,1
+Evolution B1,5000130,11,1
+Evolution B1,5000130,12,1
+Evolution B1,5000130,13,1
+Evolution B1,5000130,14,1
+Evolution B1,5000130,15,1
+Evolution B1,5000131,1,3
+Evolution B1,5000131,2,3
+Evolution B1,5000131,3,3
+Evolution B1,5000131,4,3
+Evolution B1,5000131,5,3
+Evolution B1,5000131,6,3
+Evolution B1,5000131,7,3
+Evolution B1,5000131,8,3
+Evolution B1,5000131,9,3
+Evolution B1,5000131,10,2
+Evolution B1,5000131,11,2
+Evolution B1,5000131,12,2
+Evolution B1,5000131,13,2
+Evolution B1,5000131,14,2
+Evolution B1,5000131,15,2
+Evolution B1,5000131,16,2
+Evolution B1,5000131,17,2
+Evolution B1,5000132,1,3
+Evolution B1,5000132,2,3
+Evolution B1,5000132,3,3
+Evolution B1,5000132,4,3
+Evolution B1,5000132,5,3
+Evolution B1,5000132,6,2
+Evolution B1,5000132,7,2
+Evolution B1,5000132,8,2
+Evolution B1,5000132,9,2
+Evolution B1,5000132,10,2
+Evolution B1,5000132,11,2
+Evolution B1,5000132,12,2
+Evolution B1,5000132,13,2
+Evolution B1,5000132,14,2
+Evolution B1,5000132,15,2
+Evolution B1,5000132,16,2
+Evolution B1,5000132,17,2
+Evolution B1,5000133,1,3
+Evolution B1,5000133,2,3
+Evolution B1,5000133,3,3
+Evolution B1,5000133,4,3
+Evolution B1,5000133,5,3
+Evolution B1,5000133,6,3
+Evolution B1,5000133,7,3
+Evolution B1,5000133,8,3
+Evolution B1,5000133,9,3
+Evolution B1,5000133,10,3
+Evolution B1,5000133,11,3
+Evolution B1,5000133,12,3
+Evolution B1,5000133,13,3
+Evolution B1,5000133,14,3
+Evolution B1,5000133,15,2
+Evolution B1,5000133,16,2
+Evolution B1,5000133,17,2
+Evolution B1,5000133,18,2
+Evolution B1,5000133,19,2
+Evolution B1,5000134,1,3
+Evolution B1,5000134,2,3
+Evolution B1,5000134,3,3
+Evolution B1,5000134,4,3
+Evolution B1,5000134,5,3
+Evolution B1,5000134,6,3
+Evolution B1,5000134,7,3
+Evolution B1,5000134,8,3
+Evolution B1,5000134,9,3
+Evolution B1,5000134,10,3
+Evolution B1,5000134,11,3
+Evolution B1,5000134,12,2
+Evolution B1,5000134,13,2
+Evolution B1,5000134,14,2
+Evolution B1,5000134,15,2
+Evolution B1,5000134,16,2
+Evolution B1,5000134,17,2
+Evolution B1,5000135,1,3
+Evolution B1,5000135,2,3
+Evolution B1,5000135,3,3
+Evolution B1,5000135,4,3
+Evolution B1,5000135,5,1
+Evolution B1,5000135,6,1
+Evolution B1,5000135,7,1
+Evolution B1,5000136,1,3
+Evolution B1,5000136,2,3
+Evolution B1,5000136,3,3
+Evolution B1,5000136,4,3
+Evolution B1,5000136,5,2
+Evolution B1,5000136,6,2
+Evolution B1,5000136,7,2
+Evolution B1,5000136,8,2
+Evolution B1,5000136,9,2
+Evolution B1,5000136,10,2
+Evolution B1,5000136,11,2
+Evolution B1,5000136,12,2
+Evolution B1,5000136,13,2
+Evolution B1,5000136,14,1
+Evolution B1,5000136,15,1
+Evolution B1,5000137,1,3
+Evolution B1,5000137,2,3
+Evolution B1,5000137,3,3
+Evolution B1,5000137,4,3
+Evolution B1,5000137,5,3
+Evolution B1,5000137,6,3
+Evolution B1,5000137,7,3
+Evolution B1,5000137,8,3
+Evolution B1,5000137,9,3
+Evolution B1,5000137,10,2
+Evolution B1,5000137,11,2
+Evolution B1,5000137,12,2
+Evolution B1,5000137,13,2
+Evolution B1,5000137,14,2
+Evolution B1,5000137,15,2
+Evolution B1,5000137,16,2
+Evolution B1,5000137,17,2
+Evolution B1,5000137,18,2
+Evolution B1,5000138,1,3
+Evolution B1,5000138,2,3
+Evolution B1,5000138,3,3
+Evolution B1,5000138,4,3
+Evolution B1,5000138,5,3
+Evolution B1,5000138,6,3
+Evolution B1,5000138,7,3
+Evolution B1,5000138,8,3
+Evolution B1,5000138,9,3
+Evolution B1,5000138,10,3
+Evolution B1,5000138,11,3
+Evolution B1,5000138,12,2
+Evolution B1,5000138,13,2
+Evolution B1,5000138,14,2
+Evolution B1,5000138,15,1
+Evolution B1,5000139,1,3
+Evolution B1,5000139,2,3
+Evolution B1,5000139,3,3
+Evolution B1,5000139,4,3
+Evolution B1,5000139,5,3
+Evolution B1,5000139,6,3
+Evolution B1,5000139,7,3
+Evolution B1,5000139,8,3
+Evolution B1,5000139,9,2
+Evolution B1,5000139,10,2
+Evolution B1,5000139,11,2
+Evolution B1,5000139,12,2
+Evolution B1,5000139,13,2
+Evolution B1,5000139,14,2
+Evolution B1,5000139,15,2
+Evolution B1,5000139,16,1
+Evolution B1,5000140,1,3
+Evolution B1,5000140,2,3
+Evolution B1,5000140,3,3
+Evolution B1,5000140,4,3
+Evolution B1,5000140,5,3
+Evolution B1,5000140,6,3
+Evolution B1,5000140,7,3
+Evolution B1,5000140,8,3
+Evolution B1,5000140,9,3
+Evolution B1,5000140,10,3
+Evolution B1,5000140,11,3
+Evolution B1,5000140,12,3
+Evolution B1,5000140,13,3
+Evolution B1,5000140,14,3
+Evolution B1,5000140,15,3
+Evolution B1,5000140,16,3
+Evolution B1,5000140,17,3
+Evolution B1,5000140,18,3
+Evolution B1,5000140,19,3
+Evolution B1,5000140,20,3
+Evolution B1,5000140,21,3
+Evolution B1,5000141,1,3
+Evolution B1,5000141,2,3
+Evolution B1,5000141,3,3
+Evolution B1,5000141,4,3
+Evolution B1,5000141,5,3
+Evolution B1,5000141,6,3
+Evolution B1,5000141,7,3
+Evolution B1,5000141,8,3
+Evolution B1,5000141,9,3
+Evolution B1,5000141,10,3
+Evolution B1,5000141,11,3
+Evolution B1,5000141,12,3
+Evolution B1,5000141,13,3
+Evolution B1,5000141,14,2
+Evolution B1,5000141,15,2
+Evolution B1,5000141,16,2
+Evolution B1,5000141,17,2
+Evolution B1,5000141,18,2
+Evolution B1,5000141,19,2
+Evolution B1,5000141,20,2
+Evolution B1,5000142,1,3
+Evolution B1,5000142,2,3
+Evolution B1,5000142,3,3
+Evolution B1,5000142,4,3
+Evolution B1,5000142,5,3
+Evolution B1,5000142,6,3
+Evolution B1,5000142,7,3
+Evolution B1,5000142,8,3
+Evolution B1,5000142,9,3
+Evolution B1,5000142,10,2
+Evolution B1,5000142,11,2
+Evolution B1,5000142,12,2
+Evolution B1,5000142,13,2
+Evolution B1,5000142,14,2
+Evolution B1,5000142,15,2
+Evolution B1,5000142,16,2
+Evolution B1,5000142,17,2
+Evolution B1,5000142,18,2
+Evolution B1,5000142,19,2
+Evolution B1,5000142,20,2
+Evolution B1,5000142,21,2
+Evolution B1,5000142,22,1
+Evolution B1,5000143,1,3
+Evolution B1,5000143,2,3
+Evolution B1,5000143,3,3
+Evolution B1,5000143,4,3
+Evolution B1,5000143,5,2
+Evolution B1,5000143,6,2
+Evolution B1,5000143,7,2
+Evolution B1,5000143,8,2
+Evolution B1,5000143,9,2
+Evolution B1,5000143,10,2
+Evolution B1,5000143,11,2
+Evolution B1,5000143,12,2
+Evolution B1,5000143,13,2
+Evolution B1,5000143,14,2
+Evolution B1,5000143,15,2
+Evolution B1,5000143,16,2
+Evolution B1,5000143,17,2
+Evolution B1,5000143,18,2
+Evolution B1,5000143,19,2
+Evolution B1,5000144,1,3
+Evolution B1,5000144,2,3
+Evolution B1,5000144,3,3
+Evolution B1,5000144,4,3
+Evolution B1,5000144,5,3
+Evolution B1,5000144,6,3
+Evolution B1,5000144,7,3
+Evolution B1,5000144,8,3
+Evolution B1,5000144,9,3
+Evolution B1,5000144,10,3
+Evolution B1,5000144,11,3
+Evolution B1,5000144,12,3
+Evolution B1,5000144,13,3
+Evolution B1,5000144,14,3
+Evolution B1,5000144,15,3
+Evolution B1,5000144,16,3
+Evolution B1,5000144,17,3
+Evolution B1,5000144,18,3
+Evolution B1,5000144,19,3
+Evolution B1,5000144,20,3
+Evolution B1,5000145,1,3
+Evolution B1,5000145,2,3
+Evolution B1,5000145,3,3
+Evolution B1,5000145,4,3
+Evolution B1,5000145,5,3
+Evolution B1,5000145,6,3
+Evolution B1,5000145,7,3
+Evolution B1,5000145,8,3
+Evolution B1,5000145,9,3
+Evolution B1,5000145,10,3
+Evolution B1,5000145,11,3
+Evolution B1,5000145,12,3
+Evolution B1,5000145,13,3
+Evolution B1,5000145,14,3
+Evolution B1,5000145,15,3
+Evolution B1,5000145,16,3
+Evolution B1,5000145,17,3
+Evolution B1,5000145,18,3
+Evolution B1,5000145,19,3
+Evolution B1,5000145,20,3
+Evolution B1,5000145,21,3
+Evolution B1,5000145,22,3
+Evolution B1,5000145,23,3
+Evolution B1,5000145,24,3
+Evolution B1,5000145,25,1
+Evolution B1,5000146,1,3
+Evolution B1,5000146,2,3
+Evolution B1,5000146,3,3
+Evolution B1,5000146,4,3
+Evolution B1,5000146,5,2
+Evolution B1,5000146,6,2
+Evolution B1,5000146,7,2
+Evolution B1,5000146,8,2
+Evolution B1,5000146,9,2
+Evolution B1,5000146,10,2
+Evolution B1,5000146,11,2
+Evolution B1,5000146,12,2
+Evolution B1,5000146,13,2
+Evolution B1,5000146,14,2
+Evolution B1,5000146,15,2
+Evolution B1,5000146,16,2
+Evolution B1,5000146,17,2
+Evolution B1,5000146,18,2
+Evolution B1,5000146,19,2
+Evolution B1,5000146,20,2
+Evolution B1,5000147,1,3
+Evolution B1,5000147,2,3
+Evolution B1,5000147,3,3
+Evolution B1,5000147,4,3
+Evolution B1,5000147,5,2
+Evolution B1,5000147,6,2
+Evolution B1,5000147,7,2
+Evolution B1,5000147,8,2
+Evolution B1,5000147,9,2
+Evolution B1,5000147,10,2
+Evolution B1,5000147,11,1
+Evolution B1,5000147,12,1
+Evolution B1,5000147,13,1
+Evolution B1,5000147,14,1
+Evolution B1,5000148,1,3
+Evolution B1,5000148,2,3
+Evolution B1,5000148,3,3
+Evolution B1,5000148,4,3
+Evolution B1,5000148,5,3
+Evolution B1,5000148,6,3
+Evolution B1,5000148,7,3
+Evolution B1,5000148,8,3
+Evolution B1,5000148,9,3
+Evolution B1,5000148,10,2
+Evolution B1,5000148,11,2
+Evolution B1,5000148,12,2
+Evolution B1,5000148,13,1
+Evolution B1,5000149,1,3
+Evolution B1,5000149,2,3
+Evolution B1,5000149,3,3
+Evolution B1,5000149,4,3
+Evolution B1,5000149,5,3
+Evolution B1,5000149,6,3
+Evolution B1,5000149,7,3
+Evolution B1,5000149,8,3
+Evolution B1,5000149,9,3
+Evolution B1,5000149,10,3
+Evolution B1,5000149,11,3
+Evolution B1,5000149,12,3
+Evolution B1,5000149,13,3
+Evolution B1,5000149,14,3
+Evolution B1,5000149,15,3
+Evolution B1,5000149,16,3
+Evolution B1,5000149,17,3
+Evolution B1,5000149,18,3
+Evolution B1,5000149,19,3
+Evolution B1,5000149,20,3
+Evolution B1,5000149,21,3
+Evolution B1,5000149,22,3
+Evolution B1,5000150,1,3
+Evolution B1,5000150,2,3
+Evolution B1,5000150,3,3
+Evolution B1,5000150,4,3
+Evolution B1,5000150,5,3
+Evolution B1,5000150,6,3
+Evolution B1,5000150,7,3
+Evolution B1,5000150,8,3
+Evolution B1,5000150,9,3
+Evolution B1,5000150,10,3
+Evolution B1,5000150,11,3
+Evolution B1,5000150,12,3
+Evolution B1,5000150,13,3
+Evolution B1,5000150,14,3
+Evolution B1,5000150,15,3
+Evolution B1,5000150,16,3
+Evolution B1,5000150,17,3
+Evolution B1,5000150,18,3
+Evolution B1,5000150,19,3
+Evolution B1,5000150,20,3
+Evolution B1,5000150,21,3
+Evolution B1,5000150,22,3
+Evolution B1,5000151,1,3
+Evolution B1,5000151,2,3
+Evolution B1,5000151,3,3
+Evolution B1,5000151,4,3
+Evolution B1,5000151,5,3
+Evolution B1,5000151,6,3
+Evolution B1,5000151,7,3
+Evolution B1,5000151,8,3
+Evolution B1,5000151,9,3
+Evolution B1,5000151,10,3
+Evolution B1,5000151,11,3
+Evolution B1,5000151,12,3
+Evolution B1,5000151,13,3
+Evolution B1,5000151,14,3
+Evolution B1,5000151,15,3
+Evolution B1,5000151,16,3
+Evolution B1,5000151,17,3
+Evolution B1,5000151,18,3
+Evolution B1,5000151,19,3
+Evolution B1,5000151,20,3
+Evolution B1,5000151,21,3
+Evolution B1,5000151,22,3
+Evolution B1,5000151,23,2
+Evolution B1,5000152,1,3
+Evolution B1,5000152,2,3
+Evolution B1,5000152,3,3
+Evolution B1,5000152,4,3
+Evolution B1,5000152,5,3
+Evolution B1,5000152,6,3
+Evolution B1,5000152,7,3
+Evolution B1,5000152,8,3
+Evolution B1,5000152,9,3
+Evolution B1,5000152,10,3
+Evolution B1,5000152,11,3
+Evolution B1,5000152,12,3
+Evolution B1,5000152,13,3
+Evolution B1,5000152,14,3
+Evolution B1,5000152,15,3
+Evolution B1,5000152,16,3
+Evolution B1,5000152,17,3
+Evolution B1,5000152,18,3
+Evolution B1,5000152,19,3
+Evolution B1,5000152,20,3
+Evolution B1,5000152,21,3
+Evolution B1,5000153,1,3
+Evolution B1,5000153,2,3
+Evolution B1,5000153,3,3
+Evolution B1,5000153,4,2
+Evolution B1,5000153,5,2
+Evolution B1,5000153,6,2
+Evolution B1,5000153,7,2
+Evolution B1,5000153,8,2
+Evolution B1,5000153,9,2
+Evolution B1,5000153,10,2
+Evolution B1,5000153,11,2
+Evolution B1,5000153,12,2
+Evolution B1,5000153,13,2
+Evolution B1,5000153,14,2
+Evolution B1,5000153,15,2
+Evolution B1,5000153,16,2
+Evolution B1,5000153,17,2
+Evolution B1,5000153,18,2
+Evolution B1,5000153,19,1
+Evolution B1,5000154,1,3
+Evolution B1,5000154,2,3
+Evolution B1,5000154,3,3
+Evolution B1,5000154,4,3
+Evolution B1,5000154,5,3
+Evolution B1,5000154,6,3
+Evolution B1,5000154,7,3
+Evolution B1,5000154,8,3
+Evolution B1,5000154,9,3
+Evolution B1,5000154,10,3
+Evolution B1,5000154,11,3
+Evolution B1,5000154,12,3
+Evolution B1,5000154,13,3
+Evolution B1,5000154,14,3
+Evolution B1,5000154,15,3
+Evolution B1,5000154,16,3
+Evolution B1,5000154,17,3
+Evolution B1,5000154,18,3
+Evolution B1,5000154,19,3
+Evolution B1,5000154,20,2
+Evolution B1,5000155,1,3
+Evolution B1,5000155,2,3
+Evolution B1,5000155,3,3
+Evolution B1,5000155,4,2
+Evolution B1,5000155,5,2
+Evolution B1,5000155,6,2
+Evolution B1,5000155,7,2
+Evolution B1,5000155,8,2
+Evolution B1,5000155,9,2
+Evolution B1,5000155,10,1
+Evolution B1,5000155,11,1
+Evolution B1,5000156,1,3
+Evolution B1,5000156,2,3
+Evolution B1,5000156,3,3
+Evolution B1,5000156,4,3
+Evolution B1,5000156,5,3
+Evolution B1,5000156,6,2
+Evolution B1,5000156,7,2
+Evolution B1,5000156,8,2
+Evolution B1,5000156,9,1
+Evolution B1,5000156,10,1
+Evolution B1,5000156,11,1
+Evolution B1,5000156,12,1
+Evolution B1,5000156,13,1
+Evolution B1,5000157,1,3
+Evolution B1,5000157,2,3
+Evolution B1,5000157,3,3
+Evolution B1,5000157,4,3
+Evolution B1,5000157,5,3
+Evolution B1,5000157,6,3
+Evolution B1,5000157,7,3
+Evolution B1,5000157,8,3
+Evolution B1,5000157,9,3
+Evolution B1,5000157,10,3
+Evolution B1,5000157,11,3
+Evolution B1,5000157,12,3
+Evolution B1,5000157,13,3
+Evolution B1,5000157,14,3
+Evolution B1,5000157,15,2
+Evolution B1,5000157,16,2
+Evolution B1,5000157,17,2
+Evolution B1,5000157,18,2
+Evolution B1,5000157,19,2
+Evolution B1,5000157,20,2
+Evolution B1,5000158,1,3
+Evolution B1,5000158,2,3
+Evolution B1,5000158,3,3
+Evolution B1,5000158,4,3
+Evolution B1,5000158,5,3
+Evolution B1,5000158,6,3
+Evolution B1,5000158,7,3
+Evolution B1,5000158,8,3
+Evolution B1,5000158,9,3
+Evolution B1,5000158,10,3
+Evolution B1,5000158,11,3
+Evolution B1,5000158,12,3
+Evolution B1,5000158,13,3
+Evolution B1,5000158,14,3
+Evolution B1,5000158,15,3
+Evolution B1,5000158,16,3
+Evolution B1,5000158,17,3
+Evolution B1,5000158,18,3
+Evolution B1,5000158,19,3
+Evolution B1,5000158,20,3
+Evolution B1,5000158,21,3
+Evolution B1,5000158,22,3
+Evolution B1,5000158,23,3
+Evolution B1,5000158,24,3
+Evolution B1,5000159,1,3
+Evolution B1,5000159,2,3
+Evolution B1,5000159,3,3
+Evolution B1,5000159,4,3
+Evolution B1,5000159,5,3
+Evolution B1,5000159,6,3
+Evolution B1,5000159,7,3
+Evolution B1,5000159,8,3
+Evolution B1,5000159,9,3
+Evolution B1,5000159,10,3
+Evolution B1,5000159,11,3
+Evolution B1,5000159,12,3
+Evolution B1,5000159,13,3
+Evolution B1,5000159,14,3
+Evolution B1,5000159,15,3
+Evolution B1,5000159,16,3
+Evolution B1,5000159,17,3
+Evolution B1,5000159,18,3
+Evolution B1,5000159,19,2
+Evolution B1,5000159,20,2
+Evolution B1,5000159,21,1
+Evolution B1,5000160,1,3
+Evolution B1,5000160,2,3
+Evolution B1,5000160,3,3
+Evolution B1,5000160,4,3
+Evolution B1,5000160,5,3
+Evolution B1,5000160,6,3
+Evolution B1,5000160,7,3
+Evolution B1,5000160,8,3
+Evolution B1,5000160,9,3
+Evolution B1,5000160,10,2
+Evolution B1,5000160,11,2
+Evolution B1,5000160,12,2
+Evolution B1,5000160,13,2
+Evolution B1,5000160,14,2
+Evolution B1,5000160,15,2
+Evolution B1,5000160,16,2
+Evolution B1,5000160,17,2
+Evolution B1,5000160,18,2
+Evolution B1,5000160,19,2
+Evolution B1,5000160,20,2
+Evolution B1,5000160,21,2
+Evolution B1,5000160,22,1
+Evolution B1,5000161,1,3
+Evolution B1,5000161,2,3
+Evolution B1,5000161,3,3
+Evolution B1,5000161,4,3
+Evolution B1,5000161,5,3
+Evolution B1,5000161,6,2
+Evolution B1,5000161,7,2
+Evolution B1,5000161,8,2
+Evolution B1,5000161,9,2
+Evolution B1,5000161,10,2
+Evolution B1,5000161,11,2
+Evolution B1,5000161,12,2
+Evolution B1,5000161,13,2
+Evolution B1,5000161,14,2
+Evolution B1,5000161,15,2
+Evolution B1,5000161,16,2
+Evolution B1,5000161,17,2
+Evolution B1,5000161,18,2
+Evolution B1,5000161,19,2
+Evolution B1,5000162,1,3
+Evolution B1,5000162,2,3
+Evolution B1,5000162,3,3
+Evolution B1,5000162,4,2
+Evolution B1,5000162,5,2
+Evolution B1,5000162,6,2
+Evolution B1,5000162,7,2
+Evolution B1,5000162,8,2
+Evolution B1,5000162,9,2
+Evolution B1,5000162,10,2
+Evolution B1,5000162,11,2
+Evolution B1,5000162,12,2
+Evolution B1,5000162,13,2
+Evolution B1,5000162,14,2
+Evolution B1,5000162,15,2
+Evolution B1,5000162,16,2
+Evolution B1,5000162,17,2
+Evolution B1,5000163,1,3
+Evolution B1,5000163,2,3
+Evolution B1,5000163,3,3
+Evolution B1,5000163,4,3
+Evolution B1,5000163,5,3
+Evolution B1,5000163,6,3
+Evolution B1,5000163,7,3
+Evolution B1,5000163,8,3
+Evolution B1,5000163,9,3
+Evolution B1,5000163,10,3
+Evolution B1,5000163,11,3
+Evolution B1,5000163,12,3
+Evolution B1,5000163,13,3
+Evolution B1,5000163,14,3
+Evolution B1,5000163,15,3
+Evolution B1,5000163,16,2
+Evolution B1,5000163,17,2
+Evolution B1,5000163,18,1
+Evolution B1,5000164,1,3
+Evolution B1,5000164,2,3
+Evolution B1,5000164,3,3
+Evolution B1,5000164,4,2
+Evolution B1,5000164,5,2
+Evolution B1,5000164,6,2
+Evolution B1,5000164,7,2
+Evolution B1,5000164,8,2
+Evolution B1,5000164,9,2
+Evolution B1,5000164,10,2
+Evolution B1,5000164,11,2
+Evolution B1,5000164,12,2
+Evolution B1,5000164,13,2
+Evolution B1,5000164,14,2
+Evolution B1,5000164,15,2
+Evolution B1,5000164,16,2
+Evolution B1,5000164,17,2
+Evolution B1,5000164,18,2
+Evolution B1,5000164,19,2
+Evolution B1,5000164,20,1
+Evolution B1,5000165,1,3
+Evolution B1,5000165,2,3
+Evolution B1,5000165,3,3
+Evolution B1,5000165,4,3
+Evolution B1,5000165,5,3
+Evolution B1,5000165,6,3
+Evolution B1,5000165,7,3
+Evolution B1,5000165,8,2
+Evolution B1,5000165,9,2
+Evolution B1,5000165,10,2
+Evolution B1,5000165,11,2
+Evolution B1,5000165,12,2
+Evolution B1,5000165,13,2
+Evolution B1,5000165,14,2
+Evolution B1,5000165,15,2
+Evolution B1,5000165,16,2
+Evolution B1,5000165,17,2
+Evolution B1,5000165,18,2
+Evolution B1,5000165,19,2
+Evolution B1,5000166,1,3
+Evolution B1,5000166,2,3
+Evolution B1,5000166,3,3
+Evolution B1,5000166,4,3
+Evolution B1,5000166,5,3
+Evolution B1,5000166,6,3
+Evolution B1,5000166,7,3
+Evolution B1,5000166,8,3
+Evolution B1,5000166,9,3
+Evolution B1,5000166,10,3
+Evolution B1,5000166,11,3
+Evolution B1,5000166,12,3
+Evolution B1,5000166,13,3
+Evolution B1,5000166,14,3
+Evolution B1,5000166,15,3
+Evolution B1,5000166,16,3
+Evolution B1,5000166,17,3
+Evolution B1,5000166,18,3
+Evolution B1,5000166,19,3
+Evolution B1,5000166,20,3
+Evolution B1,5000167,1,3
+Evolution B1,5000167,2,3
+Evolution B1,5000167,3,3
+Evolution B1,5000167,4,3
+Evolution B1,5000167,5,3
+Evolution B1,5000167,6,3
+Evolution B1,5000167,7,3
+Evolution B1,5000167,8,3
+Evolution B1,5000167,9,3
+Evolution B1,5000167,10,3
+Evolution B1,5000167,11,3
+Evolution B1,5000167,12,3
+Evolution B1,5000167,13,3
+Evolution B1,5000167,14,3
+Evolution B1,5000167,15,3
+Evolution B1,5000167,16,3
+Evolution B1,5000167,17,3
+Evolution B1,5000167,18,3
+Evolution B1,5000167,19,3
+Evolution B1,5000167,20,3
+Evolution B1,5000167,21,3
+Evolution B1,5000168,1,3
+Evolution B1,5000168,2,3
+Evolution B1,5000168,3,3
+Evolution B1,5000168,4,2
+Evolution B1,5000168,5,2
+Evolution B1,5000168,6,2
+Evolution B1,5000168,7,2
+Evolution B1,5000168,8,2
+Evolution B1,5000168,9,1
+Evolution B1,5000168,10,1
+Evolution B1,5000168,11,1
+Evolution B1,5000168,12,1
+Evolution B1,5000168,13,1
+Evolution B1,5000168,14,1
+Evolution B1,5000168,15,1
+Evolution B1,5000169,1,3
+Evolution B1,5000169,2,3
+Evolution B1,5000169,3,3
+Evolution B1,5000169,4,3
+Evolution B1,5000169,5,3
+Evolution B1,5000169,6,3
+Evolution B1,5000169,7,2
+Evolution B1,5000169,8,2
+Evolution B1,5000169,9,2
+Evolution B1,5000169,10,1
+Evolution B1,5000169,11,1
+Evolution B1,5000169,12,1
+Evolution B1,5000169,13,1
+Evolution B1,5000170,1,3
+Evolution B1,5000170,2,3
+Evolution B1,5000170,3,3
+Evolution B1,5000170,4,3
+Evolution B1,5000170,5,3
+Evolution B1,5000170,6,3
+Evolution B1,5000170,7,3
+Evolution B1,5000170,8,3
+Evolution B1,5000170,9,3
+Evolution B1,5000170,10,3
+Evolution B1,5000170,11,3
+Evolution B1,5000170,12,3
+Evolution B1,5000170,13,3
+Evolution B1,5000170,14,3
+Evolution B1,5000170,15,3
+Evolution B1,5000170,16,3
+Evolution B1,5000170,17,3
+Evolution B1,5000170,18,3
+Evolution B1,5000170,19,2
+Evolution B1,5000171,1,3
+Evolution B1,5000171,2,3
+Evolution B1,5000171,3,3
+Evolution B1,5000171,4,3
+Evolution B1,5000171,5,2
+Evolution B1,5000171,6,2
+Evolution B1,5000171,7,1
+Evolution B1,5000171,8,1
+Evolution B1,5000171,9,1
+Evolution B1,5000171,10,1
+Evolution B1,5000171,11,1
+Evolution B1,5000171,12,1
+Evolution B1,5000172,1,3
+Evolution B1,5000172,2,3
+Evolution B1,5000172,3,3
+Evolution B1,5000172,4,3
+Evolution B1,5000172,5,3
+Evolution B1,5000172,6,3
+Evolution B1,5000172,7,3
+Evolution B1,5000172,8,3
+Evolution B1,5000172,9,3
+Evolution B1,5000172,10,3
+Evolution B1,5000172,11,3
+Evolution B1,5000172,12,3
+Evolution B1,5000172,13,3
+Evolution B1,5000172,14,3
+Evolution B1,5000172,15,3
+Evolution B1,5000172,16,3
+Evolution B1,5000172,17,3
+Evolution B1,5000172,18,3
+Evolution B1,5000172,19,3
+Evolution B1,5000172,20,3
+Evolution B1,5000172,21,3
+Evolution B1,5000173,1,3
+Evolution B1,5000173,2,3
+Evolution B1,5000173,3,3
+Evolution B1,5000173,4,3
+Evolution B1,5000173,5,3
+Evolution B1,5000173,6,3
+Evolution B1,5000173,7,3
+Evolution B1,5000173,8,3
+Evolution B1,5000173,9,2
+Evolution B1,5000173,10,2
+Evolution B1,5000173,11,2
+Evolution B1,5000173,12,2
+Evolution B1,5000173,13,1
+Evolution B1,5000173,14,1
+Evolution B1,5000173,15,1
+Evolution B1,5000173,16,1
+Evolution B1,5000173,17,1
+Evolution B1,5000174,1,3
+Evolution B1,5000174,2,3
+Evolution B1,5000174,3,3
+Evolution B1,5000174,4,3
+Evolution B1,5000174,5,3
+Evolution B1,5000174,6,3
+Evolution B1,5000174,7,2
+Evolution B1,5000174,8,2
+Evolution B1,5000174,9,2
+Evolution B1,5000174,10,2
+Evolution B1,5000174,11,2
+Evolution B1,5000174,12,2
+Evolution B1,5000174,13,2
+Evolution B1,5000174,14,2
+Evolution B1,5000174,15,2
+Evolution B1,5000174,16,2
+Evolution B1,5000175,1,3
+Evolution B1,5000175,2,3
+Evolution B1,5000175,3,3
+Evolution B1,5000175,4,3
+Evolution B1,5000175,5,3
+Evolution B1,5000175,6,3
+Evolution B1,5000175,7,3
+Evolution B1,5000175,8,3
+Evolution B1,5000175,9,3
+Evolution B1,5000175,10,3
+Evolution B1,5000175,11,3
+Evolution B1,5000175,12,3
+Evolution B1,5000175,13,3
+Evolution B1,5000175,14,3
+Evolution B1,5000175,15,3
+Evolution B1,5000175,16,3
+Evolution B1,5000175,17,3
+Evolution B1,5000175,18,2
+Evolution B1,5000175,19,2
+Evolution B1,5000175,20,2
+Evolution B1,5000176,1,3
+Evolution B1,5000176,2,3
+Evolution B1,5000176,3,3
+Evolution B1,5000176,4,3
+Evolution B1,5000176,5,3
+Evolution B1,5000176,6,1
+Evolution B1,5000177,1,3
+Evolution B1,5000177,2,3
+Evolution B1,5000177,3,3
+Evolution B1,5000177,4,3
+Evolution B1,5000177,5,3
+Evolution B1,5000177,6,3
+Evolution B1,5000177,7,3
+Evolution B1,5000177,8,3
+Evolution B1,5000177,9,3
+Evolution B1,5000177,10,3
+Evolution B1,5000177,11,3
+Evolution B1,5000177,12,3
+Evolution B1,5000177,13,3
+Evolution B1,5000177,14,3
+Evolution B1,5000177,15,3
+Evolution B1,5000177,16,3
+Evolution B1,5000177,17,3
+Evolution B1,5000177,18,3
+Evolution B1,5000177,19,3
+Evolution B1,5000177,20,3
+Evolution B1,5000177,21,3
+Evolution B1,5000177,22,3
+Evolution B1,5000178,1,3
+Evolution B1,5000178,2,3
+Evolution B1,5000178,3,3
+Evolution B1,5000178,4,3
+Evolution B1,5000178,5,3
+Evolution B1,5000178,6,3
+Evolution B1,5000178,7,3
+Evolution B1,5000178,8,2
+Evolution B1,5000178,9,2
+Evolution B1,5000178,10,2
+Evolution B1,5000178,11,2
+Evolution B1,5000178,12,2
+Evolution B1,5000178,13,2
+Evolution B1,5000178,14,2
+Evolution B1,5000178,15,2
+Evolution B1,5000178,16,2
+Evolution B1,5000178,17,2
+Evolution B1,5000178,18,2
+Evolution B1,5000178,19,2
+Evolution B1,5000179,1,3
+Evolution B1,5000179,2,3
+Evolution B1,5000179,3,3
+Evolution B1,5000179,4,3
+Evolution B1,5000179,5,2
+Evolution B1,5000179,6,2
+Evolution B1,5000179,7,2
+Evolution B1,5000179,8,2
+Evolution B1,5000179,9,2
+Evolution B1,5000179,10,2
+Evolution B1,5000179,11,2
+Evolution B1,5000179,12,2
+Evolution B1,5000179,13,2
+Evolution B1,5000179,14,2
+Evolution B1,5000179,15,2
+Evolution B1,5000179,16,2
+Evolution B1,5000179,17,2
+Evolution B1,5000179,18,2
+Evolution B1,5000180,1,3
+Evolution B1,5000180,2,3
+Evolution B1,5000180,3,3
+Evolution B1,5000180,4,3
+Evolution B1,5000180,5,2
+Evolution B1,5000180,6,2
+Evolution B1,5000180,7,2
+Evolution B1,5000180,8,2
+Evolution B1,5000180,9,2
+Evolution B1,5000180,10,2
+Evolution B1,5000180,11,2
+Evolution B1,5000180,12,2
+Evolution B1,5000180,13,2
+Evolution B1,5000180,14,2
+Evolution B1,5000180,15,2
+Evolution B1,5000180,16,2
+Evolution B1,5000180,17,2
+Evolution B1,5000180,18,2
+Evolution B1,5000180,19,1
+Evolution B1,5000181,1,3
+Evolution B1,5000181,2,3
+Evolution B1,5000181,3,3
+Evolution B1,5000181,4,3
+Evolution B1,5000181,5,3
+Evolution B1,5000181,6,3
+Evolution B1,5000181,7,3
+Evolution B1,5000181,8,3
+Evolution B1,5000181,9,2
+Evolution B1,5000181,10,2
+Evolution B1,5000181,11,2
+Evolution B1,5000181,12,2
+Evolution B1,5000181,13,2
+Evolution B1,5000181,14,1
+Evolution B1,5000182,1,3
+Evolution B1,5000182,2,3
+Evolution B1,5000182,3,3
+Evolution B1,5000182,4,3
+Evolution B1,5000182,5,3
+Evolution B1,5000182,6,3
+Evolution B1,5000182,7,3
+Evolution B1,5000182,8,3
+Evolution B1,5000182,9,3
+Evolution B1,5000182,10,3
+Evolution B1,5000182,11,2
+Evolution B1,5000182,12,2
+Evolution B1,5000182,13,2
+Evolution B1,5000182,14,2
+Evolution B1,5000182,15,2
+Evolution B1,5000182,16,2
+Evolution B1,5000182,17,2
+Evolution B1,5000182,18,2
+Evolution B1,5000182,19,2
+Evolution B1,5000183,1,3
+Evolution B1,5000183,2,3
+Evolution B1,5000183,3,3
+Evolution B1,5000183,4,3
+Evolution B1,5000183,5,3
+Evolution B1,5000183,6,3
+Evolution B1,5000183,7,3
+Evolution B1,5000183,8,3
+Evolution B1,5000183,9,3
+Evolution B1,5000183,10,3
+Evolution B1,5000183,11,3
+Evolution B1,5000183,12,3
+Evolution B1,5000183,13,3
+Evolution B1,5000183,14,3
+Evolution B1,5000183,15,3
+Evolution B1,5000183,16,3
+Evolution B1,5000183,17,3
+Evolution B1,5000183,18,3
+Evolution B1,5000183,19,3
+Evolution B1,5000183,20,3
+Evolution B1,5000183,21,3
+Evolution B1,5000184,1,3
+Evolution B1,5000184,2,3
+Evolution B1,5000184,3,3
+Evolution B1,5000184,4,3
+Evolution B1,5000184,5,3
+Evolution B1,5000184,6,3
+Evolution B1,5000184,7,3
+Evolution B1,5000184,8,3
+Evolution B1,5000184,9,3
+Evolution B1,5000184,10,3
+Evolution B1,5000184,11,3
+Evolution B1,5000184,12,3
+Evolution B1,5000184,13,3
+Evolution B1,5000184,14,3
+Evolution B1,5000184,15,3
+Evolution B1,5000184,16,2
+Evolution B1,5000184,17,2
+Evolution B1,5000184,18,2
+Evolution B1,5000184,19,2
+Evolution B1,5000184,20,2
+Evolution B1,5000185,1,3
+Evolution B1,5000185,2,3
+Evolution B1,5000185,3,3
+Evolution B1,5000185,4,3
+Evolution B1,5000185,5,3
+Evolution B1,5000185,6,3
+Evolution B1,5000185,7,3
+Evolution B1,5000185,8,3
+Evolution B1,5000185,9,3
+Evolution B1,5000185,10,3
+Evolution B1,5000185,11,3
+Evolution B1,5000185,12,3
+Evolution B1,5000185,13,3
+Evolution B1,5000185,14,3
+Evolution B1,5000185,15,3
+Evolution B1,5000185,16,3
+Evolution B1,5000185,17,3
+Evolution B1,5000185,18,3
+Evolution B1,5000185,19,3
+Evolution B1,5000185,20,3
+Evolution B1,5000185,21,3
+Evolution B1,5000185,22,3
+Evolution B1,5000185,23,3
+Evolution B1,5000185,24,2
+Evolution B1,5000185,25,1
+Evolution B1,5000186,1,3
+Evolution B1,5000186,2,3
+Evolution B1,5000186,3,3
+Evolution B1,5000186,4,3
+Evolution B1,5000186,5,3
+Evolution B1,5000186,6,3
+Evolution B1,5000186,7,3
+Evolution B1,5000186,8,3
+Evolution B1,5000186,9,3
+Evolution B1,5000186,10,3
+Evolution B1,5000186,11,3
+Evolution B1,5000186,12,3
+Evolution B1,5000186,13,3
+Evolution B1,5000186,14,3
+Evolution B1,5000186,15,3
+Evolution B1,5000186,16,3
+Evolution B1,5000186,17,3
+Evolution B1,5000186,18,3
+Evolution B1,5000186,19,3
+Evolution B1,5000186,20,2
+Evolution B1,5000187,1,3
+Evolution B1,5000187,2,3
+Evolution B1,5000187,3,3
+Evolution B1,5000187,4,3
+Evolution B1,5000187,5,3
+Evolution B1,5000187,6,3
+Evolution B1,5000187,7,3
+Evolution B1,5000187,8,3
+Evolution B1,5000187,9,3
+Evolution B1,5000187,10,3
+Evolution B1,5000187,11,3
+Evolution B1,5000187,12,3
+Evolution B1,5000187,13,3
+Evolution B1,5000187,14,3
+Evolution B1,5000187,15,3
+Evolution B1,5000187,16,3
+Evolution B1,5000188,1,3
+Evolution B1,5000188,2,3
+Evolution B1,5000188,3,3
+Evolution B1,5000188,4,3
+Evolution B1,5000188,5,3
+Evolution B1,5000188,6,3
+Evolution B1,5000188,7,2
+Evolution B1,5000188,8,2
+Evolution B1,5000188,9,2
+Evolution B1,5000188,10,2
+Evolution B1,5000188,11,2
+Evolution B1,5000188,12,2
+Evolution B1,5000188,13,2
+Evolution B1,5000188,14,2
+Evolution B1,5000188,15,2
+Evolution B1,5000188,16,2
+Evolution B1,5000188,17,2
+Evolution B1,5000188,18,2
+Evolution B1,5000188,19,2
+Evolution B1,5000188,20,2
+Evolution B1,5000188,21,2
+Evolution B1,5000188,22,1
+Evolution B1,5000189,1,3
+Evolution B1,5000189,2,3
+Evolution B1,5000189,3,3
+Evolution B1,5000189,4,3
+Evolution B1,5000189,5,3
+Evolution B1,5000189,6,3
+Evolution B1,5000189,7,3
+Evolution B1,5000189,8,3
+Evolution B1,5000189,9,3
+Evolution B1,5000189,10,3
+Evolution B1,5000189,11,3
+Evolution B1,5000189,12,3
+Evolution B1,5000189,13,3
+Evolution B1,5000189,14,3
+Evolution B1,5000189,15,3
+Evolution B1,5000189,16,3
+Evolution B1,5000189,17,3
+Evolution B1,5000189,18,2
+Evolution B1,5000189,19,2
+Evolution B1,5000190,1,3
+Evolution B1,5000190,2,3
+Evolution B1,5000190,3,3
+Evolution B1,5000190,4,3
+Evolution B1,5000190,5,3
+Evolution B1,5000190,6,2
+Evolution B1,5000190,7,2
+Evolution B1,5000190,8,2
+Evolution B1,5000190,9,2
+Evolution B1,5000190,10,2
+Evolution B1,5000190,11,2
+Evolution B1,5000190,12,2
+Evolution B1,5000190,13,2
+Evolution B1,5000190,14,2
+Evolution B1,5000190,15,1
+Evolution B1,5000191,1,3
+Evolution B1,5000191,2,3
+Evolution B1,5000191,3,3
+Evolution B1,5000191,4,3
+Evolution B1,5000191,5,3
+Evolution B1,5000191,6,3
+Evolution B1,5000191,7,3
+Evolution B1,5000191,8,3
+Evolution B1,5000191,9,3
+Evolution B1,5000191,10,3
+Evolution B1,5000191,11,3
+Evolution B1,5000191,12,3
+Evolution B1,5000191,13,3
+Evolution B1,5000191,14,3
+Evolution B1,5000191,15,3
+Evolution B1,5000191,16,3
+Evolution B1,5000191,17,3
+Evolution B1,5000191,18,3
+Evolution B1,5000191,19,3
+Evolution B1,5000191,20,3
+Evolution B1,5000191,21,3
+Evolution B1,5000191,22,3
+Evolution B1,5000191,23,3
+Evolution B1,5000191,24,3
+Evolution B1,5000192,1,3
+Evolution B1,5000192,2,3
+Evolution B1,5000192,3,3
+Evolution B1,5000192,4,3
+Evolution B1,5000192,5,3
+Evolution B1,5000192,6,3
+Evolution B1,5000192,7,3
+Evolution B1,5000192,8,2
+Evolution B1,5000192,9,2
+Evolution B1,5000192,10,2
+Evolution B1,5000192,11,2
+Evolution B1,5000192,12,2
+Evolution B1,5000192,13,2
+Evolution B1,5000192,14,2
+Evolution B1,5000192,15,2
+Evolution B1,5000192,16,2
+Evolution B1,5000192,17,2
+Evolution B1,5000192,18,2
+Evolution B1,5000192,19,2
+Evolution B1,5000192,20,2
+Evolution B1,5000193,1,3
+Evolution B1,5000193,2,3
+Evolution B1,5000193,3,3
+Evolution B1,5000193,4,3
+Evolution B1,5000193,5,3
+Evolution B1,5000193,6,3
+Evolution B1,5000193,7,2
+Evolution B1,5000193,8,2
+Evolution B1,5000193,9,2
+Evolution B1,5000193,10,2
+Evolution B1,5000193,11,2
+Evolution B1,5000193,12,2
+Evolution B1,5000193,13,2
+Evolution B1,5000193,14,2
+Evolution B1,5000193,15,2
+Evolution B1,5000193,16,2
+Evolution B1,5000193,17,2
+Evolution B1,5000193,18,2
+Evolution B1,5000193,19,2
+Evolution B1,5000194,1,3
+Evolution B1,5000194,2,3
+Evolution B1,5000194,3,3
+Evolution B1,5000194,4,3
+Evolution B1,5000194,5,3
+Evolution B1,5000194,6,3
+Evolution B1,5000194,7,3
+Evolution B1,5000194,8,3
+Evolution B1,5000194,9,3
+Evolution B1,5000194,10,3
+Evolution B1,5000194,11,3
+Evolution B1,5000194,12,3
+Evolution B1,5000194,13,3
+Evolution B1,5000194,14,3
+Evolution B1,5000194,15,3
+Evolution B1,5000194,16,3
+Evolution B1,5000195,1,3
+Evolution B1,5000195,2,3
+Evolution B1,5000195,3,3
+Evolution B1,5000195,4,3
+Evolution B1,5000195,5,3
+Evolution B1,5000195,6,3
+Evolution B1,5000195,7,2
+Evolution B1,5000195,8,2
+Evolution B1,5000195,9,2
+Evolution B1,5000195,10,2
+Evolution B1,5000195,11,2
+Evolution B1,5000195,12,2
+Evolution B1,5000195,13,2
+Evolution B1,5000195,14,2
+Evolution B1,5000195,15,2
+Evolution B1,5000195,16,2
+Evolution B1,5000195,17,2
+Evolution B1,5000195,18,2
+Evolution B1,5000195,19,2
+Evolution B1,5000195,20,2
+Evolution B1,5000195,21,2
+Evolution B1,5000195,22,2
+Evolution B1,5000196,1,3
+Evolution B1,5000196,2,3
+Evolution B1,5000196,3,3
+Evolution B1,5000196,4,2
+Evolution B1,5000196,5,2
+Evolution B1,5000196,6,2
+Evolution B1,5000196,7,2
+Evolution B1,5000196,8,2
+Evolution B1,5000196,9,2
+Evolution B1,5000196,10,2
+Evolution B1,5000196,11,2
+Evolution B1,5000196,12,2
+Evolution B1,5000196,13,2
+Evolution B1,5000196,14,2
+Evolution B1,5000196,15,2
+Evolution B1,5000196,16,2
+Evolution B1,5000196,17,2
+Evolution B1,5000196,18,2
+Evolution B1,5000196,19,2
+Evolution B1,5000197,1,3
+Evolution B1,5000197,2,3
+Evolution B1,5000197,3,3
+Evolution B1,5000197,4,3
+Evolution B1,5000197,5,3
+Evolution B1,5000197,6,3
+Evolution B1,5000197,7,3
+Evolution B1,5000197,8,3
+Evolution B1,5000197,9,3
+Evolution B1,5000197,10,3
+Evolution B1,5000197,11,3
+Evolution B1,5000197,12,3
+Evolution B1,5000197,13,3
+Evolution B1,5000197,14,3
+Evolution B1,5000197,15,3
+Evolution B1,5000197,16,3
+Evolution B1,5000197,17,3
+Evolution B1,5000197,18,3
+Evolution B1,5000197,19,3
+Evolution B1,5000197,20,3
+Evolution B1,5000197,21,3
+Evolution B1,5000197,22,3
+Evolution B1,5000197,23,3
+Evolution B1,5000197,24,3
+Evolution B1,5000197,25,3
+Evolution B1,5000197,26,1
+Evolution B1,5000198,1,3
+Evolution B1,5000198,2,3
+Evolution B1,5000198,3,3
+Evolution B1,5000198,4,3
+Evolution B1,5000198,5,3
+Evolution B1,5000198,6,3
+Evolution B1,5000198,7,3
+Evolution B1,5000198,8,3
+Evolution B1,5000198,9,3
+Evolution B1,5000198,10,3
+Evolution B1,5000198,11,3
+Evolution B1,5000198,12,3
+Evolution B1,5000198,13,3
+Evolution B1,5000198,14,3
+Evolution B1,5000198,15,3
+Evolution B1,5000198,16,3
+Evolution B1,5000198,17,3
+Evolution B1,5000198,18,3
+Evolution B1,5000198,19,3
+Evolution B1,5000198,20,3
+Evolution B1,5000198,21,3
+Evolution B1,5000198,22,3
+Evolution B1,5000199,1,3
+Evolution B1,5000199,2,3
+Evolution B1,5000199,3,3
+Evolution B1,5000199,4,3
+Evolution B1,5000199,5,2
+Evolution B1,5000199,6,2
+Evolution B1,5000199,7,2
+Evolution B1,5000199,8,2
+Evolution B1,5000199,9,2
+Evolution B1,5000199,10,2
+Evolution B1,5000199,11,2
+Evolution B1,5000199,12,2
+Evolution B1,5000199,13,2
+Evolution B1,5000199,14,2
+Evolution B1,5000199,15,2
+Evolution B1,5000199,16,2
+Evolution B1,5000199,17,2
+Evolution B1,5000199,18,2
+Evolution B1,5000199,19,2

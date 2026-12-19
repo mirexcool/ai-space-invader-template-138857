@@ -1,0 +1,41 @@
+{
+  "common_test_repeat": {
+    "Random": {
+      "games_compared": 10,
+      "games_matching": 10,
+      "games_differing": 0,
+      "differences_by_field": {},
+      "all_match_with_float_tolerance": true
+    },
+    "Rule-based": {
+      "games_compared": 10,
+      "games_matching": 10,
+      "games_differing": 0,
+      "differences_by_field": {},
+      "all_match_with_float_tolerance": true
+    },
+    "DQN V1": {
+      "games_compared": 10,
+      "games_matching": 10,
+      "games_differing": 0,
+      "differences_by_field": {},
+      "all_match_with_float_tolerance": true
+    },
+    "Evolution B1": {
+      "games_compared": 10,
+      "games_matching": 10,
+      "games_differing": 0,
+      "differences_by_field": {},
+      "all_match_with_float_tolerance": true
+    }
+  },
+  "b1_complete_repeat": {
+    "games_compared": 1000,
+    "games_matching": 1000,
+    "games_differing": 0,
+    "differences_by_field": {},
+    "all_match_with_float_tolerance": true,
+    "canonical_sha256": "312ff384b59468ced2065a16f5150dba95e1f9cdadcd3b9ca266d554d8f60079",
+    "repeat_sha256": "312ff384b59468ced2065a16f5150dba95e1f9cdadcd3b9ca266d554d8f60079"
+  }
+}

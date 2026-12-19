@@ -119,7 +119,7 @@ B1 evaluates 400,000 training episodes and 4,200 validation episodes, including 
 
 ### Evaluation protocol
 
-Each reported agent is evaluated over 1,000 headless games in progressive difficulty, with a simulation update of 1/30 second and a maximum of 18,000 steps (600 simulated seconds). Game score, waves cleared (current wave minus one), survival time and the proportion clearing at least 14 waves are calculated per episode. We report the mean, sample standard deviation (SD), median and success rate to characterize both performance and variability. Lives lost were recorded in the original baseline and DQN benchmarks but omitted from the original B1 benchmark.
+Each reported agent is evaluated over 1,000 headless games in progressive difficulty, with a simulation update of 1/30 second and a maximum of 18,000 steps (600 simulated seconds). Game score, waves cleared (current wave minus one), survival time and the proportion clearing at least 14 waves are calculated per episode. We report the mean, sample standard deviation (SD), median and success rate to characterize both performance and variability. Lives lost were recorded in the original baseline and DQN benchmarks. The B1 results below use the complete fixed-seed replay, which records all metrics in each episode. The earlier incomplete B1 benchmark is retained separately for comparison.
 
 | Agent | Evaluation reset seeds | Episodes |
 |---|---|---:|
@@ -141,24 +141,24 @@ Statistics below are recalculated from the four saved per-game CSV files (4,000 
 | Metric | Random | Rule-based | DQN V1 | Evolution B1 |
 |---|---:|---:|---:|---:|
 | Games | 1000 | 1000 | 1000 | 1000 |
-| Mean score ± SD | 151.54 ± 99.30 | 1257.06 ± 372.23 | 1661.69 ± 605.25 | **2870.24 ± 662.35** |
+| Mean score ± SD | 151.54 ± 99.30 | 1257.06 ± 372.23 | 1661.69 ± 605.25 | **2872.53 ± 662.78** |
 | Median score | 140 | 1140 | 1870 | **3030** |
 | Score range | 0–530 | 900–3750 | 200–2730 | 330–4320 |
-| Mean waves ± SD | 1.05 ± 0.64 | 5.77 ± 1.64 | 9.06 ± 3.35 | **17.16 ± 4.08** |
+| Mean waves ± SD | 1.05 ± 0.64 | 5.77 ± 1.64 | 9.06 ± 3.35 | **17.17 ± 4.08** |
 | Median waves | 1 | 5 | 10 | **18** |
 | Wave range | 0–3 | 4–16 | 1–15 | 2–25 |
-| Mean survival ± SD (s) | 19.47 ± 5.61 | 86.30 ± 20.42 | 124.97 ± 84.98 | **294.00 ± 124.79** |
+| Mean survival ± SD (s) | 19.47 ± 5.61 | 86.30 ± 20.42 | 124.97 ± 84.98 | **294.80 ± 125.34** |
 | Games clearing ≥14 waves | 0 (0%) | 2 (0.2%) | 26 (2.6%) | **851 (85.1%)** |
-| Mean lives lost | 3.000 | 3.000 | 2.989 | Not recorded |
-| Reached 600 s | 0 (0%) | 0 (0%) | 11 (1.1%) | 87 (8.7%) |
+| Mean lives lost ± SD | 3.000 ± 0.000 | 3.000 ± 0.000 | 2.989 ± 0.104 | 2.853 ± 0.506 |
+| Reached 600 s | 0 (0%) | 0 (0%) | 11 (1.1%) | 88 (8.8%) |
 
 ![Score and waves distributions across the four agents](report_figures/baselines.png)
 
 *Figure 2. Boxplots display medians, interquartile ranges and observed extrema; diamonds represent means. Evolution B1 has the highest typical score and wave count, while the scripted agent has a higher minimum score than either learned agent.*
 
-DQN improves mean score by 32.2% compared with the scripted baseline. B1 improves mean score by 72.7% and mean waves by 89.3% compared with the selected DQN. On the B1 benchmark, 851 out of 1,000 games clear at least 14 waves. Its 25th percentile is 15 waves and its median is 18 waves. Nevertheless, its minimum is two waves: the target is reached frequently, not guaranteed.
+DQN improves mean score by 32.2% compared with the scripted baseline. B1 improves mean score by 72.9% and mean waves by 89.5% compared with the selected DQN. On the complete B1 benchmark, 851 out of 1,000 games clear at least 14 waves. Its 25th percentile is 15 waves and its median is 18 waves. Nevertheless, its minimum is 2 waves: the target is reached frequently, not guaranteed.
 
-The B1 time-limit count is derived from the recorded survival durations. Reaching the time cap does not imply a win. Because the historical B1 CSV did not include remaining lives, its exact mean lives lost cannot be reconstructed from score or duration. In the 913 games ending strictly before the time limit, all lives were exhausted; the 87 games at the time limit have an unrecorded final life count. The benchmark code now also records lives lost for future replays; the historical benchmark is unchanged.
+The B1 time-limit count is derived from the recorded survival durations. Reaching the time cap does not imply a win. The complete replay records 2.853 lives lost on average (sample SD 0.506). Episode counts for 0, 1, 2 and 3 lives lost are 6, 47, 35, 912, respectively. The earlier incomplete benchmark averaged 17.155 waves and 2870.24 score; the complete replay averages 17.168 waves and 2872.53 score. Despite using the same seeds and checkpoint, 29 episodes differ in at least one recorded metric (see the archived comparison). Thus the aggregate performance is consistent but the replay is not necessarily identical episode by episode. All B1 metrics and plots use the single complete replay, not mixed data from the two runs.
 
 ### 5.2 Game behaviour and failure analysis
 
@@ -184,13 +184,89 @@ The DQN archive contains 389 evaluations (38,900 evaluation episodes) through 9.
 
 *Figure 5. Mean waves for the generation winner and the population on changing training seeds, and the winner on fixed validation seeds. The lower panel shows fixed-validation success at the target. Generation 190 is the maximum-fitness validation checkpoint.*
 
-The initialization policy at generation 0 averages 14.06 waves on the fixed validation set, with 67% success at the target. At generation 190 the selected policy averages 18.02 waves, has a median of 19 and reaches the target in 88% of validation games. Its fitness is 3222.05. The separate 1,000-game B1 benchmark gives 85.1% success and a mean of 17.16 waves. The training curve is noisy because candidate fitness is evaluated on different sampled seeds each generation.
+The initialization policy at generation 0 averages 14.06 waves on the fixed validation set, with 67% success at the target. At generation 190 the selected policy averages 18.02 waves, has a median of 19 and reaches the target in 88% of validation games. Its fitness is 3222.05. The complete 1,000-game B1 replay gives 85.1% success and a mean of 17.17 waves. The training curve is noisy because candidate fitness is evaluated on different sampled seeds each generation.
 
-### 5.5 Conclusion and limitations
+### 5.5 Complementary diagnostics
+
+![Lives lost per episode](report_figures/lives_lost.png)
+
+*Figure 6. Distribution of lives lost across 1,000 episodes per agent. A lower value can reflect an episode
+reaching the 600-second cap rather than a completed game.*
+
+Both random and rule-based agents exhaust all three lives in every archived episode. DQN loses two lives in
+11 episodes and all three in the other 989. For B1, the lives distribution comes from the complete fixed-seed replay.
+
+![Wave attainment curve](report_figures/wave_attainment.png)
+
+*Figure 7. Empirical share of episodes clearing at least each wave threshold. The vertical line marks the
+14-wave target.*
+
+The wave-attainment curve makes the reliability comparison visible over all thresholds, rather than only at 14 waves.
+
+![Recorded survival duration](report_figures/survival.png)
+
+*Figure 8. Fraction of games whose recorded duration is at least the indicated time. The 600-second cap
+limits observation; this is a descriptive duration curve, not an estimate of uncensored survival.*
+
+This confirms the longer recorded episode durations of B1 and shows why episodes reaching the cap must be
+interpreted separately from game-over episodes.
+
+### 5.6 Lives at wave entry
+
+An additional diagnostic evaluated all four frozen controllers on the same 200 reset seeds (5000000–5000199) in a common progressive headless environment. Three lives are available initially. We record remaining lives on first entry to each wave, then average only over episodes reaching that wave alive. No training or checkpoint selection is performed.
+
+This diagnostic is separate from the 1,000-game final benchmarks; its results are not mixed with them. Wave 15 corresponds to clearing 14 waves. Report both mean lives and the number reaching each wave: a late-wave mean based on a few surviving games should not be confused with overall reliability.
+
+![Mean lives remaining by wave, and number of games reaching each wave](report_figures/wave_lives.png)
+
+*Figure 9. Mean remaining lives at wave entry, conditional on reaching the wave alive (top), and the number reaching each wave (bottom). The vertical line marks entry to wave 15. Means with fewer than 10 observations are omitted from the curve.*
+
+| Wave entered | Random | Rule-based | DQN V1 | Evolution B1 |
+|---:|---:|---:|---:|---:|
+| 1 | 3.00 (n=200) | 3.00 (n=200) | 3.00 (n=200) | 3.00 (n=200) |
+| 5 | — (n=0) | 3.00 (n=200) | 2.29 (n=186) | 2.66 (n=199) |
+| 10 | — (n=0) | 1.20 (n=10) | 1.82 (n=127) | 2.42 (n=188) |
+| 15 | — (n=0) | — (n=0) | — (n=8) | 2.34 (n=168) |
+| 20 | — (n=0) | — (n=0) | — (n=0) | 2.49 (n=84) |
+
+The table reports conditional mean lives and the denominator. The complete per-wave CSV also records SD. At wave 15 (14 waves cleared), B1 reaches the threshold in 168 of 200 games (84%) with 2.34 mean lives remaining among those games, compared with 8 of 200 (4%) for DQN. The higher conditional B1 mean at wave 20 is subject to survivor selection and does not imply lives were recovered.
+
+### 5.7 Independent common-seed evaluation
+
+An additional held-out evaluation uses 200 previously unused reset seeds (6000000–6000199) for each of the four frozen controllers in the same progressive headless Gymnasium environment. The environment, 30 Hz update rate, 600-second cap, and seed derivation are shared. The random baseline also has its own seeded action generator.
+
+**Leakage prevention.** The policies were fixed before this independent evaluation. This new reset-seed interval is reserved for testing and was not used for checkpoint selection. No model parameters, preprocessing or hyperparameters are changed using these test episodes. The original DQN comparative benchmark informed model selection and therefore remains a descriptive historical comparison; this new evaluation is the independent test.
+
+| Agent | Games | Mean score ± SD | Mean waves ± SD | Mean lives lost ± SD | Success ≥14 |
+|---|---:|---:|---:|---:|---:|
+| Random | 200 | 153.75 ± 95.93 | 1.04 ± 0.62 | 3.000 ± 0.000 | 0 (0.0%) |
+| Rule-based | 200 | 1222.45 ± 339.22 | 5.62 ± 1.51 | 3.000 ± 0.000 | 0 (0.0%) |
+| DQN V1 | 200 | 1662.35 ± 609.07 | 9.11 ± 3.37 | 2.995 ± 0.071 | 5 (2.5%) |
+| Evolution B1 | 200 | 2842.80 ± 665.12 | 17.04 ± 4.07 | 2.830 ± 0.541 | 170 (85.0%) |
+
+On these common seeds, B1 reaches the 14-wave target in 85.0% of episodes, DQN in 2.5% and the scripted baseline in 0.0%. The mean waves cleared are 17.04 for B1, 9.11 for DQN and 5.62 for Rule-based. These values provide independent confirmation or qualification of the historical model comparison; they did not inform checkpoint selection.
+
+**Fixed-seed repeatability.**
+
+Repeated a fixed sample of the same held-out episodes with unchanged policies; score, waves, lives lost, duration and internal action counts were compared by seed.
+
+| Agent | Matching repeated games |
+|---|---:|
+| Random | 10/10 |
+| Rule-based | 10/10 |
+| DQN V1 | 10/10 |
+| Evolution B1 | 10/10 |
+
+The complete canonical B1 benchmark was repeated in the documented current environment: 1000/1000 episodes matched across all recorded outcomes and action counts, within a small numerical tolerance for floating-point reward and duration. This establishes repeatability of the complete B1 benchmark in this tested environment.
+The earlier incomplete cross-run benchmark and its 29 differing episodes remain documented above.
+
+All independent episodes, the summary, environment versions, seed ranges, checkpoint hashes and repeatability details are retained in experiments/independent_test/.
+
+### 5.8 Conclusion and limitations
 
 Both learning methods outperform the random and scripted baselines on mean score and waves cleared. **Evolution B1 is the final recommended agent**, achieving a median of 18 waves and 85.1% success at the 14-wave target over 1,000 games. DQN V1 is retained as the reinforcement-learning comparison.
 
-These results compare the selected configurations, not proof that neuroevolution generally dominates DQN. Limitations include different benchmark seed ranges and execution paths, different optimization objectives, selected training runs, the DQN selection bias and the unrecorded historical B1 lives metric. Future work could evaluate frozen policies on one common unseen seed set, record all requested metrics, investigate individual failure replays, and compare independent training runs.
+These results compare the selected configurations, not proof that neuroevolution generally dominates DQN. Limitations include different benchmark seed ranges and execution paths, different optimization objectives, selected training runs, the DQN selection bias and the small differences between the earlier B1 benchmark and its fixed-seed replay. Future work could increase the independent test sample, investigate individual failure replays, and compare independent training runs.
 
 ## 6. Issues
 
@@ -231,7 +307,9 @@ The live server and headless simulation have different timing; a server seed alo
 
 ### Saved results and benchmark replay
 
-The four original benchmark CSVs, selected model files, relevant training configuration and learning-curve data are retained under experiments/. The report figures and the derived statistics in experiments/final_benchmark/report_summary.csv can be regenerated without running any games:
+The accompanying [report.ipynb](report.ipynb) is a lightweight interactive analysis of the saved benchmark data, including the learning curves and lives-lost comparison. It does not train models or rerun games. Run the cells from the repository root.
+
+The four final benchmark CSVs, selected model files, relevant training configuration and learning-curve data are retained under experiments/. The report figures and the derived statistics in experiments/final_benchmark/report_summary.csv can be regenerated without running any games:
 
 ```bash
 pip install matplotlib
@@ -245,6 +323,16 @@ python -m training_evolution.benchmark --model experiments/evolution_B1_200gen/m
 ```
 
 Use the preserved training/benchmark_dqn.py, training/benchmark_rule.py, training/benchmark_random.py and training/final_benchmark.py for the historical DQN and baseline benchmark protocol. Their source and the selected checkpoint manifest are retained; use the documented seed interval above. The original dummy benchmark substituted DummyAgent into the scripted simulation loop with a per-episode seeded RNG.
+
+
+### Independent evaluation and per-wave diagnostic
+
+The separate wave-entry diagnostic and the independent complete evaluation can be reproduced with:
+
+```bash
+python -m scripts.wave_lives --games 200 --seed-start 5000000 --workers 4
+python -m scripts.final_check --games 200 --seed-start 6000000 --workers 4 --repeat-sample 10
+```
 
 ### Training source and provenance
 

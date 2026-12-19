@@ -1,0 +1,18 @@
+{
+  "agents": [
+    "Random",
+    "Rule-based",
+    "DQN V1",
+    "Evolution B1"
+  ],
+  "games_per_agent": 200,
+  "seed_start": 5000000,
+  "minimum_reaching_games": 10,
+  "difficulty": "progressive",
+  "max_steps": 18000,
+  "simulation_fps": 30,
+  "python_version": "3.12.16",
+  "numpy_version": "2.5.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "metric": "Remaining lives on first observed entry to a wave, conditional on being alive"
+}

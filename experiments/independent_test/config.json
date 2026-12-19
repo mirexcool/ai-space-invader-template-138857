@@ -1,0 +1,23 @@
+{
+  "games_per_agent": 200,
+  "seed_start": 6000000,
+  "seed_end": 6000199,
+  "workers": 4,
+  "repeat_sample": 10,
+  "difficulty": "progressive",
+  "max_steps": 18000,
+  "fps": 30,
+  "frozen_models": {
+    "DQN V1": "45372448b8cf07c854f6cf9964f9d305701bbd7c8ddb4be464f2229a15a98328",
+    "Evolution B1": "2b0af72960fd2e2d933b7e9305d8fad7d5f37b02e4e67fb9f6df3fa4406a6165"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "ai-game-framework": "1.3.0"
+  }
+}

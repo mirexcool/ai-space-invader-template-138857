@@ -1,0 +1,29 @@
+{
+  "model": "/Users/mirexcool/Documents/ai-space-invader-template-138857-final-report/experiments/evolution_B1_200gen/models/best_validation.npy",
+  "games": 1000,
+  "seed_start": 4000000,
+  "mean_levels": 17.168,
+  "median_levels": 18.0,
+  "std_levels": 4.077471765690107,
+  "min_levels": 2,
+  "max_levels": 25,
+  "p10_levels": 12.0,
+  "p25_levels": 15.0,
+  "p75_levels": 20.0,
+  "p90_levels": 22.0,
+  "success_count_14": 851,
+  "success_rate_14_pct": 85.1,
+  "mean_score": 2872.53,
+  "mean_lives_lost": 2.853,
+  "median_score": 3030.0,
+  "mean_survival_sec": 294.80170000000004,
+  "mean_reward": 439.59087475208804,
+  "action_pct": {
+    "wait": 0.0,
+    "west": 10.12480592886676,
+    "east": 16.367635148191706,
+    "shoot": 27.58683775116177,
+    "dodge": 45.92072117177977
+  },
+  "elapsed_sec": 62.880339290997654
+}

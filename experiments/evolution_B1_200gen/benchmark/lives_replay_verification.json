@@ -1,0 +1,35 @@
+{
+  "episode_count": 1000,
+  "seed_start": 4000000,
+  "seed_end": 4000999,
+  "matched_exactly_with_tolerance": false,
+  "episodes_with_differences": 29,
+  "differences_by_field": {
+    "west": 21,
+    "east": 23,
+    "shoot": 23,
+    "dodge": 19,
+    "reward": 20,
+    "score": 9,
+    "levels": 9,
+    "survival_sec": 10
+  },
+  "old_mean_levels": 17.155,
+  "new_mean_levels": 17.168,
+  "old_mean_score": 2870.24,
+  "new_mean_score": 2872.53,
+  "canonical_source": "Complete fixed-seed replay; earlier B1 data retained separately",
+  "original_input_sha256": "7182efbcb78b31052c422c3215b4dca2b2a2f063517a8a68ebdf415919dc68e3",
+  "replay_sha256": "312ff384b59468ced2065a16f5150dba95e1f9cdadcd3b9ca266d554d8f60079",
+  "mean_lives_lost": 2.853,
+  "sample_sd_lives_lost": 0.5056151171065266,
+  "lives_lost_counts": {
+    "0": 6,
+    "1": 47,
+    "2": 35,
+    "3": 912
+  },
+  "python_version": "3.12.16",
+  "numpy_version": "2.5.5",
+  "report_update_platform": "macOS-27.2.1-arm64-arm-64bit"
+}
