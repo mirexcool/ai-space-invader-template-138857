@@ -8,7 +8,7 @@ from agents.base_agent import BaseAgent
 class RuleBasedAgent(BaseAgent):
 
     def __init__(self, server_uri="ws://localhost:8765/ws"):
-        super().__init__()
+        super().__init__(server_uri)
 
         self.previous_positions = {}
         self.previous_state = None

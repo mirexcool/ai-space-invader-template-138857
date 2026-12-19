@@ -1,0 +1,3 @@
+Research revision: 758791daf349a78839d4dfb8f47adfe595006ea5
+Template branch base: 7d2d6118c62d73b799d656e33fc8581fe464396b
+DQN V1 training revision: b8d9a47

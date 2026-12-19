@@ -220,3 +220,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local generated runs and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+results/
+models/
+agent_analysis*.jsonl

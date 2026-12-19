@@ -1,0 +1,9 @@
+[
+  {
+    "name": "01_262690efa7",
+    "path": "experiments/dqn_v1_9m/models/best/best_model.zip",
+    "timesteps": 6275000,
+    "weights_sha256": "262690efa780b6153cd22ca31cd3c93d7bfbe647bf150676ad9ba20184d3da1e",
+    "archived_path": "experiments/final_benchmark/models/01_262690efa7/best_model.zip"
+  }
+]
